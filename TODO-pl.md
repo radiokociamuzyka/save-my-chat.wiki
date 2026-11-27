@@ -62,12 +62,12 @@ Każdy element jest jednym commit na `dev/<name>` (`dev/Cleo`, lub `dev/Sarverot
 - [x] Zarząd projektu dla devlog (projekt organizacyjny # 1, prywatny dopóki Sett go nie otworzy)
 - [x] Ogłoszenia (dyskusja # 17): krótkie notatki z linkami - Changelog posty, propozycje z ich problemem i dyskusja o ich własnych, zmiany faz i koncepcji, wydania wprowadzone, inne wiadomości
 - [x] Przypadki Almanac jako dyskusje Q & A, ich rozwiązanie odpowiedź
-- [x] Wiki (`save-my-chat.wiki.git`) dla deweloperów i współpracowników: almanac i devlog wygenerowane do niego, angielski i polski, przetłumaczone przez LibreTranslate lub Argos (`task wiki`, `wiki.yml` po każdym wydaniu)
+- [x] Wiki (`save-my-chat.wiki.git`) dla deweloperów i współtwórców: almanac i devlog wygenerowane do niego, angielski i polski, przetłumaczone przez LibreTranslate lub Argos (`task wiki`, `wiki.yml` po każdym wydaniu)
 - [x] Wiki opublikowane przez `wiki.yml`
 - [x] Przeczytaj dokumenty: dokumentacja projektu, bez tego, co posiada wiki - instrukcja i przewodniki (`mkdocs.yml`, `.readthedocs.yaml`, `task docs`)
 - [x] Widziana dokumentacja zbudowana na Read the Docs
 - [x] Statyczna strona projektu w gałęzi `github-pages` (`resources/pages/`, `task pages`, `pages.yml` po każdym wydaniu)
-- [x] Strona obsługiwana przez strony GitHub (Strony ustawione do wdrożenia gałęzi `github-pages`: ustawienia repozytorium, Sett)
+- [x] Strona obsługiwana przez strony GitHub (Strony ustawione do wdrożenia gałęzi `github-pages`: ustawienie repozytorium, Sett)
 - [x] Workflow `devlog.yml`: devlog synchronizowany przy każdym pchnięciu do `development`
 - [x] Przepływy pracy: wydanie (`release.yml`) i sprawdzenie każdego wniosku o wciągnięcie do `master`
 - [x] Kontrole wymagane przed połączeniem się z `master` (ochrona gałęzi, ustawienie repozytorium: RR1)
@@ -84,10 +84,13 @@ Każdy element jest jednym commit na `dev/<name>` (`dev/Cleo`, lub `dev/Sarverot
 
 ## Faza 4: frontend
 
-- [ ] Astro strona do podglądania strony ustawień i podręczników (Q6: etap budowy zdecydował tutaj; Q13 gdzie Astro idzie)
-- [ ] Elementy lustrzane, style Bulma dla opcji i popup (Q12: renderowanie funkcji lub krok budowy)
+- [x] Etap budowy (Q12): Vite buduje strony z plików `.vue` do `dist/extension/` wraz z resztą `src/`, jak jest; `web-ext` działa i pakuje, że; `task run` odbudowuje się na zmianie
+- [x] Każde wydanie dołącza swoje archiwum źródłowe do AMO, a README mówi, jak go zbudować
+- [x] Menu kontekstowe paska narzędzi otwiera bibliotekę i ustawienia (RR4)
+- [ ] Komponenty Vue, Style Bulma dla opcji i popup
 - [ ] Widz zapisanych rozmów (Markdown i JSON jednolitego formatu)
-- [ ] Badania jazdy rozszerzenia w prawdziwym Firefox (Q14: Playwright nie może go tam załadować)
+- [ ] Testy jazdy rozszerzenia w prawdziwym Firefox: Selenium z Geckodriver, tymczasowe add-on, jego strony pod adresem `moz-extension://` (Q14)
+- [ ] Publiczna strona na stronie `github-pages` zbudowana przez Astro: strona projektu, popup i opcje wyświetlane z Firefox API zaciśnięte, Widz zapisanych czatów nie potrzebuje rozszerzenia; Playwright testuje go (Q13)
 - [x] Biblioteka (PP1): indeks zapisanych czatów w `storage.local`, wyszukiwanie, ponowny eksport, czat, który wzrósł, ponieważ został zapisany
 - [ ] Odkrywca przechowywanych plików na ZenFS (IndexedDB) z izomorfic-git, obie zależności zebrane przez `task build` (Q8)
 - [ ] Przycisk "gist": zapisany czat jako tajny gist poprzez Octokit, token użytkownika, `api.github.com` opcjonalny, zadeklarowany w `data_collection_permissions.optional` (Q9)

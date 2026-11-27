@@ -16,4 +16,6 @@ Wersje następują po fazach: `0.<phase>.<step>` aż do pierwszego ujęcia AMO, 
 | M3: Twoi czytelnicy | 3 | 0.3.x |
 | M4: | 4 | 0.4.x |
 | M5: Więcej stron internetowych | 5 | 0.5.x |
-| M6: | 6 | 1.0.0 |
+| M6: Gotowy dla wszystkich na AMO | 6 | 1.0.0 |
+
+Wymienione na addons.mozilla.org wcześniej niż planowano: Sett przesłany v0.4.6 na 2026-11-27, do przeglądu (https://addons.mozilla.org/firefox/addon/save-my-chat/). Wersje przed 1.0.0 są przesyłane ręcznie przez Sett, każdy z archiwum źródłowego (krok budowy Q12); 1.0.0 pozostaje wersją przeznaczoną dla każdego.

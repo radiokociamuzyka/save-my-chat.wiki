@@ -1,0 +1,47 @@
+[Angielski](Changelog-phase-4) · **Polski**
+
+*Przetłumaczone maszyną ze strony angielskiej, która jest tą, której można ufać. Wygenerowane z [docs/changelog/phase-4.md](https://github.com/radiokociamuzyka/save-my-chat/blob/master/docs/changelog/phase-4.md); edytuj źródło, nie tę stronę.*
+
+---
+
+# Faza 4: frontend
+
+Tylko dodatki. Słowa właściciela są trzymane w tajemnicy.
+
+## 2026-11-27, właściciel po v0.4.6 (czat, słowo w słowo)
+
+> done. also i uploaded latest version to be verified: https://addons.mozilla.org/pl/firefox/addon/save-my-chat/ - v0.4.6 release awaits for being reviewed now
+
+**Decyzja:** save-my-chat jest na addons.mozilla.org, wymienione, v0.4.6 czeka na recenzję: wcześniej niż ROADMAP planowane (pierwszy wykaz miał być 1.0.0 w fazie 6), więc ROADMAP tak mówi. Dwie rzeczy następują. Z krokiem budowy Q12 każda wersja wysłana do AMO potrzebuje również swojego źródła, w jaki sposób go zbudować: każde wydanie załącza archiwum źródłowe, a README mówi, jak je zbudować (RR5 prosi Sett o dodanie go przy każdym wysyłaniu). `release.sh` oznacza, że po ustawieniu klawiszy AMO nie ma ich na liście; numer wersji istnieje raz na AMO, w każdym kanale, tak że podpis pozostaje wyłączony, podczas gdy Sett przesyła ręcznie listy wersji.
+
+### Q12 (wydanie # 91, słowo w słowo)
+
+> - **option b: we want that `.vue` files and build rouitines with vite**
+
+**Decyzja:** b). Składniki plików single-, zbudowane przez Vite. Strony rozszerzenia (popup, opcje) są wbudowane w `dist/extension/` z resztą `src/` skopiowanych tak jak jest; `web-ext` uruchamia i pakuje ten katalog i `task run` przebudowuje się na zmianie. Budowa nie jest miniona, więc recenzenci AMO pozostają blisko źródła. Bulma jest uzależniona od stron.
+
+### Q13 (wydanie # 92, słowo w słowo)
+
+> your `Lean` sounds like proper one, let's do it
+>
+> for now it will fits enought and if it will be needed in future to make displayer we can delegate that viewing mechanics to obsidian deeplinking url handling
+
+**Decyzja:** jak wychylony: Astro buduje stronę publiczną na `github-pages` (strona projektu, popup i opcje wyświetlane z Firefox API zaciśnięte, przeglądarka zapisanych czatów nie potrzebuje rozszerzenia); instrukcja pozostaje na Read the Docs. Bogata przeglądarka później może przekazać zachowany czat do Obsidian przez jego `obsidian://` linki, odnotowane w Vision.
+
+### Q14 (wydanie # 93, słowo w słowo)
+
+> hmmmm...
+>
+> - **option a** - it sounds solid choice
+
+**Decyzja:** a) Selen z Geckodriver napędza rozszerzenie w prawdziwym Firefox (tymczasowe add-on, jego strony pod adresem `moz-extension://`); Playwright testuje stronę Astro.
+
+### RR4 (wydanie # 94, słowo w słowo)
+
+> looks like it work
+>
+> before implementing vue i can see interface as-is. saved conversations are stored well. there is issue with accessing that "preferences" of it. 
+>
+> add that option to context menu of icon at toolbar of addons.
+
+**Decyzja:** biblioteka pracuje w Firefox. Strona opcji jest trudna do osiągnięcia (`about:addons`, rozszerzenie, Preferencje): menu kontekstowe paska narzędzi otrzymuje "Biblioteka i ustawienia", otwieranie go przez `menus` API (pozwolenie własne, brak gospodarza, nic nie wysłane).

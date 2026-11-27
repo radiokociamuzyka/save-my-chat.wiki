@@ -16,7 +16,7 @@ Rozmowy z AI czat webapps trzymać prawdziwa praca: odpowiedzi, kod, rozumowanie
 2. **Jeden czytnik na webapp, mały i zamienny.** Webapps często zmieniają swoją markę. Czytnik to jeden krótki plik, który użytkownik może odczytać, skopiować i naprawić bez oczekiwania na wydanie.
 3. **Domyślne i prototypy.** Statki rozszerzone testowały domyślne czytniki. Użytkownik może skopiować każdy z nich do własnego prototypu, zmienić go i uruchomić go zamiast, lub napisać czytnik dla webapp rozszerzenia nie wie jeszcze.
 4. **Jeden jednolity format.** Markdown dla ludzi, JSON dla narzędzi, zarówno prowadzenie tej samej rozmowy: źródło, tytuł, czas, i obraca się z ich ról.
-5. **Zwykły kod AMO może odczytać.** Nie ma bundler, nie ma zdalnego kodu, nie `eval`; prototypy użytkownika uruchomić przez własne Firefox `userScripts` API.
+5. **Kod AMO potrafi czytać.** Brak zdalnego kodu, brak `eval`; prototypy użytkownika przechodzą przez własny Firefox `userScripts` API. Strony są zbudowane z plików Vue przez Vite (Q12), a każda wersja idzie do AMO ze swoim źródłem i jak go zbudować; skrypty treści i tło pozostają proste JavaScript, działa jak napisane.
 
 ## Pomysł każdej fazy
 
@@ -24,6 +24,6 @@ Rozmowy z AI czat webapps trzymać prawdziwa praca: odpowiedzi, kod, rozumowanie
 - **Faza 1, pierwsi czytelnicy na serio.** Turndown konwertuje wiadomości, tak jak w dowodzie pracy Setta; selektorzy są zbiorami kandydatów, ponieważ generowane przez webapp nazwy klas zmieniają się wraz z każdym z jego budowania; Snippety Setta trzymane w `src/readers/drafted-snippets/` i montowane w czytelnikach.
 - **Faza 2, integracja GitHub.** Devlog pokazany na GitHub: każdy `Q<n>` i `PP<n>` problem, kamienie milowe i etapy z planu działania, tablica projektu; dyskusje na ogłoszenia i dla almanac Q & A o znanych przypadkach i rozwiązań; przepływy pracy dla standardowego przepływu.
 - **Faza 3, prototypy.** Strona opcji kopiuje domyślny czytnik do edytora; prototyp użytkownika jest przechowywany lokalnie i uruchamiany przez `userScripts` API zamiast domyślnego pochodził z.
-- **Faza 4, frontend.** Astro, Vue i Bulma dla strony ustawień, podręczniki i widz zapisanych rozmów; Testy Playwrighta w prawdziwym Firefox. A build step comes with it, if needed (Q6). Zapisane czaty stają się biblioteką (PP1): indeksem tego, co zostało zapisane, i odkrywcą przechowywanych plików na ZenFS z gitem w nim (izomorfic-git, Q8) i przyciskiem, który tworzy czat gist (Octokit, Q9).
+- **Faza 4, frontend.** Astro, Vue i Bulma dla strony ustawień, podręczniki i widz zapisanych rozmów; Testy Playwrighta w prawdziwym Firefox. A build step comes with it, if needed (Q6). Zapisane czaty stają się biblioteką (PP1): indeksem tego, co zostało zapisane, i odkrywcą przechowywanych plików na ZenFS z gitem w nim (izomorfic-git, Q8) i przyciskiem, który tworzy czat gist (Octokit, Q9). Zbogatsza przeglądarka może później przekazać zachowany czat do Obsidian poprzez swoje linki `obsidian://` (Q13).
 - **Faza 5, więcej webapp.** Nowe domyślne czytniki (PP2), każdy z utrwaleniem, zadeklarowane jako pierwsze w `resources/data/chats.yaml` z domenami i adresami konwersacyjnymi (Q10).
 - **Faza 6, zwolnić.** Ikony, lista sklepów, oświadczenie prywatności; wymienione na AMO, pierwszy podpis z nim (do tego czasu tymczasowe add-on).
