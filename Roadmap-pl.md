@@ -6,7 +6,7 @@
 
 # ROADMAP
 
-Wersje następują po fazach: `0.<phase>.<step>` aż do pierwszego ujęcia AMO, czyli `1.0.0`. Dopóki jego przygotowanie w fazie 6 nie zostanie niepodpisane i zainstalowane jako tymczasowe add-on (Sett, 2026-11-27). Pomysł każdej fazy znajduje się w [VISION.md](Vision-pl); pozycje w [TODO.md](TODO-pl).
+Wersje następują po fazach: `0.<phase>.<step>` aż do pierwszego wydania na liście dla wszystkich, czyli `1.0.0`. Umieszczony na AMO od v0.4.6; każde wydanie jest tam wysyłane przez `release.yml` (Sett, 2026-11-27). Pomysł każdej fazy znajduje się w [VISION.md](Vision-pl); pozycje w [TODO.md](TODO-pl).
 
 | Milestone | Fazy | Wersja |
 | --- | --- | --- |
