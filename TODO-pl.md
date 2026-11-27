@@ -62,24 +62,25 @@ Każdy element jest jednym commit na `dev/<name>` (`dev/Cleo`, lub `dev/Sarverot
 - [x] Zarząd projektu dla devlog (projekt organizacyjny # 1, prywatny dopóki Sett go nie otworzy)
 - [x] Ogłoszenia (dyskusja # 17): krótkie notatki z linkami - Changelog posty, propozycje z ich problemem i dyskusja o ich własnych, zmiany faz i koncepcji, wydania wprowadzone, inne wiadomości
 - [x] Przypadki Almanac jako dyskusje Q & A, ich rozwiązanie odpowiedź
-- [x] Wiki (`save-my-chat.wiki.git`) dla deweloperów i współtwórców: almanac i devlog wygenerowane do niego, angielski i polski, przetłumaczone przez LibreTranslate lub Argos (`task wiki`, `wiki.yml` po każdym wydaniu)
+- [x] Wiki (`save-my-chat.wiki.git`) dla deweloperów i współpracowników: almanac i devlog wygenerowane do niego, angielski i polski, przetłumaczone przez LibreTranslate lub Argos (`task wiki`, `wiki.yml` po każdym wydaniu)
 - [x] Wiki opublikowane przez `wiki.yml`
 - [x] Przeczytaj dokumenty: dokumentacja projektu, bez tego, co posiada wiki - instrukcja i przewodniki (`mkdocs.yml`, `.readthedocs.yaml`, `task docs`)
 - [x] Widziana dokumentacja zbudowana na Read the Docs
 - [x] Statyczna strona projektu w gałęzi `github-pages` (`resources/pages/`, `task pages`, `pages.yml` po każdym wydaniu)
-- [ ] Strona obsługiwana przez strony GitHub (Strony ustawione do wdrożenia gałęzi `github-pages`: ustawienie repozytorium, Sett)
+- [x] Strona obsługiwana przez strony GitHub (Strony ustawione do wdrożenia gałęzi `github-pages`: ustawienia repozytorium, Sett)
 - [x] Workflow `devlog.yml`: devlog synchronizowany przy każdym pchnięciu do `development`
 - [x] Przepływy pracy: wydanie (`release.yml`) i sprawdzenie każdego wniosku o wciągnięcie do `master`
-- [ ] Kontrole wymagane przed połączeniem się z `master` (ochrona oddziału, ustawienie repozytorium: Sett)
+- [ ] Kontrole wymagane przed połączeniem się z `master` (ochrona gałęzi, ustawienie repozytorium: RR1)
 - [x] `task github:discussions` i `feed.yml`: pasza # 17 i Q & A almanaca, napisane po każdym wydaniu
 
 ## Faza 3: prototypy
 
-- [ ] Strona opcji: skopiować domyślny czytnik do edytora, zapisać jako prototyp w `storage.local`
-- [ ] `userScripts` Zapytanie o pozwolenie ze strony opcji (opcjonalne pozwolenie w Firefox)
-- [ ] Prototypy zarejestrowane przez `userScripts.register` w świecie `USER_SCRIPT`, wiadomości na (`configureWorld`), ponownie zarejestrowane na aktualizacji
-- [ ] Prototyp zastępuje domyślną wartość dla tych samych meczów; wyłączenie powoduje powrót domyślnej wartości
-- [ ] Eksport i import prototypów jako plików
+- [x] Strona opcji: skopiować domyślny czytnik do edytora, zapisać jako prototyp w `storage.local`
+- [x] `userScripts` Zapytanie o pozwolenie ze strony opcji (opcjonalne pozwolenie w Firefox)
+- [x] Prototypy zarejestrowane przez `userScripts.register` w świecie `USER_SCRIPT`, wiadomości na (`configureWorld`), ponownie zarejestrowane na aktualizacji
+- [x] Prototyp zastępuje domyślną wartość dla tych samych meczów; wyłączenie powoduje powrót domyślnej wartości
+- [x] Eksport i import prototypów jako plików
+- [ ] Prototypes sprawdzone w prawdziwym Firefox: pozwolenie, zmiana widziana w zapisanym pliku, domyślny powrót po wyłączeniu (RR2)
 
 ## Faza 4: frontend
 

@@ -23,4 +23,4 @@ To, czego się nauczyliśmy, jak w BOS i P _ JOL _ ROLL. Problem, który spotka�
 - [copilot-read-blind](Almanac-copilot-reader-blind-pl): czytnik Copilot nie widział żadnych wiadomości na stronie na żywo
 - [ai-mode-swapped-pair](Almanac-ai-mode-swapped-pairs-pl): Tryb AI uratował każde pytanie po swojej odpowiedzi, 1, 0, 3, 2, 5, 4
 - [pasza - zbyt - szybko](Almanac-feed-too-quickly-pl): pierwszy ciąg paszy odmówił przez GitHub, "złożone zbyt szybko"
-- [feed-edit-odmówił](Almanac-feed-edit-refused-pl): token workflow 's odmówił edycji notatki, a bieg zatrzymany
+- [feed-edit-odmówiono](Almanac-feed-edit-refused-pl): token workflow 's odmówił edycji notatki, a bieg zatrzymany

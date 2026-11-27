@@ -28,6 +28,7 @@ For developers and contributors: how the work goes (the devlog), what happened (
 - [Almanac feed edit refused](Almanac-feed-edit-refused)
 - [Almanac feed too quickly](Almanac-feed-too-quickly)
 - [Almanac gecko id format](Almanac-gecko-id-format)
+- [Almanac linter userscripts register](Almanac-linter-userscripts-register)
 - [Almanac lost user messages](Almanac-lost-user-messages)
 - [Almanac turndown fences and pipes](Almanac-turndown-fences-and-pipes)
 - [Almanac version hook merges](Almanac-version-hook-merges)
