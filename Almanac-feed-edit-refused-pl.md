@@ -13,10 +13,12 @@
 
 Drugi bieg stworzył nowe notatki, a następnie próbował zaktualizować notatkę "Faza 2 rozpoczął", którego ciało trzymało liczenie zaznaczonych kroków i tak zmienił się z każdym wydaniu. GitHub odpowiedział `Resource not accessible by integration` na znak przepływu pracy, a bieg zatrzymał się tam, z notatki wydania i dwie sprawy almanac jeszcze przyjść.
 
+Wrócił po v0.3.18, w Q & A: przypadek `linter-userscripts-register` dostał linię w swoim rozwiązaniu, a edycja jego komentarza odpowiedzi została odrzucona w ten sam sposób. Pierwsze rozwiązanie utrzymywało edycję dla Pomysły i Q & A; żadna edycja przez token workflow nigdy nie przeszła.
+
 ## Roztwór
 
-Notatka w ogłoszeniach jest wiadomością z jego chwili: jest napisana raz i nigdy nie edytowana, i nic, co zmienia się z czasem nie idzie do niej. Dyskusje, które następują po źródle (Pomysły, Q & A) są nadal aktualizowane, a odmowa jednego postu jest zgłaszana na końcu zamiast wstrzymania biegu.
+Nic nie jest edytowane. Notatka w ogłoszeniach jest wiadomością o jej momencie, napisaną raz, z niczym, co zmienia się w czasie. Dyskusja, która następuje po źródle (Pomysły, Q & A), którego źródło zmienione dostaje jeden komentarz mówiący to, co mówi teraz; zmienione rozwiązanie jest nowym komentarzem odpowiedzi, oznaczone jako odpowiedź, stare lewo. Każdy znajduje się ponownie w tekście, więc jest on napisany raz. Odmowa jednego stanowiska jest zgłaszana na końcu zamiast wstrzymania biegu.
 
 ## Rozpoznaj to jeszcze raz
 
-Pasza lub zmiennokształtny post, który jest przepisywany na każdym biegu; praca wsadowa, która umiera na swojej pierwszej odmowie i pozostawia resztę niezrobioną.
+`Resource not accessible by integration` na mutacji `update...` z tokerem workflow, podczas gdy `create...` przechodzi; pasza lub zmiennokształtny post, który jest przepisywany na każdym biegu; praca wsadowa, która umiera przy pierwszej odmowie, a reszta pozostaje niewykonana.

@@ -46,3 +46,28 @@ Tylko dodatki. Słowa właściciela są trzymane w tajemnicy.
 > ### thx a lot!
 
 **Decyzja:** Cleo rejestruje problem na stronie mozilla/addons-linter z `gh`, po tym, jak szuka już otwartego i łączy go ze sprawą almanaca.
+
+## 2026-11-27, właściciel po v0.3.18 (czat, słowo w słowo)
+
+> yay! all done there, proceede next moves amigo
+
+**Decyzja:** obydwa pozostałe RR zostały zgłoszone (poniżej): faza 2 i faza 3 są zamknięte, a faza 4 (frontend) rozpoczyna się od `0.4.x`. Pasza jest uruchomiona po v0.3.18 nie powiodło się przy edycji odpowiedzi: pasza nie edytuje już nic, co napisała (almanac: feed-edit-odmówił, drugi raz).
+
+### RR1, done (issue # 79, word for word)
+
+> understood, ruleset was reactivated then
+
+**Decyzja:** sprawdzone przez API: reguła `master` jest aktywna, bez bajpasu, wymagająca polecenia ciągnięcia i sprawdzenia `verify`, oraz odmowa usunięcia i pchnięcia siłą. Ostatni element fazy 2 jest zaznaczony.
+
+### RR2, done (issue # 80, word for word)
+
+> all went well, no errors, without problems
+>
+> > console output of devlog inspect (f12):
+> ```log
+> save-my-chat: prototype loaded, reader github-copilot
+> ```
+>
+> we can mark it as done
+
+**Decyzja:** prototypy działają w prawdziwym Firefox: pozwolenie, kopia zachowana, prototyp załadowany na stronie czatu. Ostatni element fazy 3 jest zaznaczony.

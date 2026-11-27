@@ -70,7 +70,7 @@ Każdy element jest jednym commit na `dev/<name>` (`dev/Cleo`, lub `dev/Sarverot
 - [x] Strona obsługiwana przez strony GitHub (Strony ustawione do wdrożenia gałęzi `github-pages`: ustawienia repozytorium, Sett)
 - [x] Workflow `devlog.yml`: devlog synchronizowany przy każdym pchnięciu do `development`
 - [x] Przepływy pracy: wydanie (`release.yml`) i sprawdzenie każdego wniosku o wciągnięcie do `master`
-- [ ] Kontrole wymagane przed połączeniem się z `master` (ochrona gałęzi, ustawienie repozytorium: RR1)
+- [x] Kontrole wymagane przed połączeniem się z `master` (ochrona gałęzi, ustawienie repozytorium: RR1)
 - [x] `task github:discussions` i `feed.yml`: pasza # 17 i Q & A almanaca, napisane po każdym wydaniu
 
 ## Faza 3: prototypy
@@ -80,15 +80,15 @@ Każdy element jest jednym commit na `dev/<name>` (`dev/Cleo`, lub `dev/Sarverot
 - [x] Prototypy zarejestrowane przez `userScripts.register` w świecie `USER_SCRIPT`, wiadomości na (`configureWorld`), ponownie zarejestrowane na aktualizacji
 - [x] Prototyp zastępuje domyślną wartość dla tych samych meczów; wyłączenie powoduje powrót domyślnej wartości
 - [x] Eksport i import prototypów jako plików
-- [ ] Prototypes sprawdzone w prawdziwym Firefox: pozwolenie, zmiana widziana w zapisanym pliku, domyślny powrót po wyłączeniu (RR2)
+- [x] Prototypes sprawdzone w prawdziwym Firefox: pozwolenie, zmiana widziana w zapisanym pliku, domyślny powrót po wyłączeniu (RR2)
 
 ## Faza 4: frontend
 
-- [ ] Astro strona do podglądania strony ustawień i podręczników (Q6: etap budowy zdecydował tutaj)
-- [ ] Komponenty Vue, Style Bulma dla opcji i popup
+- [ ] Astro strona do podglądania strony ustawień i podręczników (Q6: etap budowy zdecydował tutaj; Q13 gdzie Astro idzie)
+- [ ] Elementy lustrzane, style Bulma dla opcji i popup (Q12: renderowanie funkcji lub krok budowy)
 - [ ] Widz zapisanych rozmów (Markdown i JSON jednolitego formatu)
-- [ ] Testy Playwright jazdy rozszerzenia w Firefox
-- [ ] Biblioteka (PP1): indeks zapisanych czatów w `storage.local`, wyszukiwanie, ponowny eksport, czat, który wzrósł, ponieważ został zapisany
+- [ ] Badania jazdy rozszerzenia w prawdziwym Firefox (Q14: Playwright nie może go tam załadować)
+- [x] Biblioteka (PP1): indeks zapisanych czatów w `storage.local`, wyszukiwanie, ponowny eksport, czat, który wzrósł, ponieważ został zapisany
 - [ ] Odkrywca przechowywanych plików na ZenFS (IndexedDB) z izomorfic-git, obie zależności zebrane przez `task build` (Q8)
 - [ ] Przycisk "gist": zapisany czat jako tajny gist poprzez Octokit, token użytkownika, `api.github.com` opcjonalny, zadeklarowany w `data_collection_permissions.optional` (Q9)
 
