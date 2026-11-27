@@ -12,7 +12,7 @@ Tylko dodatki. Słowa właściciela są trzymane w tajemnicy.
 
 > okidoki, that was fun! check these issues there... not all was solved but at least partially success - concept of that RRs will be adopted into whole BOS i think. proceede further actions there
 
-**Decyzja:** na trzy poniższe sprawozdania, napisane na temat kwestii RR, odpowiedzi udziela się jeden po drugim; RR nie zostały jeszcze zakończone pobyt w REFESTS.md, przeredagowane przez to, czego nauczano w sprawozdaniach. Dla repozytorium BOS (`~/__WORKSHOP/forge/NOTES-for-repositories.md`) zapisuje się, że RR idą do całego BOS.
+**Decyzja:** na trzy poniższe sprawozdania, napisane na temat kwestii RR, odpowiedzi udziela się jeden po drugim; RR nie zostały jeszcze zakończone pobyt w PROQUESTS.md, przeredagowane przez to, czego nauczano w sprawozdaniach. Dla repozytorium BOS zapisuje się, że RR idą do całego BOS (`~/__WORKSHOP/forge/NOTES-for-repositories.md`).
 
 ### RR1 (wydanie # 79, słowo w słowo, jeszcze nie zrobione)
 
@@ -24,7 +24,7 @@ Tylko dodatki. Słowa właściciela są trzymane w tajemnicy.
 >
 > all other things added, but disabled because of that for now
 
-**Decyzja:** GitHub nie oferuje żadnych "GitHub Actions" na liście bajpasowych zasad w tym repozytorium, więc wydanie nie potrzebuje już jednego: kiedy wersja została już wydana, `release.sh` tags a hotfix bump on top of `master` bez pchnięcia `master`, a wydanie z powrotem do `development` pobiera znacznik. RR1 jest przepisywany bez bajpasu: zbiór zasad może być włączony tak jak jest.
+**Decyzja:** GitHub nie oferuje żadnych "GitHub Actions" na liście bajpasowych zasad w tym repozytorium, więc wydanie nie potrzebuje już jednego: kiedy wersja została już wydana, `release.sh` tags a hotfix bump on top of `master` bez pchnięcia `master`, a wydanie połączenie z powrotem do `development` pobiera znacznik. RR1 jest przepisywany bez bajpasu: zbiór zasad może być włączony tak jak jest.
 
 ### RR2 (wydanie # 80, słowo w słowo, jeszcze nie zrobione)
 
@@ -51,13 +51,13 @@ Tylko dodatki. Słowa właściciela są trzymane w tajemnicy.
 
 > yay! all done there, proceede next moves amigo
 
-**Decyzja:** obydwa pozostałe RR zostały zgłoszone (poniżej): faza 2 i faza 3 są zamknięte, a faza 4 (frontend) rozpoczyna się od `0.4.x`. Pasza jest uruchomiona po v0.3.18 nie powiodło się na edycji odpowiedzi: pasza nie edytuje już nic, co zamieścił (almanac: feed-edit-odmówił, drugi raz).
+**Decyzja:** obydwa pozostałe RR zostały zgłoszone (poniżej): faza 2 i faza 3 są zamknięte, a faza 4 (frontend) rozpoczyna się od `0.4.x`. Pasza jest uruchomiona po v0.3.18 nie powiodło się przy edycji odpowiedzi: pasza nie edytuje już nic, co zamieścił (almanac: feed-edit-odmówił, drugi raz).
 
 ### RR1, done (issue # 79, word for word)
 
 > understood, ruleset was reactivated then
 
-**Decyzja:** sprawdzone przez API: reguła `master` jest aktywna, bez bajpasu, wymagająca żądania ciągnięcia i sprawdzenia `verify` oraz odmowy usunięcia i pchnięcia siłą. Ostatni element fazy 2 jest zaznaczony.
+**Decyzja:** sprawdzone przez API: reguła `master` jest aktywna, bez bajpasu, wymagająca polecenia ciągnięcia i sprawdzenia `verify` oraz odmowy usunięcia i pchnięcia siłą. Ostatni element fazy 2 jest zaznaczony.
 
 ### RR2, done (issue # 80, word for word)
 

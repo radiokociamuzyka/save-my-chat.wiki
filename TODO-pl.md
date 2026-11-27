@@ -88,9 +88,9 @@ Każdy element jest jednym commit na `dev/<name>` (`dev/Cleo`, lub `dev/Sarverot
 - [x] Każde wydanie dołącza swoje archiwum źródłowe do AMO, a README mówi, jak go zbudować
 - [x] Menu kontekstowe paska narzędzi otwiera bibliotekę i ustawienia (RR4)
 - [x] Każda wersja przekazana na wymieniony kanał AMO przez `release.yml` (`amo.sh`), ze swoim źródłem i uwagami, tajemnice środowiska `releasing`
-- [ ] Komponenty Vue, Style Bulma dla opcji i popup
-- [ ] Widz zapisanych rozmów (Markdown i JSON jednolitego formatu)
-- [ ] Testy jazdy rozszerzenia w prawdziwym Firefox: Selenium z Geckodriver, tymczasowe add-on, jego strony pod adresem `moz-extension://` (Q14)
+- [x] Komponenty Vue, Style Bulma dla opcji i popup
+- [x] Widz zapisanych rozmów (Markdown i JSON jednolitego formatu)
+- [x] Testy jazdy rozszerzenia w prawdziwym Firefox: Selenium z Geckodriver, tymczasowe add-on, jego strony pod adresem `moz-extension://` (Q14)
 - [ ] Publiczna strona na stronie `github-pages` zbudowana przez Astro: strona projektu, popup i opcje wyświetlane z Firefox API zaciśnięte, Widz zapisanych czatów nie potrzebuje rozszerzenia; Playwright testuje go (Q13)
 - [x] Biblioteka (PP1): indeks zapisanych czatów w `storage.local`, wyszukiwanie, ponowny eksport, czat, który wzrósł, ponieważ został zapisany
 - [ ] Odkrywca przechowywanych plików na ZenFS (IndexedDB) z izomorfic-git, obie zależności zebrane przez `task build` (Q8)

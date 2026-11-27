@@ -16,7 +16,7 @@ Rozmowy z AI czat webapps trzymać prawdziwa praca: odpowiedzi, kod, rozumowanie
 2. **Jeden czytnik na webapp, mały i zamienny.** Webapps często zmieniają swoją markę. Czytnik to jeden krótki plik, który użytkownik może odczytać, skopiować i naprawić bez oczekiwania na wydanie.
 3. **Domyślne i prototypy.** Statki rozszerzone testowały domyślne czytniki. Użytkownik może skopiować każdy z nich do własnego prototypu, zmienić go i uruchomić go zamiast, lub napisać czytnik dla webapp rozszerzenia nie wie jeszcze.
 4. **Jeden jednolity format.** Markdown dla ludzi, JSON dla narzędzi, zarówno prowadzenie tej samej rozmowy: źródło, tytuł, czas, i obraca się z ich ról.
-5. **Kod AMO potrafi czytać.** Brak zdalnego kodu, brak `eval`; prototypy użytkownika przechodzą przez własny Firefox `userScripts` API. Strony są zbudowane z plików Vue przez Vite (Q12), a każda wersja idzie do AMO ze swoim źródłem i jak go zbudować; skrypty treści i tło pozostają proste JavaScript, działa jak napisane.
+5. **Kod AMO potrafi czytać.** Brak zdalnego kodu, brak `eval`; prototypy użytkownika przechodzą przez własny Firefox `userScripts` API. Strony są zbudowane z plików Vue przez Vite (Q12), a każda wersja idzie do AMO ze swoim źródłem i jak go zbudować; skrypty treści i tło pozostają proste JavaScript, działać jak napisane.
 
 ## Pomysł każdej fazy
 

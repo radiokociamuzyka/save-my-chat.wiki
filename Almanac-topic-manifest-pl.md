@@ -7,4 +7,4 @@
 # manifest
 
 - [gecko-id-format](Almanac-gecko-id-format-pl): id to `name@domain` (lub GUID), nigdy nie goła domena ani `@` przyklejona do jednego
-- [linter-userscript-register](Almanac-linter-userscripts-register-pl): an MV3 API połączenia linter usunięty jest fałszywie dodatni nazwany dokładnie w `scripts/lint.mjs`, i usunięty, gdy linter jest naprawiony; nigdy `warningsAsErrors` off, nigdy pseudonim wokół lintera.
+- [linter-userscript-register](Almanac-linter-userscripts-register-pl): an MV3 API połączenia lintera usunięty jest fałszywie dodatni nazwany dokładnie w `scripts/lint.mjs`, i usunięty, gdy linter jest naprawiony; nigdy `warningsAsErrors` off, nigdy pseudonim wokół lintera.
