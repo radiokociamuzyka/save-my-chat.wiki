@@ -30,3 +30,4 @@ solved gets its case here, so the next one is recognised faster.
 - [vite-glob-before-imports](Almanac-vite-glob-before-imports): a glob's imports run before the imports written above it
 - [ignored-site-dir](Almanac-ignored-site-dir): the public site's folder was ignored as MkDocs' output
 - [shims-with-eval](Almanac-shims-with-eval): a dependency's shims brought eval into the build
+- [licenses-met](Almanac-licenses-met): two licenses met, LGPL-3.0 inside the MPL-2.0 extension

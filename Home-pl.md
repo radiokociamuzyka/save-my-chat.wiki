@@ -17,6 +17,7 @@ Dla deweloperów i współtwórców: jak idzie praca (devlog), co się stało (c
 - [Faza Changelog 2](Changelog-phase-2-pl)
 - [Faza Changelog 3](Changelog-phase-3-pl)
 - [Faza Changelog 4](Changelog-phase-4-pl)
+- [Faza Changelog 5](Changelog-phase-5-pl)
 
 ## Almanac
 
@@ -27,10 +28,11 @@ Dla deweloperów i współtwórców: jak idzie praca (devlog), co się stało (c
 - [Almanac ai mode swapped pair](Almanac-ai-mode-swapped-pairs-pl)
 - [Almanac copilot reader blind](Almanac-copilot-reader-blind-pl)
 - [Almanac dependabot branch drift](Almanac-dependabot-branch-drift-pl)
-- [Almanac feed edition odmówiono](Almanac-feed-edit-refused-pl)
+- [Almanac feed edit odmówiono](Almanac-feed-edit-refused-pl)
 - [Almanac feed zbyt szybko](Almanac-feed-too-quickly-pl)
 - [Almanac gecko id format](Almanac-gecko-id-format-pl)
 - [Almanac ignorował stronę dir](Almanac-ignored-site-dir-pl)
+- [Almanac licences met](Almanac-licenses-met-pl)
 - [Almanac linter userscripts register](Almanac-linter-userscripts-register-pl)
 - [Almanac stracił komunikaty użytkownika](Almanac-lost-user-messages-pl)
 - [Almanac shims with eval](Almanac-shims-with-eval-pl)
@@ -42,6 +44,7 @@ Dla deweloperów i współtwórców: jak idzie praca (devlog), co się stało (c
 ## Tematy Almanac
 
 - [Almanac topic flow](Almanac-topic-flow-pl)
+- [Licencje na temat Almanac](Almanac-topic-licenses-pl)
 - [Almanac topic manifest](Almanac-topic-manifest-pl)
 - [Almanac topic markdown](Almanac-topic-markdown-pl)
 - [Czytniki tematów Almanac](Almanac-topic-readers-pl)

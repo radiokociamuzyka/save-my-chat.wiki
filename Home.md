@@ -17,6 +17,7 @@ For developers and contributors: how the work goes (the devlog), what happened (
 - [Changelog phase 2](Changelog-phase-2)
 - [Changelog phase 3](Changelog-phase-3)
 - [Changelog phase 4](Changelog-phase-4)
+- [Changelog phase 5](Changelog-phase-5)
 
 ## Almanac
 
@@ -31,6 +32,7 @@ For developers and contributors: how the work goes (the devlog), what happened (
 - [Almanac feed too quickly](Almanac-feed-too-quickly)
 - [Almanac gecko id format](Almanac-gecko-id-format)
 - [Almanac ignored site dir](Almanac-ignored-site-dir)
+- [Almanac licenses met](Almanac-licenses-met)
 - [Almanac linter userscripts register](Almanac-linter-userscripts-register)
 - [Almanac lost user messages](Almanac-lost-user-messages)
 - [Almanac shims with eval](Almanac-shims-with-eval)
@@ -42,6 +44,7 @@ For developers and contributors: how the work goes (the devlog), what happened (
 ## Almanac topics
 
 - [Almanac topic flow](Almanac-topic-flow)
+- [Almanac topic licenses](Almanac-topic-licenses)
 - [Almanac topic manifest](Almanac-topic-manifest)
 - [Almanac topic markdown](Almanac-topic-markdown)
 - [Almanac topic readers](Almanac-topic-readers)

@@ -62,12 +62,12 @@ Każdy element jest jednym commit na `dev/<name>` (`dev/Cleo`, lub `dev/Sarverot
 - [x] Zarząd projektu dla devlog (projekt organizacyjny # 1, prywatny dopóki Sett go nie otworzy)
 - [x] Ogłoszenia (dyskusja # 17): krótkie notatki z linkami - Changelog posty, propozycje z ich problemem i dyskusja o ich własnych, zmiany faz i koncepcji, wydania wprowadzone, inne wiadomości
 - [x] Przypadki Almanac jako dyskusje Q & A, ich rozwiązanie odpowiedź
-- [x] Wiki (`save-my-chat.wiki.git`) dla deweloperów i współtwórców: almanac i devlog wygenerowane do niego, angielski i polski, przetłumaczone przez LibreTranslate lub Argos (`task wiki`, `wiki.yml` po każdym wydaniu)
+- [x] Wiki (`save-my-chat.wiki.git`) dla deweloperów i współpracowników: almanac i devlog wygenerowane do niego, angielski i polski, przetłumaczone przez LibreTranslate lub Argos (`task wiki`, `wiki.yml` po każdym wydaniu)
 - [x] Wiki opublikowane przez `wiki.yml`
 - [x] Przeczytaj dokumenty: dokumentacja projektu, bez tego, co posiada wiki - instrukcja i przewodniki (`mkdocs.yml`, `.readthedocs.yaml`, `task docs`)
 - [x] Widziana dokumentacja zbudowana na Read the Docs
 - [x] Statyczna strona projektu w gałęzi `github-pages` (`resources/pages/`, `task pages`, `pages.yml` po każdym wydaniu)
-- [x] Strona obsługiwana przez strony GitHub (Strony ustawione do wdrożenia gałęzi `github-pages`: ustawienie repozytorium, Sett)
+- [x] Strona obsługiwana przez strony GitHub (Strony ustawione do wdrożenia gałęzi `github-pages`: ustawienia repozytorium, Sett)
 - [x] Workflow `devlog.yml`: devlog synchronizowany przy każdym pchnięciu do `development`
 - [x] Przepływy pracy: wydanie (`release.yml`) i sprawdzenie każdego wniosku o wciągnięcie do `master`
 - [x] Kontrole wymagane przed połączeniem się z `master` (ochrona gałęzi, ustawienie repozytorium: RR1)
@@ -90,15 +90,21 @@ Każdy element jest jednym commit na `dev/<name>` (`dev/Cleo`, lub `dev/Sarverot
 - [x] Każda wersja przekazana na wymieniony kanał AMO przez `release.yml` (`amo.sh`), ze swoim źródłem i uwagami, tajemnice środowiska `releasing`
 - [x] Komponenty Vue, Style Bulma dla opcji i popup
 - [x] Widz zapisanych rozmów (Markdown i JSON jednolitego formatu)
-- [x] Testy jazdy rozszerzenia w prawdziwym Firefox: Selenium z Geckodriver, tymczasowe add-on, jego strony pod adresem `moz-extension://` (Q14)
-- [x] Publiczna strona na stronie `github-pages` zbudowana przez Astro: strona projektu, popup i opcje wyświetlane z Firefox API zaciśnięte, Widz zapisanych czatów nie potrzebuje rozszerzenia; Playwright testuje go (Q13)
+- [x] Testy jazdy rozszerzenia w prawdziwym Firefox: Selen z Geckodriver, tymczasowe add-on, jego strony pod adresem `moz-extension://` (Q14)
+- [x] Publiczna strona na stronie `github-pages` zbudowana przez Astro: strona projektu, popup i opcje pokazane z APIs Firefox 'a zaciśnięty, widz zapisanych czatów nie potrzebuje rozszerzenia; Playwright testuje go (Q13)
 - [x] Biblioteka (PP1): indeks zapisanych czatów w `storage.local`, wyszukiwanie, ponowny eksport, czat, który wzrósł, ponieważ został zapisany
 - [x] Odkrywca przechowywanych plików na ZenFS (IndexedDB) z izomorfic-git, obie zależności zebrane przez `task build` (Q8)
 - [x] Przycisk "gist": zapisany czat jako tajny gist poprzez Octokit, token użytkownika, `api.github.com` opcjonalny, zadeklarowany w `data_collection_permissions.optional` (Q9)
 
 ## Faza 5: więcej webapp
 
-- [ ] Czytnik dla każdego czatu `planned` z `resources/data/chats.yaml` (PP2), każdy z uchwytem, jego host opcjonalne pozwolenie
+- [x] Licencje spotkały się w fazie 4 (LGPL- 3.0 w MPL- 2.0) przypadku almanac: co każdy pyta, jak rozszerzenie spełnia go
+- [x] Biblioteka zapakowana w jeden `.zip`: każdy czat jako Markdown i JSON, w folderach pobierania (kopia zapasowa)
+- [x] Rozmowy na liście webapp znalezione na jej stronie: linki pasujące do adresów czatu w `chats.yaml`, lub własne czytelniki `list()`
+- [x] Gromadzenie ich jeden po drugim do biblioteki, po kliknięciu przez użytkownika: każdy otwarty w karcie tła, czytaj, zamknięty; postęp, przystanek, a następnie zip
+- [x] Opcjonalne czytniki: czytnik wysłany ze swoimi gospodarzami opcjonalne pozwolenie, przyznane z zakładki Czytniki (`status: optional`)
+- [x] Czytelnicy ChatGPT, Claude i Gemini, opcjonalnie, z ich znanej struktury strony (niezweryfikowane)
+- [ ] Czytnik dla siebie `planned` czat `resources/data/chats.yaml` (PP2): Microsoft Copilot, Perplexity, Mistral Le Chat, DeepSeek, Przytulanie Rozmowa, ze struktury ich stron (RR7)
 - [ ] Każdy wzorzec sprawdzał na żywo webapp, `verified: true`
 
 ## Faza 6: zwolnienie
