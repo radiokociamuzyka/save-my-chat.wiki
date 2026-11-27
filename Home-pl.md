@@ -30,10 +30,14 @@ Dla deweloperów i współtwórców: jak idzie praca (devlog), co się stało (c
 - [Almanac feed edition odmówiono](Almanac-feed-edit-refused-pl)
 - [Almanac feed zbyt szybko](Almanac-feed-too-quickly-pl)
 - [Almanac gecko id format](Almanac-gecko-id-format-pl)
+- [Almanac ignorował stronę dir](Almanac-ignored-site-dir-pl)
 - [Almanac linter userscripts register](Almanac-linter-userscripts-register-pl)
 - [Almanac stracił komunikaty użytkownika](Almanac-lost-user-messages-pl)
+- [Almanac shims with eval](Almanac-shims-with-eval-pl)
 - [Odwrócone ogrodzenia i rury Almanac](Almanac-turndown-fences-and-pipes-pl)
 - [Almanac wersja hak łączy](Almanac-version-hook-merges-pl)
+- [Almanac vite glob przed przywozem](Almanac-vite-glob-before-imports-pl)
+- [Almanac webdriver moz extension](Almanac-webdriver-moz-extension-pl)
 
 ## Tematy Almanac
 
@@ -41,3 +45,4 @@ Dla deweloperów i współtwórców: jak idzie praca (devlog), co się stało (c
 - [Almanac topic manifest](Almanac-topic-manifest-pl)
 - [Almanac topic markdown](Almanac-topic-markdown-pl)
 - [Czytniki tematów Almanac](Almanac-topic-readers-pl)
+- [Almanac topic testing](Almanac-topic-testing-pl)

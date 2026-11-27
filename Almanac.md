@@ -25,3 +25,8 @@ solved gets its case here, so the next one is recognised faster.
 - [ai-mode-swapped-pairs](Almanac-ai-mode-swapped-pairs): AI Mode saved every question after its answer, 1,0,3,2,5,4
 - [feed-too-quickly](Almanac-feed-too-quickly): the first feed run refused by GitHub, "submitted too quickly"
 - [feed-edit-refused](Almanac-feed-edit-refused): the workflow's token refused an edit of a feed note, and the run stopped
+- [linter-userscripts-register](Almanac-linter-userscripts-register): AMO's linter calls userScripts.register removed in MV3
+- [webdriver-moz-extension](Almanac-webdriver-moz-extension): WebDriver may not open the extension's own pages
+- [vite-glob-before-imports](Almanac-vite-glob-before-imports): a glob's imports run before the imports written above it
+- [ignored-site-dir](Almanac-ignored-site-dir): the public site's folder was ignored as MkDocs' output
+- [shims-with-eval](Almanac-shims-with-eval): a dependency's shims brought eval into the build

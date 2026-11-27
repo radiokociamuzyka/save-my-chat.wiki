@@ -91,10 +91,10 @@ Każdy element jest jednym commit na `dev/<name>` (`dev/Cleo`, lub `dev/Sarverot
 - [x] Komponenty Vue, Style Bulma dla opcji i popup
 - [x] Widz zapisanych rozmów (Markdown i JSON jednolitego formatu)
 - [x] Testy jazdy rozszerzenia w prawdziwym Firefox: Selenium z Geckodriver, tymczasowe add-on, jego strony pod adresem `moz-extension://` (Q14)
-- [ ] Publiczna strona na stronie `github-pages` zbudowana przez Astro: strona projektu, popup i opcje wyświetlane z Firefox API zaciśnięte, Widz zapisanych czatów nie potrzebuje rozszerzenia; Playwright testuje go (Q13)
+- [x] Publiczna strona na stronie `github-pages` zbudowana przez Astro: strona projektu, popup i opcje wyświetlane z Firefox API zaciśnięte, Widz zapisanych czatów nie potrzebuje rozszerzenia; Playwright testuje go (Q13)
 - [x] Biblioteka (PP1): indeks zapisanych czatów w `storage.local`, wyszukiwanie, ponowny eksport, czat, który wzrósł, ponieważ został zapisany
-- [ ] Odkrywca przechowywanych plików na ZenFS (IndexedDB) z izomorfic-git, obie zależności zebrane przez `task build` (Q8)
-- [ ] Przycisk "gist": zapisany czat jako tajny gist poprzez Octokit, token użytkownika, `api.github.com` opcjonalny, zadeklarowany w `data_collection_permissions.optional` (Q9)
+- [x] Odkrywca przechowywanych plików na ZenFS (IndexedDB) z izomorfic-git, obie zależności zebrane przez `task build` (Q8)
+- [x] Przycisk "gist": zapisany czat jako tajny gist poprzez Octokit, token użytkownika, `api.github.com` opcjonalny, zadeklarowany w `data_collection_permissions.optional` (Q9)
 
 ## Faza 5: więcej webapp
 
