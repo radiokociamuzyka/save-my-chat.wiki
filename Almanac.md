@@ -24,3 +24,4 @@ solved gets its case here, so the next one is recognised faster.
 - [copilot-reader-blind](Almanac-copilot-reader-blind): the Copilot reader saw no messages on the live page
 - [ai-mode-swapped-pairs](Almanac-ai-mode-swapped-pairs): AI Mode saved every question after its answer, 1,0,3,2,5,4
 - [feed-too-quickly](Almanac-feed-too-quickly): the first feed run refused by GitHub, "submitted too quickly"
+- [feed-edit-refused](Almanac-feed-edit-refused): the workflow's token refused an edit of a feed note, and the run stopped

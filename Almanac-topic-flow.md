@@ -11,3 +11,4 @@ Branches, versions, merges and the automation of the BOS craft loop.
 - [version-hook-merges](Almanac-version-hook-merges): a merge never bumps nor reformats a file; the hook stages the version alone
 - [dependabot-branch-drift](Almanac-dependabot-branch-drift): `dev/dependabot` follows `development`, vendored copies follow their packages
 - [feed-too-quickly](Almanac-feed-too-quickly): many writes to GitHub need a pace and a rerun that finds what exists
+- [feed-edit-refused](Almanac-feed-edit-refused): announcements are written once; one refusal must not stop a batch

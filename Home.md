@@ -25,6 +25,7 @@ For developers and contributors: how the work goes (the devlog), what happened (
 - [Almanac ai mode swapped pairs](Almanac-ai-mode-swapped-pairs)
 - [Almanac copilot reader blind](Almanac-copilot-reader-blind)
 - [Almanac dependabot branch drift](Almanac-dependabot-branch-drift)
+- [Almanac feed edit refused](Almanac-feed-edit-refused)
 - [Almanac feed too quickly](Almanac-feed-too-quickly)
 - [Almanac gecko id format](Almanac-gecko-id-format)
 - [Almanac lost user messages](Almanac-lost-user-messages)

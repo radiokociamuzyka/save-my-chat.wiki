@@ -25,6 +25,7 @@ Dla deweloperów i ofiarodawców: jak idzie praca (devlog), co się stało (chan
 - [Almanac ai mode swapped pair](Almanac-ai-mode-swapped-pairs-pl)
 - [Almanac copilot reader blind](Almanac-copilot-reader-blind-pl)
 - [Almanac dependabot branch drift](Almanac-dependabot-branch-drift-pl)
+- [Almanac feed edition odmówiono](Almanac-feed-edit-refused-pl)
 - [Almanac feed zbyt szybko](Almanac-feed-too-quickly-pl)
 - [Almanac gecko id format](Almanac-gecko-id-format-pl)
 - [Almanac stracił komunikaty użytkownika](Almanac-lost-user-messages-pl)

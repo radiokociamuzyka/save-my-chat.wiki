@@ -11,3 +11,4 @@ Oddziały, wersje, połączenia i automatyzacja pętli rzemiosła BOS.
 - [version-hook-merges](Almanac-version-hook-merges-pl): połączenie nigdy nie guzi się ani nie reformatuje pliku; haczyk rozwija samą wersję
 - [dependiabot-branch-drift](Almanac-dependabot-branch-drift-pl): `dev/dependabot` następuje `development`, kopie wendored postępują zgodnie z ich pakietami
 - [feed - too - quickly](Almanac-feed-too-quickly-pl): wiele pisze do GitHub potrzebuje tempa i ponownego uruchomienia, który znajduje to, co istnieje
+- [feed-edit-regated](Almanac-feed-edit-refused-pl): ogłoszenia są napisane raz; jedna odmowa nie może zatrzymać partii
