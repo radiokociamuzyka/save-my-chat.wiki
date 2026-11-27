@@ -1,6 +1,6 @@
 # save-my-chat wiki
 
-Dla deweloperów i ofiarodawców: jak idzie praca (devlog), co się stało (changelog) i czego nauczył się trudną drogą (almanac). Dokumentacja użytkownika jest na Read the Docs.
+Dla deweloperów i współtwórców: jak idzie praca (devlog), co się stało (changelog) i czego nauczono się na błędach (almanac). Dokumentacja użytkownika jest na [Read the Docs](https://save-my-chat.readthedocs.io).
 
 ## Devlog
 

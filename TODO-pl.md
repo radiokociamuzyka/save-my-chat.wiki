@@ -60,13 +60,14 @@ Każdy element jest jednym commit na `dev/<name>` (`dev/Cleo`, lub `dev/Sarverot
 
 - [x] `task github:devlog`: kamień milowy na kamień milowy ROADMAP, problem na fazę (jej pozycje to lista zadań), na `Q<n>` i na `PP<n>`; odpowiedział i zdecydował tych zamkniętych słowami właściciela
 - [x] Zarząd projektu dla devlog (projekt organizacyjny # 1, prywatny dopóki Sett go nie otworzy)
-- [ ] Ogłoszenia (dyskusja # 17): krótkie notatki z linkami - Changelog posty, propozycje z ich problemem i dyskusja o ich własnych, zmiany faz i koncepcji, wydania wprowadzone, inne wiadomości
-- [ ] Przypadki Almanac jako dyskusje Q & A, ich rozwiązanie odpowiedź
+- [x] Ogłoszenia (dyskusja # 17): krótkie notatki z linkami - Changelog posty, propozycje z ich problemem i dyskusja o ich własnych, zmiany faz i koncepcji, wydania wprowadzone, inne wiadomości
+- [x] Przypadki Almanac jako dyskusje Q & A, ich rozwiązanie odpowiedź
 - [x] Wiki (`save-my-chat.wiki.git`) dla deweloperów i współtwórców: almanac i devlog wygenerowane do niego, angielski i polski, przetłumaczone przez LibreTranslate lub Argos (`task wiki`, `wiki.yml` po każdym wydaniu)
-- [ ] Wiki opublikowane przez `wiki.yml`
+- [x] Wiki opublikowane przez `wiki.yml`
 - [x] Przeczytaj dokumenty: dokumentacja projektu, bez tego, co posiada wiki - instrukcja i przewodniki (`mkdocs.yml`, `.readthedocs.yaml`, `task docs`)
-- [ ] Widziana dokumentacja zbudowana na Read the Docs
-- [ ] Statyczna strona projektu w gałęzi `github-pages`
+- [x] Widziana dokumentacja zbudowana na Read the Docs
+- [x] Statyczna strona projektu w gałęzi `github-pages` (`resources/pages/`, `task pages`, `pages.yml` po każdym wydaniu)
+- [ ] Strona obsługiwana przez strony GitHub (Strony ustawione do wdrożenia gałęzi `github-pages`: ustawienie repozytorium, Sett)
 - [x] Workflow `devlog.yml`: devlog synchronizowany przy każdym pchnięciu do `development`
 - [x] Przepływy pracy: wydanie (`release.yml`) i sprawdzenie każdego wniosku o wciągnięcie do `master`
 - [ ] Kontrole wymagane przed połączeniem się z `master` (ochrona oddziału, ustawienie repozytorium: Sett)
