@@ -45,3 +45,19 @@ Tylko dodatki. Słowa właściciela są trzymane w tajemnicy.
 > add that option to context menu of icon at toolbar of addons.
 
 **Decyzja:** biblioteka pracuje w Firefox. Strona opcji jest trudna do osiągnięcia (`about:addons`, rozszerzenie, Preferencje): menu kontekstowe paska narzędzi otrzymuje "Biblioteka i ustawienia", otwieranie go przez `menus` API (pozwolenie własne, brak gospodarza, nic nie wysłane).
+
+### RR5 (wydanie # 101, słowo w słowo)
+
+> okidoki
+>
+> #### DONE
+>
+> awaits for approval from mozilla now
+
+**Decyzja:** v0.4.14 jest przesyłany do AMO z archiwum źródłowego i czeka na recenzję Mozilli; Popup Vue jest uznawany za pracujący w Firefox.
+
+## 2026-11-27, właściciel pyta o AMO w CI/CD (czat, słowo w słowo)
+
+> done. check all around the repo and continue. also can we bring into CI/CD that procedures wit AMO? is there needed some kind of API token or ssh key? we need to automatize processes related with updates delivery in near future
+
+**Decyzja:** tak. AMO podpisuje API potrzebuje klucza API i jego tajemnicy (emitent JWT i sekret, wykonane na stronie AMO "Zarządzanie API Keys"), bez klucza SSH. Po każdym wydaniu, zadanie `release.yml` (`scripts/release/amo.sh`) przekazuje wersję na podany kanał AMO: sam zip wydania GitHub, z archiwum źródłowego, i notatki wydania. To nie czeka na recenzję Mozilli, i podczas gdy tajemnice są rozpięte, to nic nie robi. Połączenie żądania ciągnięcia przez właściciela z `master` jest pytaniem o regułę 2 dla tego przesłania. Ustalanie sekretów to ruch właściciela: RR6. Po ich ustawieniu wersje nie są już przesyłane ręcznie (AMO przyjmuje numer wersji tylko raz).

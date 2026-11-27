@@ -87,6 +87,7 @@ Każdy element jest jednym commit na `dev/<name>` (`dev/Cleo`, lub `dev/Sarverot
 - [x] Etap budowy (Q12): Vite buduje strony z plików `.vue` do `dist/extension/` wraz z resztą `src/`, jak jest; `web-ext` działa i pakuje, że; `task run` odbudowuje się na zmianie
 - [x] Każde wydanie dołącza swoje archiwum źródłowe do AMO, a README mówi, jak go zbudować
 - [x] Menu kontekstowe paska narzędzi otwiera bibliotekę i ustawienia (RR4)
+- [ ] Każda wersja przekazana na wymieniony kanał AMO przez `release.yml`, ze swoim źródłem i uwagami, po ustaleniu sekretów AMO (RR6)
 - [ ] Komponenty Vue, Style Bulma dla opcji i popup
 - [ ] Widz zapisanych rozmów (Markdown i JSON jednolitego formatu)
 - [ ] Testy jazdy rozszerzenia w prawdziwym Firefox: Selenium z Geckodriver, tymczasowe add-on, jego strony pod adresem `moz-extension://` (Q14)
