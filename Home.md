@@ -15,6 +15,7 @@ For developers and contributors: how the work goes (the devlog), what happened (
 - [Changelog phase 0](Changelog-phase-0)
 - [Changelog phase 1](Changelog-phase-1)
 - [Changelog phase 2](Changelog-phase-2)
+- [Changelog phase 3](Changelog-phase-3)
 
 ## Almanac
 

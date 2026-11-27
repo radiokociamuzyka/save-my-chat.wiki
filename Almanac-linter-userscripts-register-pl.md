@@ -17,6 +17,8 @@ Tło rejestruje prototypy z `browser.userScripts.register`, Manifestem V3 API, �
 
 `scripts/lint.mjs` uruchamia `web-ext lint --output json` i nazywa swoje znane fałszywe pozytywy jeden po drugim, dopasowane przez kod, plik i wiadomość, z powodem. Wszystko inne nadal zawodzi: inne ostrzeżenie, to samo w innym pliku lub dwa razy, a także znany, że linter już nie mówi, więc wpis jest usuwany po ustawieniu lintera. Wyłączenie `warningsAsErrors` lub zasady `UNSUPPORTED_API` ukryłyby prawdziwe problemy; wywołanie API przez aliasa, aby przejść przez linter, ukryłoby go przed recenzentami AMO.
 
+Zgłoszony w górę rzeki jako [mozilla/addons-linter # 6282](https://github.com/mozilla/addons-linter/issues/6282) (RR3, złożony przez Cleo na słowo Setta); wpis w `scripts/lint.mjs` idzie, gdy zwolnienie lintera zamyka go.
+
 ## Rozpoznaj to jeszcze raz
 
 Walidator, który odrzuca API własną dokumentację przeglądarki oferuje w tej wersji manifest; schemat z jedną nazwą funkcji dla dwóch wersji manifest.

@@ -15,6 +15,7 @@ Dla deweloperów i współtwórców: jak idzie praca (devlog), co się stało (c
 - [Faza Changelog 0](Changelog-phase-0-pl)
 - [Faza Changelog 1](Changelog-phase-1-pl)
 - [Faza Changelog 2](Changelog-phase-2-pl)
+- [Faza Changelog 3](Changelog-phase-3-pl)
 
 ## Almanac
 
