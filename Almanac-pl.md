@@ -24,9 +24,9 @@ To, czego się nauczyliśmy, jak w BOS i P _ JOL _ ROLL. Problem, który spotka�
 - [ai-mode-swapped-pair](Almanac-ai-mode-swapped-pairs-pl): Tryb AI uratował każde pytanie po swojej odpowiedzi, 1, 0, 3, 2, 5, 4
 - [pasza - zbyt - szybko](Almanac-feed-too-quickly-pl): pierwszy ciąg paszy odmówił przez GitHub, "złożone zbyt szybko"
 - [feed-edit-odmówiono](Almanac-feed-edit-refused-pl): token workflow 's odmówił edycji notatki, a bieg zatrzymany
-- [linter-userscripts-register](Almanac-linter-userscripts-register-pl): Linter AMO wywołuje userScripts.register usunięty w MV3
+- [linter-userscript-register](Almanac-linter-userscripts-register-pl): Linter AMO 's calls userScripts.register usunięty w MV3
 - [webdriver-moz-extension](Almanac-webdriver-moz-extension-pl): WebDriver nie może otworzyć własnych stron rozszerzenia
-- [vite-glob-before-import](Almanac-vite-glob-before-imports-pl): import globa przebiega przed przywozem opisanym powyżej
-- [ignorowane -site-dir](Almanac-ignored-site-dir-pl): folder strony publicznej został zignorowany jako wyjście MkDocs
-- [shims-with-eval](Almanac-shims-with-eval-pl): a dependency's shims brought eval into the build
+- [vite-glob-before-import](Almanac-vite-glob-before-imports-pl): import glob prowadzony przed przywozem napisanym powyżej
+- [ignorowane-site-dir](Almanac-ignored-site-dir-pl): folder strony publicznej został zignorowany jako wyjście MkDocs
+- ](Almanac-shims-with-eval-pl): napisy24 - nowy wymiar napisów:
 - [licencje - spełnione](Almanac-licenses-met-pl): spełnione dwie licencje, LGPL- 3.0 wewnątrz rozszerzenia MPL- 2.0
