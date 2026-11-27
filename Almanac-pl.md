@@ -1,0 +1,25 @@
+[Angielski](Almanac) · **Polski**
+
+*Przetłumaczone maszyną ze strony angielskiej, która jest tą, której można ufać. Wygenerowane z [docs/almanac/README.md](https://github.com/radiokociamuzyka/save-my-chat/blob/master/docs/almanac/README.md); edytuj źródło, nie tę stronę.*
+
+---
+
+# almanac
+
+To, czego się nauczyliśmy, jak w BOS i P _ JOL _ ROLL. Problem, który spotkał się i rozwiązał, trafia tutaj, więc następny jest rozpoznawany szybciej.
+
+| Gdzie | Co |
+| --- | --- |
+| `cataclistics/<case>.md` | jeden przypadek na stronę: co się stało, dlaczego, jak został rozwiązany, jak rozpoznać go ponownie; gotowy, aby stać się problem GitHub lub dyskusji Q & A (faza 2) |
+| `solutions/<topic>.md` | jedna strona na temat, linia na przypadek, który należy do niego |
+
+## Przypadki
+
+- [gecko-id-format](Almanac-gecko-id-format-pl): domena nie jest add-on id
+- [odwrócenie-ogrodzenie-i-rury](Almanac-turndown-fences-and-pipes-pl): odwrócenie zamyka płoty wcześnie i rozdziela komórki stołowe
+- [lost-user-messages](Almanac-lost-user-messages-pl): Tryb AI zapisany bez wiadomości użytkownika
+- [wersja - hook-merges](Almanac-version-hook-merges-pl): hak wersji uderzył połączenie, zreformatował manifest, wystawił więcej niż wersja
+- [dependiabot-branch-drift](Almanac-dependabot-branch-drift-pl): dependiabot 's branch left behind, half the workflows updated
+- [copilot-read-blind](Almanac-copilot-reader-blind-pl): czytnik Copilot nie widział żadnych wiadomości na stronie na żywo
+- [ai-mode-swapped-pair](Almanac-ai-mode-swapped-pairs-pl): Tryb AI uratował każde pytanie po swojej odpowiedzi, 1, 0, 3, 2, 5, 4
+- [pasza - zbyt - szybko](Almanac-feed-too-quickly-pl): pierwszy ciąg paszy odmówił przez GitHub, "złożone zbyt szybko"

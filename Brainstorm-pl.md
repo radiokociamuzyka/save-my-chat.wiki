@@ -1,0 +1,11 @@
+[Angielski](Brainstorm) · **Polski**
+
+*Przetłumaczone maszyną ze strony angielskiej, która jest tą, której można ufać. Wygenerowane z [docs/devlog/BRAINSTORM.md](https://github.com/radiokociamuzyka/save-my-chat/blob/master/docs/devlog/BRAINSTORM.md); edytuj źródło, nie tę stronę.*
+
+---
+
+# BRAINSTORM: pytania otwarte
+
+Pytania do właściciela, `## Q<n>. <title>`, każdy z *Lean:* (co agent wybrałby). Odpowiedź w [ORDERS.md](https://github.com/radiokociamuzyka/save-my-chat/blob/master/docs/devlog/ORDERS.md) (lub w czacie); odpowiedzi na pytania przenieść słowo słowo do `docs/changelog/phase-<n>.md` z ich **Decyzja:**.
+
+Q1 - Q6 otrzymano odpowiedź (faza zmiennych 0), Q7 - Q11 (faza zmiennych 1). Nie ma wątpliwości.

@@ -1,0 +1,14 @@
+**English** · [Polski](Brainstorm-pl)
+
+*Generated from [docs/devlog/BRAINSTORM.md](https://github.com/radiokociamuzyka/save-my-chat/blob/master/docs/devlog/BRAINSTORM.md); edit the source, not this page.*
+
+---
+
+# BRAINSTORM: open questions
+
+Questions for the owner, `## Q<n>. <title>`, each with a *Lean:* (what the
+agent would pick). Answer in [ORDERS.md](https://github.com/radiokociamuzyka/save-my-chat/blob/master/docs/devlog/ORDERS.md) (or in the chat);
+answered questions move word for word into `docs/changelog/phase-<n>.md`
+with their **Decision:**.
+
+Q1-Q6 were answered (changelog phase 0), Q7-Q11 (changelog phase 1). No question is open.

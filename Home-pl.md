@@ -1,0 +1,39 @@
+# save-my-chat wiki
+
+Dla deweloperów i ofiarodawców: jak idzie praca (devlog), co się stało (changelog) i czego nauczył się trudną drogą (almanac). Dokumentacja użytkownika jest na Read the Docs.
+
+## Devlog
+
+- [Vision](Vision-pl)
+- [Roadmap](Roadmap-pl)
+- [TODO](TODO-pl)
+- [Brainstorm](Brainstorm-pl)
+- [Propozycje](Proposals-pl)
+
+## Changelog
+
+- [Faza Changelog 0](Changelog-phase-0-pl)
+- [Faza Changelog 1](Changelog-phase-1-pl)
+- [Faza Changelog 2](Changelog-phase-2-pl)
+
+## Almanac
+
+- [Almanac](Almanac-pl)
+
+## Almanaki
+
+- [Almanac ai mode swapped pair](Almanac-ai-mode-swapped-pairs-pl)
+- [Almanac copilot reader blind](Almanac-copilot-reader-blind-pl)
+- [Almanac dependabot branch drift](Almanac-dependabot-branch-drift-pl)
+- [Almanac feed zbyt szybko](Almanac-feed-too-quickly-pl)
+- [Almanac gecko id format](Almanac-gecko-id-format-pl)
+- [Almanac stracił komunikaty użytkownika](Almanac-lost-user-messages-pl)
+- [Odwrócone ogrodzenia i rury Almanac](Almanac-turndown-fences-and-pipes-pl)
+- [Almanac wersja hak łączy](Almanac-version-hook-merges-pl)
+
+## Tematy Almanac
+
+- [Almanac topic flow](Almanac-topic-flow-pl)
+- [Almanac topic manifest](Almanac-topic-manifest-pl)
+- [Almanac topic markdown](Almanac-topic-markdown-pl)
+- [Czytniki tematów Almanac](Almanac-topic-readers-pl)

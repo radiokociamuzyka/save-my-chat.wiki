@@ -1,1 +1,39 @@
-Welcome to the save-my-chat wiki!
+# save-my-chat wiki
+
+For developers and contributors: how the work goes (the devlog), what happened (the changelog) and what was learnt the hard way (the almanac). The user's documentation is on Read the Docs.
+
+## Devlog
+
+- [Vision](Vision)
+- [Roadmap](Roadmap)
+- [TODO](TODO)
+- [Brainstorm](Brainstorm)
+- [Proposals](Proposals)
+
+## Changelog
+
+- [Changelog phase 0](Changelog-phase-0)
+- [Changelog phase 1](Changelog-phase-1)
+- [Changelog phase 2](Changelog-phase-2)
+
+## Almanac
+
+- [Almanac](Almanac)
+
+## Almanac cases
+
+- [Almanac ai mode swapped pairs](Almanac-ai-mode-swapped-pairs)
+- [Almanac copilot reader blind](Almanac-copilot-reader-blind)
+- [Almanac dependabot branch drift](Almanac-dependabot-branch-drift)
+- [Almanac feed too quickly](Almanac-feed-too-quickly)
+- [Almanac gecko id format](Almanac-gecko-id-format)
+- [Almanac lost user messages](Almanac-lost-user-messages)
+- [Almanac turndown fences and pipes](Almanac-turndown-fences-and-pipes)
+- [Almanac version hook merges](Almanac-version-hook-merges)
+
+## Almanac topics
+
+- [Almanac topic flow](Almanac-topic-flow)
+- [Almanac topic manifest](Almanac-topic-manifest)
+- [Almanac topic markdown](Almanac-topic-markdown)
+- [Almanac topic readers](Almanac-topic-readers)

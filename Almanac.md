@@ -1,0 +1,26 @@
+**English** · [Polski](Almanac-pl)
+
+*Generated from [docs/almanac/README.md](https://github.com/radiokociamuzyka/save-my-chat/blob/master/docs/almanac/README.md); edit the source, not this page.*
+
+---
+
+# almanac
+
+What was learnt the hard way, as in BOS and P_JOL_ROLL. A problem met and
+solved gets its case here, so the next one is recognised faster.
+
+| Where | What |
+| --- | --- |
+| `cataclistics/<case>.md` | one case per page: what happened, why, how it was solved, how to recognise it again; ready to become a GitHub issue or a Q&A discussion (phase 2) |
+| `solutions/<topic>.md` | one page per topic, a line per case that belongs to it |
+
+## Cases
+
+- [gecko-id-format](Almanac-gecko-id-format): a domain is not an add-on id
+- [turndown-fences-and-pipes](Almanac-turndown-fences-and-pipes): turndown closes fences early and splits table cells
+- [lost-user-messages](Almanac-lost-user-messages): AI Mode saved without the user's messages
+- [version-hook-merges](Almanac-version-hook-merges): the version hook bumped a merge, reformatted the manifest, staged more than the version
+- [dependabot-branch-drift](Almanac-dependabot-branch-drift): dependabot's branch left behind, half the workflows updated
+- [copilot-reader-blind](Almanac-copilot-reader-blind): the Copilot reader saw no messages on the live page
+- [ai-mode-swapped-pairs](Almanac-ai-mode-swapped-pairs): AI Mode saved every question after its answer, 1,0,3,2,5,4
+- [feed-too-quickly](Almanac-feed-too-quickly): the first feed run refused by GitHub, "submitted too quickly"
