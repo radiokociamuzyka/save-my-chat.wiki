@@ -13,7 +13,7 @@
 
 Selenium testuje obciążenie `dist/extension/` jako tymczasowe add-on, ustawia swój adres wewnętrzny z preferencjami `extensions.webextensions.uuids` i otwiera `moz-extension://<uuid>/options/options.html`. Każdy adres `driver.get()` nie powiódł się: `UnsupportedOperationError: Navigation to "moz-extension://…" is not allowed in this context`. Firefox utrzymuje nawigację WebDriver do zawartości internetowej; strona rozszerzenia nie jest tym. Pytanie Firefox o chromowy kontekst nie powiodło się: `Argument --remote-allow-system-access can't be set via capabilities`.
 
-Jeszcze dwie rzeczy Firefox snap (Ubuntu) dodaje: geckodriver odmawia owijania `/usr/bin/firefox` ("binarny nie jest wykonywalny Firefox"), a przeglądarka nie widzi systemu `/tmp`, więc plik do wysłania musi leżeć gdzieś, gdzie może czytać.
+Jeszcze dwie rzeczy Firefox snap (Ubuntu) dodaje: geckodriver odmawia owijania `/usr/bin/firefox` ("binarny nie jest wykonywalny Firefox"), a przeglądarka nie widzi systemu `/tmp`, więc plik do wysłania musi leżeć gdzieś, gdzie może przeczytać.
 
 ## Roztwór
 
@@ -21,4 +21,4 @@ sam geckodriver jest uruchamiany z `--allow-system-access` (`ServiceBuilder().ad
 
 ## Rozpoznaj to jeszcze raz
 
-Test WebDriver, który może dotrzeć do stron `about:` lub `moz-extension:` tylko poprzez kliknięcie przez własny interfejs przeglądarki; "niedozwolone w tym kontekście".
+Test WebDriver, który może dotrzeć do stron `about:` lub `moz-extension:` tylko poprzez kliknięcie na własny interfejs przeglądarki; "niedozwolone w tym kontekście".

@@ -6,12 +6,12 @@
 
 # Czeki nie mogły powstać podczas wykonywania zadań
 
-- **Poznany:** 2026-11-28, faza 5, pchanie, podczas gdy Sett 's `task run` utrzymywał otwartą bramę debugowania.
+- **Poznany:** 2026-11-28, faza 5, pchanie podczas gdy Sett 's `task run` utrzymywał otwartą bramę debugowania.
 - **Temat:** [badanie](Almanac-topic-testing-pl)
 
 ## Co się stało
 
-Hak przedpush działa `npm run verify`, którego `lint:ext` wbudowało rozszerzenie w `dist/extension/` i go podłączyło. Sett 's `task run` oglądał ten sam projekt: Vite odmówił drugiej budowy, "Found another Vite build process for this project", i pchnięcie zatrzymało. Gdyby został przepuszczony przez (`--bypass-lock`), budowa wydania byłaby nadpisana przez debug budowy Firefox był uruchomiony, i wziął bramę w dół.
+Hak przedpush działa `npm run verify`, którego `lint:ext` zbudował rozszerzenie na `dist/extension/` i go podłączył. Sett 's `task run` oglądał ten sam projekt: Vite odmówił drugiej budowy, "Found another Vite build process for this project", i pchnięcie zatrzymało. Gdyby został przepuszczony przez (`--bypass-lock`), budowa wydania byłaby nadpisana przez debug budowy Firefox był uruchomiony, i wziął bramę w dół.
 
 ## Co robić
 

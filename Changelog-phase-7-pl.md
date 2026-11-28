@@ -18,7 +18,7 @@ Faza 6, uwolnienie dla wszystkich (1.0.0), czeka na fazy 7-9 (Q16).
 
 A w czacie: "Q16 odpowiedział, zadanie ponownie uruchomione, kontynuować"
 
-**Decyzja:** a), a odczyt Setta jest poprawny: 1.0.0 przychodzi, gdy to, co zostało w fazach 7, 8 i 9 jest zrobione; faza 6 jest ostatnim. Tymczasem wersje następują po fazie pracy, 0.7.x teraz. Faza 7 otwiera się, mały krok na raz, każdy próbował przez bramkę debugowania, zanim zostanie zaznaczony.
+**Decyzja:** a), a odczyt Setta jest poprawny: 1.0.0 przychodzi, gdy to, co zostało w fazach 7, 8 i 9 jest zrobione; faza 6 jest ostatnim. Tymczasem wersje następują po fazie pracy, 0.7.x teraz. Faza 7 otwiera się, mały krok na raz, każdy próbowany przez bramkę debug przed jest zaznaczony.
 
 ## 2026-11-28, brama podłączona ponownie (czat, słowo w słowo)
 
@@ -55,4 +55,19 @@ Sett 's order (word for word in `phase-6.md`): "after finish that phase continue
 - **Google AI Studio** oraz **NotebookLM** (przeniesiona do `notebook.google.com`): opcjonalne czytniki, ich nagłówki i myśli zostały pominięte; zwroty AI Studio, narysowane tylko na ekranie, nauczyły zestaw do wypełnienia wiadomości przechowywanej przed jej zawartością.
 - **Copilot (Microsoft), Perplexity, Mistral Le Chat, HuggingChat** oraz **Sett 's Gradio space** czekać: Sett jest z nich podpisany w `task run` Firefox (przestrzeń prosi o logowanie tulenie twarzy), więc nie można było zobaczyć czatu.
 - Czytelnicy czytają na żywo `verified: true` w `chats.yaml`.
+
+## 2026-11-28, signed-in four (czat, słowo w słowo)
+
+> so let's bring these readers too. proceede please
+
+> alright, besides gradio everywhere you can do what has to be done
+
+**Decyzja:** Zapis; każdy odczyt na żywo przez bramę, opcjonalny czytnik każdy:
+
+- **Microsoft Copilot**, teraz w `copilot.com` (`copilot.microsoft.com` zadeklarowane zbyt): jego pytania i odpowiedzi id test, ekran czytelnik "Powiedział:" / "Copilot powiedział:" pominięto.
+- **Mistral Le Chat**: by authority role and message id, chats and "Vibe Work" (`/work/`); a code block 's language header leadout (18 messages read).
+- **Perplexity**: jego rozmowy są teraz sesjami (`/session/<id>`); pytanie jest bańką i końcowym tekstem odpowiedzi, pozostałe kroki. Jego długie wątki nie są jeszcze w całości odczytywane: wypełnia starsze bloki tylko na prawdziwym zwoju (things-to-check).
+- **Przytulanie Rozmowa**: według rodzaju wiadomości i roli, brak panelu narzędzi odpowiedzi.
+- Oświadczenie o ochronie prywatności, instrukcja obsługi i lista sklepów, które wymieniają je wszystkie; streszczenie AMO zmieniło się wraz z nim (Sett 's to copy in).
+- Przestrzeń Gradio, Sett na razie musi odejść, czeka z Q15 a.
 

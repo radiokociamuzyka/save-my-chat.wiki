@@ -11,11 +11,11 @@
 
 ## Co się stało
 
-Po zamknięciu Firefox, `task run` otworzył okno dialogowe Firefox mówiące, że jego profil nie istnieje. Firefox na Ubuntu jest snap, i snap ma `/tmp` własnego; `web-ext run` sprawia, że tymczasowy profil w systemie `/tmp`, którego snap Firefox nie widzi.
+Po zamknięciu Firefox, `task run` otworzył okno dialogowe Firefox mówiące, że jego profil nie istnieje. Firefox na Ubuntu jest snap, a snap ma `/tmp` własnego; `web-ext run` robi tymczasowy profil w systemie `/tmp`, którego snap Firefox nie może zobaczyć.
 
 Testy w prawdziwym Firefox spotkały się już z tym samym `/tmp` ([webdriver-moz-extension](Almanac-webdriver-moz-extension-pl)) i zostały tam naprawione; `task run` nie były ponownie przeglądane, ponieważ Cleo nigdy go nie prowadził.
 
 ## Co robić
 
 - Firefox działa na profilu w projekcie, `dist/firefox-profile/` (`--firefox-profile`, `--profile-create-if-missing`, `--keep-profile-changes`): snap widzi go, i zachowuje loginy webapps pomiędzy biegami, których brama debugowania potrzebuje.
-- Lekcja, którą spotkał jeden sposób uruchomienia Firefox jest sprawdzana z każdym innym sposobem rozpoczęcia projektu (testy, `task run`, wydanie).
+- Lekcja, na którą składa się jeden ze sposobów uruchomienia Firefox, jest sprawdzana z każdym innym sposobem rozpoczęcia projektu (testy, `task run`, wydanie).

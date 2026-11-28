@@ -24,13 +24,13 @@ Tylko dodatki. Słowa właściciela są trzymane w tajemnicy.
 
 > great! ready for next steps then. the project's documentation setups on readthedocs is almost ready, waiting for it's setup files. continue
 
-**Decyzja:** `.readthedocs.yaml` i `mkdocs.yml` budują dokumentację projektu z MkDocs and Material: podręcznik użytkownika (instalacja, oszczędzanie, czytnik, który coś pomija, prywatność) i przewodniki deweloperów; devlog, changelog i almanac pozostają wiki. Usterka kanału po v0.2.13 (edycja własnej notatki odmówionej) jest ustalona: ogłoszenia są napisane raz, a odmowa nie zatrzymuje już biegu.
+**Decyzja:** `.readthedocs.yaml` i `mkdocs.yml` budują dokumentację projektu z MkDocs and Material: podręcznik użytkownika (instalacja, oszczędzanie, czytnik, który coś pomija, prywatność) i przewodników deweloperów; devlog, changelog i almanac pozostają wiki. Usterka kanału po v0.2.13 (edycja własnej notatki odmówionej) jest ustalona: ogłoszenia są napisane raz, a odmowa nie zatrzymuje biegu.
 
 ## 2026-11-27, właściciel po v0.2.21 upublicznił (czat, słowo w słowo)
 
 > alright! all wents public, continue
 
-**Decyzja:** na żywo po wydaniu v0.2.21: Przeczytaj Docs buduje podręcznik na https://save-my-chat.readthedocs.io, Wiki jest publikowana w języku angielskim i polskim, a trzeci ciąg transmisji opublikował dwie brakujące notatki wydania i trzy brakujące sprawy almanac, z niczym nie odmówiono. Adres wchodzi do README, Wiki 's Home i `mkdocs.yml`; następna strona jest statyczna na `github-pages`.
+**Decyzja:** na żywo po wydaniu v0.2.21: Przeczytaj Docs buduje podręcznik na https://save-my-chat.readthedocs.io, Wiki jest publikowana w języku angielskim i polskim, a trzeci ciąg transmisji opublikował dwie brakujące notatki wydania i trzy brakujące sprawy almanac, z niczego nie odmówiono. Adres wchodzi do README, Wiki 's Home i `mkdocs.yml`; następna strona jest statyczna na `github-pages`.
 
 ## 2026-11-27, właściciel RR i fazy 3 (czat, słowo w słowo)
 

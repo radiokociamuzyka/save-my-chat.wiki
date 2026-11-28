@@ -15,6 +15,6 @@ Każde połączenie z wydaniami `master`, a zadanie wydania `amo` przekazuje wer
 
 ## Co robić
 
-- Prędkość jest pauzą, a nie błędem wydania: `amo.sh` podaje ją jako ostrzeżenie w podsumowaniu przebiegu i dobrze się kończy, więc co następuje po wydaniu nadal działa. Wersja nie została wysłana do AMO przez następne wydanie lub poprzez uruchomienie zadania ponownie, gdy AMO pozwoli. Każda inna odmowa nadal zawodzi.
+- Prędkość jest pauzą, a nie błędem wydania: `amo.sh` podaje ją jako ostrzeżenie w podsumowaniu przebiegu i dobrze się kończy, więc co następuje po wydaniu nadal działa. Wersja nie została wysłana do AMO przez następne wydanie lub przez uruchomienie zadania ponownie, gdy AMO pozwoli. Każda inna odmowa nadal zawodzi.
 - Co zależy od wydania AMO wysyłanie powinno być tylko wysyłanie: witryny, wiki i paszy są o wydaniu GitHub.
 - Releases close together hit the AMO 's limit: less merges into `master` in a day, or leases that don' t all go to AMO, keep under it.

@@ -36,7 +36,7 @@ Dla deweloperów i współtwórców: jak idzie praca (devlog), co się stało (c
 - [Almanac feed zbyt szybko](Almanac-feed-too-quickly-pl)
 - [Katalog Almanac dodaj plik właścicieli wyszukanych](Almanac-folder-add-swept-owners-file-pl)
 - [Almanac gecko id format](Almanac-gecko-id-format-pl)
-- [Almanac zignorował stronę dir](Almanac-ignored-site-dir-pl)
+- [Almanac ignorował stronę dir](Almanac-ignored-site-dir-pl)
 - [Almanac licences met](Almanac-licenses-met-pl)
 - [Almanac linter userscripts register](Almanac-linter-userscripts-register-pl)
 - [Almanac stracił komunikaty użytkownika](Almanac-lost-user-messages-pl)

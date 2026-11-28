@@ -101,10 +101,10 @@ Każdy element jest jednym commit na `dev/<name>` (`dev/Cleo`, lub `dev/Sarverot
 - [x] Licencje spotkały się w fazie 4 (LGPL- 3.0 w MPL- 2.0) przypadku almanac: co każdy pyta, jak rozszerzenie spełnia go
 - [x] Biblioteka zapakowana w jeden `.zip`: każdy czat jako Markdown i JSON, w folderach pobierania (kopia zapasowa)
 - [x] Rozmowy na liście webapp znalezione na jej stronie: linki pasujące do adresów czatu w `chats.yaml`, lub własne czytelniki `list()`
-- [x] Gromadzenie ich po kolei do biblioteki, po kliknięciu przez użytkownika: każdy otwarty w taśmie tła, odczyt, zamknięty; postęp, przystanek, a następnie zip
+- [x] Gromadzenie ich po kolei do biblioteki, po kliknięciu przez użytkownika: każdy otwarty w karcie tła, czytaj, zamknięty; postęp, przystanek, a następnie zip
 - [x] Opcjonalne czytniki: czytnik przesłany ze swoimi gospodarzami opcjonalne pozwolenie, przyznane z zakładki Czytniki (`status: optional`)
 - [x] Readers of ChatGPT, Claude and Gemini, fakultatywny, z ich znanej struktury strony (niezweryfikowane); Claude revided to Sett 's rows (RR7)
-- [x] Listy i rozmowy załadowane w całości, zanim zostaną przeczytane: przewinięte do końca, załadowane i czekać, aż nie nadejdzie więcej (RR7)
+- [x] Listy i rozmowy załadowane w całości zanim zostaną przeczytane: przewinięte do ich końca, załadować i czekać, aż nie nadejdzie więcej (RR7)
 - [x] Gromadzenie się w oknie własnym, gdzie wyświetlany jest czat (RR7)
 - [x] Lista ChatGPT załadowana w całości: krok do tyłu przed każdym przewijaniem do jego końca, trzy ciche rundy, każdy czat widziałem przechowywane (RR8)
 - [x] ChatGPT odczytuje wiersze transkrypcji, wiersze Claude 'a `human` / `assistant` (RR8)
@@ -134,10 +134,10 @@ Małe kroki, każdy wypróbowany przez bramkę debugowania zanim zostanie zaznac
 - [ ] Cały długi czat czytany do końca na żywo i szybciej: 500 wiadomości wziął 17 min, ChatGPT własne tempo ładowania; zbieranie oczekujących (strona wydarzenia utrzymywane przy życiu w międzyczasie?) sprawdzone
 - [ ] Ten sam koniec dla list: pole nie może zejść dalej po przerwie
 - [x] Historia AI Mode: jego wątki wymienione z ich przycisków (`data-thread-id`, wirtualna lista: 215 z 215), każdy otwarty kliknięciem po zebraniu i zapisaniu pod adresem listy (`smc-thread`); adres nie może otworzyć wątku (`mtid` nie jest identyfikatorem wątku)
-- [ ] Notebooki w trybie AI (`button[data-journey-id]`, 12)
+- [ ] Notebooki Mode AI (`button[data-journey-id]`, 12)
 - [x] Czytnik DeepSeek, opcjonalny: `.ds-message` with or without `.ds-markdown`, keyed by its virtual list; live: 12 chats listed, a 26-message chat read whole (5 at once)
-- [ ] DeepSeek 's Cloudflare Check spotkał się podczas zbierania; DeepThink rozumowanie odpowiedzi
-- [x] Grok na grok.com, opcjonalnie: jego identyfikatory testowe, pozycje 'Ty' / 'Grok' pozostawione, wyreżyserowane przez `response-<uuid>`; lista z `/history` (czaty boczne są przyciskami); na żywo: 5 czaty, czat komunikacyjny 20 -przeczytaj w całości
+- [ ] DeepSeek 's Cloudflare Check spotkała się podczas zbierania; DeepThink' s answer
+- [x] Grok na grok.com, opcjonalnie: jego identyfikatory testowe, pozycje 'Ty' / 'Grok' pominięte, wyreżyserowane przez `response-<uuid>`; lista z `/history` (czaty boczne są przyciskami); na żywo: 5 czaty, czat komunikacyjny 20 -przeczytaj w całości
 - [x] Grok na x.com, opcjonalnie: X 's turns (`data-turn-id`), część użytkownika i kwantyfikowalna odpowiedź (grok.com' s ids); lista z `/i/grok/history`; na żywo: 5 chats, te same wiadomości 20 jak na grok.com
 - [ ] Próbki stron każdej webapp z akcji publicznych Listy Sett w `resources/samples/.map.json`, zapisane przez bramkę `sample`; testy odczytywania ich jako oprawy
 - [x] Wzory każdego czytelnika sprawdzone na live webapp, `verified: true` w `chats.yaml`: AI Mode, GitHub Copilot, ChatGPT, Claude, Gemini (jego lista i tytuł stały), DeepSeek, AI Studio, Grok, Grok na X, NotebookLM
@@ -152,7 +152,9 @@ Małe kroki, każdy wypróbowany przez bramkę debugowania zanim zostanie zaznac
 ## Faza 9: więcej webapp
 
 - [x] Google AI Studio (obraca się przez rolę, nagłówki i myśli pominięte, czytaj w całości) i NotebookLM (teraz notebook.google.com), opcjonalne czytniki, na żywo
-- [ ] Czytnik dla siebie `planned` czat `resources/data/chats.yaml` (PP2): Microsoft Copilot, Perplexity, Mistral Le Chat, Przytulanie Czat - każdy czeka na czat Sett jest zalogowany do; Pomocnik Google Colab
+- [x] Microsoft Copilot (teraz copilot.com), Perplexity (sesje), Mistral Le Chat (czaty i Vibe Work), HuggingChat: opcjonalne czytniki, czytaj na żywo
+- [ ] Długie wątki Perplexity odczytują się w całości: posiada widok na dole i wypełnia starsze bloki tylko na prawdziwym zwoju
+- [ ] Pomocnik Google Colab
 - [ ] Self-host czytniki webapps na adres typ użytkownika, `https://*/*` i `http://*/*` opcjonalne (Q15 a), z pierwszym z nich: Sett 's Gradio space (prosi o Huging Face logowanie: czat w nim najpierw), Open WebUI
 - [ ] WebMCP: narzędzia bramy oferowane agentowi w przeglądarce, kiedy Firefox ma `navigator.modelContext` (PP3, zatwierdzony)
 

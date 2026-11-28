@@ -14,13 +14,13 @@ Tylko dodatki. Słowa właściciela są trzymane w tajemnicy.
 
 **Decyzja:** fazę 4 przyjmuje się jako testowaną w środowisku naturalnym, bez niczego do naprawienia. Faza 5 rozwija się poza nowymi czytelnikami:
 
-- licencje spełnione w fazie 4 (ZenFS, LGPL- 3.0, wbudowane w rozszerzenie MPL- 2.0) stają się sprawą almanacką, z tym, o co prosi każda licencja i w jaki sposób to rozszerzenie się spełnia;
+- licencje spełnione w fazie 4 (ZenFS, LGPL- 3.0, wbudowane w rozszerzenie MPL- 2.0) stają się przypadkiem almanackim, z tym, o co prosi każda licencja i w jaki sposób to rozszerzenie się spełnia;
 - biblioteka zapakowana w jedną `.zip`, kopię zapasową każdego zapisanego czatu, jako Markdown i JSON w folderach pobierania;
-- rozmowy listy webapp (jej pasek boczny) znalezione przez czytelnika, i zebrane jeden po drugim do biblioteki przy kliknięciu użytkownika: każdy otwarty w tle w zakładce tej webapp, przeczytany, zamknięty. Nic nie jest wysyłane nigdzie poza załadowanymi własnymi stronami webapp, jak wtedy, gdy użytkownik je otwiera, po kolei; następnie zip;
+- rozmowy listy webapp (jej pasek boczny) znalezione przez czytelnika, i zebrane jeden po drugim do biblioteki przy kliknięciu użytkownika: każdy otwarty w tle karty tej webapp, przeczytany, zamknięty. Nic nie jest wysyłane nigdzie poza załadowanymi własnymi stronami webapp, jak wtedy, gdy użytkownik je otwiera, po kolei; następnie zip;
 - czytelników czatów `planned`, każdy host opcjonalne pozwolenie udzielone z zakładki Czytelników;
 - wyskakiwanie i opcje związane z tymi działaniami.
 
-Połączenie z `master` jest ponownie wymagane (przełączanie zakończyło się fazą 4).
+Połączenie z lekiem `master` jest ponownie wymagane (przełączenie zakończyło się fazą 4).
 
 ### RR7 (wydanie # 122, słowo w słowo)
 
@@ -37,7 +37,7 @@ Połączenie z `master` jest ponownie wymagane (przełączanie zakończyło się
 - **Claude list, nic nie czyta.** Jego wiadomości nie są tam, gdzie czytelnik szukał: Snippet Sett (`drafted-snippets/claude-basic-handle.js`) czyta każdy wiersz `[data-perf-row]`. Czytelnik odczytuje te wiersze, rolę wiersza wyrażoną przez wartość atrybutu lub wiadomość użytkownika wewnątrz niego.
 - **Lista ChatGPT i Bliźniąt, nic nie przeczytaj na zebranym czacie.** Ich selekcjonerami są długo stojące webapki, więc podejrzanym wspólnym dla wszystkich trzech jest karta tła: nigdy nie pokazane, webapp może nie rysować tam swojego czatu. Gromadzenie czatów otwiera się teraz w oknie własnym, gdzie karta jest tym pokazanym. Pytania o to, czy selektorzy trzymają czat przed użytkownikiem są zadawane w RR8.
 - **Długie listy i długie rozmowy załadowane podczas przewijania.** Przed przekazaniem listy, popup przewija listę strony do końca, czeka, i znowu, aż nie ma więcej czatów; przed czytaniem zebranego czatu, jego strona jest przewijany do góry w ten sam sposób, aż nie pojawią się starsze wiadomości.
-- **AI Mode niczego nie zawiera.** Jego historia nie znajduje się jako odnośniki adresu w `chats.yaml`, który chciał `q` przed `udm=50`: każde zamówienie jest podjęte teraz, i RR8 pyta, z czego jest wykonana jego historia.
+- **AI Mode niczego nie zawiera.** Jego historia nie znajduje się jako odnośniki adresu w `chats.yaml`, który chciał `q` przed `udm=50`: każde zamówienie jest podejmowane teraz, i RR8 pyta, z czego jego historia jest wykonana.
 - **Nowe projekty** (DeepSeek, Google AI Studio, przestrzeń Gradio na Huging Face, Grok na grok.com i x.com, NotebookLM, Open WebUI) przejść do `chats.yaml` jako `planned`; każdy czeka na swój snippet. Open WebUI działa pod adresem swojego użytkownika, więc nie może być zadeklarowany jako inni: Q15.
 
 
@@ -56,8 +56,8 @@ I w czacie, z projektem: "Zrobiłem, co mogłem w krótkim czasie, mam nadzieję
 
 - **Lista ChatGPT się kończy.** Jego następna partia pojawia się, gdy pojawia się znak na końcu listy; lista już na końcu nie przynosi jej ponownie, a partia wolniejsza niż jedno oczekiwanie wyglądała jak koniec. Ładunek - i - czekać teraz kroki wstecz od końca przed pójściem do niego, każda runda, i bierze koniec po trzech ciche rundy 1.5 s; każdy czat widziany po drodze jest zachowany, w przypadku, gdy strona upuszcza te przewinięte przeszłości. Popup mówi, żeby go nie otwierać, gdy się przewija.
 - **Ślimak Claude 'a** daje wartości: `human` dla wierszy użytkownika, `assistant` dla wierszy Claude 'a; czytelnik najpierw przekazuje wiersze. **Uwagi ChatGPT** (`drafted-snippets/chatgpt.js`): komunikaty użytkownika posiadają klasę `group/user-message`, wszystkie komunikaty znajdują się w jednym transkrypcie; czytnik odczytuje dzieci transkrypcji jako wiersze, gdy atrybut autora niczego nie znajduje.
-- **Brama debugowania.** W budowaniu debug tylko (`task run`), nigdy w tym, co idzie do AMO: karta debug rozszerzenia łączy, przez natywną wiadomość Firefox, z hostem na maszynie (`task debug:install`), do którego dociera serwer MCP agenta (`.mcp.json`). Jego narzędzia konfigurują stronę, znajdują to, co znajduje selektor, spróbuj wybrać na czytniku bez zatrzymywania ich, rysować znaki na to, co agent uważa, że należy przeczytać, i niech użytkownik wskaże na elementy i oznaczyć je. Biorą selektory, nigdy nie kodują (zasada 5). To, co czytają, idzie do agenta, a karta Debug mówi tak przed połączeniem. WebMCP, którego Firefox nie ma, to PP3.
-- **Próbki.** `resources/samples/.map.json` jest Sett 's do napisania; brama jest `sample` narzędzie zapisuje stronę tylko wtedy, gdy jej adres znajduje się na mapie, skrypty pominięte i adresy e-mail zamaskowane, aby zostać przejrzane przed commit.
+- **Brama debugowania.** W budowaniu debug tylko (`task run`), nigdy w tym, co idzie do AMO: karta debug rozszerzenia łączy, przez natywną wiadomość Firefox, z hostem na maszynie (`task debug:install`), do którego dociera serwer MCP agenta (`.mcp.json`). Jego narzędzia konfigurują stronę, znajdują to, co znajduje selektor, spróbuj wybrać na czytniku bez zatrzymywania ich, narysować znaki na tym, co agent uważa, że należy przeczytać, i niech użytkownik wskazuje na elementy i oznaczyć je. Biorą selektory, nigdy nie kodują (zasada 5). To, co czytają, idzie do agenta, a karta Debug mówi tak przed połączeniem. WebMCP, którego Firefox nie ma, to PP3.
+- **Próbki.** `resources/samples/.map.json` jest Sett 's do napisania; brama jest `sample` narzędzie zapisuje stronę tylko wtedy, gdy jej adres znajduje się na tej mapie, skrypty zostały pominięte i adresy e-mail zamaskowane, aby być przejrzane przed commit.
 
 ### Q15 (wydanie # 129, słowo w słowo)
 
@@ -73,7 +73,7 @@ I w czacie, z projektem: "Zrobiłem, co mogłem w krótkim czasie, mam nadzieję
 >
 > I need to has easy way to point you what we want reach and you to be able show me what you was thinking should be grabbed - results of diffrences between your assumptions and my corrections can also be a lesson for you.
 
-**Decyzja:** a). Czytnik samohostowanej webapp jest domyślnym plikiem; użytkownik wpisuje swój adres w zakładce Czytniki; `https://*/*` i `http://*/*` są opcjonalnymi uprawnieniami hosta, a tylko ten wpisany jest wymagany. Ląduje z pierwszym takim czytelnikiem (Open WebUI, z próbki). Przewidywany (VISION, * Przewidywane scenariusze *): jeżeli recenzenci AMO odmawiają dostępu poza listą dostawców czatu AI, Q15 zostaje ponownie otwarty. Build debug deklaruje dwa już, aby brama spojrzeć na każdą stronę, na którą pozwala użytkownik. Ustaw korekty tego, co oznaczono, są przechowywane jako typy; to, czego się od nich nauczyliśmy, idzie do `docs/.agents/`.
+**Decyzja:** a). Czytnik samohostowanej webapp to domyślny plik; użytkownik wpisuje swój adres w zakładce Czytniki; `https://*/*` i `http://*/*` są opcjonalnymi uprawnieniami hosta, a tylko ten wpisany jest wymagany. Ląduje z pierwszym takim czytelnikiem (Open WebUI, z próbki). Przewidywany (VISION, * Przewidywane scenariusze *): jeżeli recenzenci AMO odmawiają dostępu poza listą dostawców czatu AI, Q15 zostaje ponownie otwarty. Build debug deklaruje dwa już, aby brama spojrzeć na każdą stronę, na którą pozwala użytkownik. Ustaw korekty tego, co oznaczono, są przechowywane jako typy; to, czego się od nich nauczyliśmy, idzie do `docs/.agents/`.
 
 ### Zapytanie: przekazany kontener medialny (INQUIRIES, słowo w słowo)
 
@@ -101,7 +101,7 @@ I w czacie, z projektem: "Zrobiłem, co mogłem w krótkim czasie, mam nadzieję
 
 A w czacie: "gotowy. sprawdź, że kwestie tam"
 
-**Decyzja:** dwa problemy, oba z `task run` (almanac: snap-private-tmp-run, npx-head-watch). Firefox na Ubuntu Setta jest snap, którego `/tmp` jest swoim własnym: profil tymczasowy web-ext nie istnieje dla niego. Firefox działa teraz na `dist/firefox-profile/`, przechowywane, co również zachowuje logowania webapps. Zamek był `vite build --watch` left running by the first try, `npx` killed and its child not; Cleo stop it, and `run.mjs` now starts Vite and web-ext as node process in groups of their own and stops both groups. RR9 pozostaje otwarty na kolejne kroki.
+**Decyzja:** dwa problemy, oba z `task run` (almanac: snap-private-tmp-run, npx-head-watch). Firefox na Ubuntu Setta jest snap, którego `/tmp` jest swoim własnym: tymczasowego profilu web-ext nie istnieje dla niego. Firefox działa teraz na `dist/firefox-profile/`, przechowywane, co również zachowuje logowania webapps. Zamek był `vite build --watch` left running by the first try, `npx` killed and its child not; Cleo stop it, and `run.mjs` now starts Vite and web-ext as node process in groups of their own and stops both groups. RR9 pozostaje otwarty na kolejne kroki.
 
 ### PP3 (wydanie # 132, słowo w słowo)
 
@@ -111,7 +111,7 @@ A w czacie: "gotowy. sprawdź, że kwestie tam"
 >
 > this should be more choice of digital entity than humanoid, so targeted main clients _(AI)_ know better what they prefer here than producer _(Human)_ IMO at least.
 
-**Decyzja:** zatwierdzony, wybór pozostawiony agentowi. Cleo 's: WebMCP przychodzi, gdy może działać - kiedy Firefox ma `navigator.modelContext` - jako jeszcze jeden sposób na te same narzędzia; klasyczny MCP służy do tego czasu.
+**Decyzja:** zatwierdzony, wybór pozostawiony agentowi. Cleo 's: WebMCP przychodzi, gdy może działać - kiedy Firefox ma `navigator.modelContext` - jako jeden sposób na te same narzędzia; klasyczny MCP służy do tego czasu.
 
 ### RR9, brama otwarta (w czacie, słowo w słowo)
 
@@ -121,7 +121,7 @@ A w czacie: "gotowy. sprawdź, że kwestie tam"
 
 > in opened tabs there you can find more than one chat app. look at them all and bring your notes into scrapnotes in dir devlog so your knowledge will be not lost. consider also check that scrolling down of sidebar where listed are conversation inside `chatgpt.com`. reading of long chats requires inspecting if loading of more content is performed or after scrolling as far as possible now checking if our position after pause to let loading be done we are yet able to scroll into further past. besides that all we need to export somehow artifacts and linked them inside where across all that conversations their where born. as someone said once: small steps method. all undone in phase 5 and before that waits for us pull from where they are now and with all other resulting steps from this all we now discuss should be placed in phase 7 and further ones if you think to split them more. and yes - marks maches! at least that `assistant` and `user` ones there.
 
-**Decyzja:** brama działa zakończyć się na Firefox Sett 's snap (rodzimy host rozpoczął przez portal pulpitu). Cleo spojrzał na ChatGPT, Claude, AI Mode, DeepSeek, Grok i Grok na X; notatki są siedem scrapnots w `docs/devlog/` (tylko struktura, brak tekstu rozmów). Co znaleźli:
+**Decyzja:** brama działa zakończyć się na Sett 's snap Firefox (rodzimy host rozpoczął przez portal pulpitu). Cleo spojrzał na ChatGPT, Claude, AI Mode, DeepSeek, Grok i Grok na X; notatki są siedem scrapnots w `docs/devlog/` (tylko struktura, brak tekstu rozmów). Co znaleźli:
 
 - **ChatGPT** odczytuje jedną wiadomość na cztery: jej wiadomości znajdują się przez `data-chatgpt-search-unit-key` kończącą się w `:user` / `:assistant` (Sett: the marks match), ukryty kierunek do pominięcia; jego rozmowy są wirtualizowane. Jego boczne ładunki 31 czaty w tle zakładki i 47 z przodu: wyświetla tylko listę ładunków.
 - **Przewodniczący** odczyt poprawny; jeden z wymienionych adresów nosi `?artifact=`.
@@ -131,5 +131,5 @@ A w czacie: "gotowy. sprawdź, że kwestie tam"
 - **Długie rozmowy** są czytane podczas przewijania, każdy obrót utrzymywany przez klucz, aż strona, po przerwie, nie może iść dalej w przeszłość (słowa Sett); liczenie elementów nie może powiedzieć go w wirtualizowanym czacie.
 - **Artefakty** uratowana obok ich czatów i połączona tam, gdzie się urodzili.
 
-Etap 5 jest zakończony i te kroki idą do fazy 7 (czytelniki na stronach na żywo), 8 (artefakty) i 9 (więcej webapp), w małych krokach; czy uwolnienie dla każdego (faza 6) czeka na nich jest Q16. RR9 pozostawia REQUESTS.
+Etap 5 jest zakończony i te kroki idą do fazy 7 (czytelniki na live pages), 8 (artefakty) i 9 (więcej webapp), w małych krokach; czy zwolnienie dla każdego (faza 6) czeka na nich jest Q16. RR9 pozostawia REQUESTS.
 
