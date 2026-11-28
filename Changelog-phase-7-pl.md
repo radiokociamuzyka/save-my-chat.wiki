@@ -71,3 +71,9 @@ Sett 's order (word for word in `phase-6.md`): "after finish that phase continue
 - Oświadczenie o ochronie prywatności, instrukcja obsługi i lista sklepów, które wymieniają je wszystkie; streszczenie AMO zmieniło się wraz z nim (Sett 's to copy in).
 - Przestrzeń Gradio, Sett na razie musi odejść, czeka z Q15 a.
 
+
+## 2026-11-28, połączenia przekazane na dzień (czat, słowo w słowo)
+
+> so then you can continue without me. I'm today at job on remote job for old colaborator at his company. I took care so we can still talk by window in my pocket to your relm here as tunelling like casual ssh thingy. if anything you need there just ask, but from now you will keep on your side PR merges for new versions today and after every session of using browser try to keep the tabs reducing. anything else as usual but with limited interventions from me - Cleo, i trust that your hands are good hands... regardless the lack of physical hands at all... you know what i mean xd. goodluck and have a fun. please proceede now. thank you in advance
+
+**Decyzja:** na dziś (2026-11-28) Cleo łączy żądania ciągnięcia `development` → `master` sam po przejściu kontroli, każde połączenie wydania; po każdej sesji w przeglądarce zakładki zostały zamknięte. Wszystko inne, jak wcześniej, Sett zapytał tylko w razie potrzeby.

@@ -131,10 +131,12 @@ Małe kroki, każdy wypróbowany przez bramkę debugowania zanim zostanie zaznac
 - [x] Brama ponownie łączy się sama po przedłużeniu, gdy została podłączona (w wersji każdego commit przeładowuje go pod `task run`, zamykając port)
 - [x] Narzędzie `scroll` do bramy: pole do góry lub dołu, jego pozycja przed i po, aby obejrzeć obciążenie webapp
 - [x] Długie czaty zebrane podczas przewijania: każda kolej zachowana przez klucz, przewijana aż do pola, po przerwie, nie może iść dalej w przeszłość (wirtualizowane: ChatGPT, DeepSeek); na żywo: czat ChatGPT, wiadomości 500 w 17 min i nadal będzie
-- [ ] Cały długi czat czytany do końca na żywo i szybciej: 500 wiadomości wziął 17 min, ChatGPT własne tempo ładowania; zbieranie oczekujących (strona wydarzenia utrzymywane przy życiu w międzyczasie?) sprawdzone
-- [ ] Ten sam koniec dla list: pole nie może zejść dalej po przerwie
+- [x] Cały długi czat czytany do końca na żywo: ChatGPT, 736 wiadomości w 17 min ze świeżej karty, ten sam dwa razy; oczarowany idami wiadomości (jego klucze jednostkowe renumer), krok od końca i oddanie z powrotem widok ChatGPT ciągnie tam (almanac: chatgpt-fallback-keys)
+- [ ] Długi czat zebrany (w oknie własnym, 17 min): strona wydarzenia utrzymywana przy życiu w międzyczasie? dwa pytania pod rząd i jedno ostrzeżenie luki na czacie ChatGPT spojrzał
+- [x] Ten sam koniec dla list: pole nie może zejść dalej po przerwie; na żywo: ChatGPT 's 47 w 11 s, trzy kolejne zwoje na dole z 4 s waitings brought no (AI Mode 215 of 215 before)
 - [x] Historia AI Mode: jego wątki wymienione z ich przycisków (`data-thread-id`, wirtualna lista: 215 z 215), każdy otwarty kliknięciem po zebraniu i zapisaniu pod adresem listy (`smc-thread`); adres nie może otworzyć wątku (`mtid` nie jest identyfikatorem wątku)
-- [ ] Notebooki Mode AI (`button[data-journey-id]`, 12)
+- [x] Notebooki AI Mode oglądały na żywo (`button[data-journey-id]`, 12, każdy otwarty przez przycisk, jego adres następnie `ajid=<id>`): nazwa, instrukcje, źródła (pliki, strony, skopiowany tekst) i wątki; Ustawienia 12 nie trzymać wątku, więc nie ma jeszcze czatu do przeczytania: ich źródła przechodzą do fazy 8
+- [x] Brama jest `close`: zakładki, które otworzył po sesji, nigdy użytkownika (Sett, 2026-11-28)
 - [x] Czytnik DeepSeek, opcjonalny: `.ds-message` with or without `.ds-markdown`, keyed by its virtual list; live: 12 chats listed, a 26-message chat read whole (5 at once)
 - [ ] DeepSeek 's Cloudflare Check spotkała się podczas zbierania; DeepThink' s answer
 - [x] Grok na grok.com, opcjonalnie: jego identyfikatory testowe, pozycje 'Ty' / 'Grok' pominięte, wyreżyserowane przez `response-<uuid>`; lista z `/history` (czaty boczne są przyciskami); na żywo: 5 czaty, czat komunikacyjny 20 -przeczytaj w całości
@@ -147,6 +149,7 @@ Małe kroki, każdy wypróbowany przez bramkę debugowania zanim zostanie zaznac
 - [ ] Jakie są artefakty każdej webapki i gdzie mieszkają na jej stronie: obrazy i pliki ChatGPT, artefakty Claude 'a, biblioteka Groka (uwagi: scrapnote artefaktów)
 - [ ] Załączniki ujednoliconego formatu: obrazek nadaje nazwy swoim plikom, `save-my-chat/1` (stup wersji `format.md`)
 - [ ] Artefakty zapisane obok ich czatu i połączone w Markdown, gdzie się urodziły; w zip, widz i odkrywca
+- [ ] Notebooki w trybie AI: źródła notebooków (`.h30KKd[aria-label]` > `.vhVYm`, nazwa i rodzaj każdego; strony przy ich linku) i jego wątki, zapisane wraz z nim, raz jest widoczny notebook z nitką
 - [ ] Pobieranie pliku, którego strona nie posiada jest już żądaniem sieciowym: `Q<n>` dla Sett przed jego wybudowaniem (reguła 4)
 
 ## Faza 9: więcej webapp

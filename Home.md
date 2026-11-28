@@ -29,6 +29,7 @@ For developers and contributors: how the work goes (the devlog), what happened (
 
 - [Almanac ai mode swapped pairs](Almanac-ai-mode-swapped-pairs)
 - [Almanac amo throttled](Almanac-amo-throttled)
+- [Almanac chatgpt fallback keys](Almanac-chatgpt-fallback-keys)
 - [Almanac commit with a path](Almanac-commit-with-a-path)
 - [Almanac copilot reader blind](Almanac-copilot-reader-blind)
 - [Almanac dependabot branch drift](Almanac-dependabot-branch-drift)

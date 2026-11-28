@@ -29,6 +29,7 @@ Dla deweloperów i współtwórców: jak idzie praca (devlog), co się stało (c
 
 - [Almanac ai mode swapped pair](Almanac-ai-mode-swapped-pairs-pl)
 - [Almanac amo strącone](Almanac-amo-throttled-pl)
+- [Almanac chatgpt fallback Keys](Almanac-chatgpt-fallback-keys-pl)
 - [Almanac commit with a path](Almanac-commit-with-a-path-pl)
 - [Almanac copilot reader blind](Almanac-copilot-reader-blind-pl)
 - [Almanac dependabot branch drift](Almanac-dependabot-branch-drift-pl)
