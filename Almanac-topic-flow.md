@@ -13,3 +13,4 @@ Branches, versions, merges and the automation of the BOS craft loop.
 - [feed-too-quickly](Almanac-feed-too-quickly): many writes to GitHub need a pace and a rerun that finds what exists
 - [feed-edit-refused](Almanac-feed-edit-refused): a workflow's token may create in Discussions but not edit: nothing posted is edited, a change is a new comment or answer; one refusal must not stop a batch
 - [ignored-site-dir](Almanac-ignored-site-dir): a tool's default output folder in `.gitignore` hid the site's sources: `git check-ignore -v`
+- [commit-with-a-path](Almanac-commit-with-a-path): `git commit -- <path>` commits only that path; stage, then commit without paths; a slip on `dev/*` is completed by the next commit, its message naming it

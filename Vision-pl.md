@@ -16,7 +16,7 @@ Rozmowy z AI czat webapps trzymać prawdziwa praca: odpowiedzi, kod, rozumowanie
 2. **Jeden czytnik na webapp, mały i zamienny.** Webapps często zmieniają swoją markę. Czytnik to jeden krótki plik, który użytkownik może odczytać, skopiować i naprawić bez oczekiwania na wydanie.
 3. **Domyślne i prototypy.** Statki rozszerzone testowały domyślne czytniki. Użytkownik może skopiować każdy z nich do własnego prototypu, zmienić go i uruchomić go zamiast, lub napisać czytnik dla webapp rozszerzenia nie wie jeszcze.
 4. **Jeden jednolity format.** Markdown dla ludzi, JSON dla narzędzi, zarówno prowadzenie tej samej rozmowy: źródło, tytuł, czas, i obraca się z ich ról.
-5. **Kod AMO potrafi czytać.** Brak zdalnego kodu, brak `eval`; prototypy użytkownika przechodzą przez własny Firefox `userScripts` API. Strony są zbudowane z plików Vue przez Vite (Q12), a każda wersja idzie do AMO ze swoim źródłem i jak go zbudować; skrypty treści i tło pozostają proste JavaScript, działać jak napisane.
+5. **Kod AMO potrafi czytać.** Brak zdalnego kodu, brak `eval`; prototypy użytkownika przechodzą przez własny Firefox `userScripts` API. Strony są zbudowane z plików Vue przez Vite (Q12), a każda wersja idzie do AMO ze swoim źródłem i jak go zbudować; skrypty treści i tło pozostają proste JavaScript, działa jak napisane.
 
 ## Pomysł każdej fazy
 
@@ -27,3 +27,9 @@ Rozmowy z AI czat webapps trzymać prawdziwa praca: odpowiedzi, kod, rozumowanie
 - **Faza 4, frontend.** Astro, Vue i Bulma dla strony ustawień, podręczniki i widz zapisanych rozmów; Testy Playwrighta w prawdziwym Firefox. A build step comes with it, if needed (Q6). Zapisane czaty stają się biblioteką (PP1): indeksem tego, co zostało zapisane, i odkrywcą przechowywanych plików na ZenFS z gitem w nim (izomorfic-git, Q8) i przyciskiem, który tworzy czat gist (Octokit, Q9). Zbogatsza przeglądarka może później przekazać zachowany czat do Obsidian poprzez swoje linki `obsidian://` (Q13).
 - **Faza 5, więcej webapp.** Nowe domyślne czytniki (PP2), każdy z utrwaleniem, zadeklarowane jako pierwsze w `resources/data/chats.yaml` z domenami i adresami konwersacyjnymi (Q10). I kopia zapasowa: rozmowy listy webapp, zebrane jeden po drugim w bibliotece przy kliknięciu użytkownika, a cała biblioteka zapakowana w jedną `.zip` (Sett, 2026-11-27).
 - **Faza 6, zwolnić.** Ikony, lista sklepów, oświadczenie prywatności; wymienione na AMO, pierwszy podpis z nim (do tego czasu tymczasowe add-on).
+
+## Przewidywane scenariusze
+
+Co może nadejść i co się wtedy stanie.
+
+- **Recenzenci AMO odmawiają dostępu poza listą dostawców czatu AI** (Q15, Sett 2026-11-28). Opcjonalne `https://*/*` i `http://*/*`, wymagane tylko pod adresem typów użytkowników, nosić czytniki samohostrowanych webapps (Open WebUI, przestrzeń Gradio). Jeśli recenzja mówi im "nie", Q15 zostaje ponownie otwarty z tą recenzją: b) prototypy z szablonu, c) stałe `*.hf.space`, lub w inny sposób.

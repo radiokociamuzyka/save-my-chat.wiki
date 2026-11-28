@@ -31,3 +31,4 @@ solved gets its case here, so the next one is recognised faster.
 - [ignored-site-dir](Almanac-ignored-site-dir): the public site's folder was ignored as MkDocs' output
 - [shims-with-eval](Almanac-shims-with-eval): a dependency's shims brought eval into the build
 - [licenses-met](Almanac-licenses-met): two licenses met, LGPL-3.0 inside the MPL-2.0 extension
+- [commit-with-a-path](Almanac-commit-with-a-path): a path given to git commit took only that path, the staged readers left out

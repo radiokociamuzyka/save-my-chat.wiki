@@ -14,13 +14,13 @@ Tylko dodatki. Słowa właściciela są trzymane w tajemnicy.
 
 **Decyzja:** fazę 4 przyjmuje się jako testowaną w środowisku naturalnym, bez niczego do naprawienia. Faza 5 rozwija się poza nowymi czytelnikami:
 
-- licencje spełnione w fazie 4 (ZenFS, LGPL- 3.0, wbudowane w rozszerzenie MPL- 2.0) stają się sprawą almanacką, z tym, o co prosi każda licencja i w jaki sposób to rozszerzenie się spełnia;
+- licencje spełnione w fazie 4 (ZenFS, LGPL- 3.0, wbudowane w rozszerzenie MPL- 2.0) stają się przypadkiem almanackim, z tym, o co prosi każda licencja i w jaki sposób to rozszerzenie się spełnia;
 - biblioteka zapakowana w jedną `.zip`, kopię zapasową każdego zapisanego czatu, jako Markdown i JSON w folderach pobierania;
-- rozmowy listy webapp (jej pasek boczny) znalezione przez czytelnika, i zebrane jeden po drugim do biblioteki przy kliknięciu użytkownika: każdy otwarty w tle w zakładce tej webapp, przeczytany, zamknięty. Nic nie jest wysyłane nigdzie poza załadowanymi własnymi stronami webapp, jak wtedy, gdy użytkownik je otwiera, po kolei; następnie zip;
+- rozmowy listy webapp (jej pasek boczny) znalezione przez czytelnika, i zebrane jeden po drugim do biblioteki przy kliknięciu użytkownika: każdy otwarty w tle karty tej webapp, przeczytany, zamknięty. Nic nie jest wysyłane nigdzie poza załadowanymi własnymi stronami webapp, jak wtedy, gdy użytkownik je otwiera, po kolei; następnie zip;
 - czytelników czatów `planned`, każdy host opcjonalne pozwolenie udzielone z zakładki Czytelników;
 - wyskakiwanie i opcje związane z tymi działaniami.
 
-Połączenie z `master` jest ponownie wymagane (przełączanie zakończyło się fazą 4).
+Połączenie z lekiem `master` jest ponownie wymagane (przełączenie zakończyło się fazą 4).
 
 ### RR7 (wydanie # 122, słowo w słowo)
 
@@ -37,6 +37,50 @@ Połączenie z `master` jest ponownie wymagane (przełączanie zakończyło się
 - **Claude list, nic nie czyta.** Jego wiadomości nie są tam, gdzie czytelnik szukał: Snippet Sett (`drafted-snippets/claude-basic-handle.js`) czyta każdy wiersz `[data-perf-row]`. Czytelnik odczytuje te wiersze, rolę wiersza wyrażoną przez wartość atrybutu lub wiadomość użytkownika wewnątrz niego.
 - **Lista ChatGPT i Bliźniąt, nic nie przeczytaj na zebranym czacie.** Ich selekcjonerami są długo stojące webapki, więc podejrzanym wspólnym dla wszystkich trzech jest karta tła: nigdy nie pokazane, webapp może nie rysować tam swojego czatu. Gromadzenie czatów otwiera się teraz w oknie własnym, gdzie karta jest tym pokazanym. Pytania o to, czy selektorzy trzymają czat przed użytkownikiem są zadawane w RR8.
 - **Długie listy i długie rozmowy załadowane podczas przewijania.** Przed przekazaniem listy, popup przewija listę strony do końca, czeka, i znowu, aż nie ma więcej czatów; przed czytaniem zebranego czatu, jego strona jest przewijany do góry w ten sam sposób, aż nie pojawią się starsze wiadomości.
-- **AI Mode niczego nie zawiera.** Jego historia nie znajduje się jako odnośniki adresu w `chats.yaml`, który chciał `q` przed `udm=50`: każde zamówienie jest podjęte teraz, i RR8 pyta, z czego jest wykonana jego historia.
+- **AI Mode niczego nie zawiera.** Jego historia nie znajduje się jako odnośniki adresu w `chats.yaml`, który chciał `q` przed `udm=50`: każde zamówienie jest podejmowane teraz, i RR8 pyta, z czego jego historia jest wykonana.
 - **Nowe projekty** (DeepSeek, Google AI Studio, przestrzeń Gradio na Huging Face, Grok na grok.com i x.com, NotebookLM, Open WebUI) przejść do `chats.yaml` jako `planned`; każdy czeka na swój snippet. Open WebUI działa pod adresem swojego użytkownika, więc nie może być zadeklarowany jako inni: Q15.
 
+
+### RR8 (wydanie # 130, słowo w słowo)
+
+> # nope, another fails
+>
+> - loading of chatgpt stops, it still does not get all that chats, only loads some of them. 
+> - for handling claude i extended further that drafted snippet
+> - i think adding you gate for debugging in developer mode with additional webmcp in frontend and access to addon by mcp can solve our lack of hands for you to touch real-life examples
+> - we will need to prepare samples of all available interfaces, so i will make share public links of mine conversations and give them to you in `resources/samples/.map.json` and each example `resources/samples/DN_example.com/` dir with sampling data garthered - this give us result we predict to gather from there in later time.
+
+I w czacie, z projektem: "Zrobiłem, co mogłem w krótkim czasie, mam nadzieję, że byłem użyteczny tam na wszystkich miejscach zrobiłem coś. Ten pomysł z komentarzem na temat McPa i Webpccp brzmi obiecująco. Śmiało, twoja kolej"
+
+**Decyzja:** co każdy punkt mówi i co następuje:
+
+- **Lista ChatGPT się kończy.** Jego następna partia pojawia się, gdy pojawia się znak na końcu listy; lista już na końcu nie przynosi jej ponownie, a partia wolniejsza niż jedno oczekiwanie wyglądała jak koniec. Ładunek - i - czekać teraz kroki wstecz od końca przed pójściem do niego, każda runda, i bierze koniec po trzech ciche rundy 1.5 s; każdy czat widziany po drodze jest zachowany, w przypadku, gdy strona upuszcza te przewinięte przeszłości. Popup mówi, żeby go nie otwierać, gdy się przewija.
+- **Ślimak Claude 'a** daje wartości: `human` dla wierszy użytkownika, `assistant` dla wierszy Claude 'a; czytelnik najpierw przekazuje wiersze. **Uwagi ChatGPT** (`drafted-snippets/chatgpt.js`): komunikaty użytkownika posiadają klasę `group/user-message`, wszystkie komunikaty znajdują się w jednym transkrypcie; czytnik odczytuje dzieci transkrypcji jako wiersze, gdy atrybut autora niczego nie znajduje.
+- **Brama debugowania.** W budowaniu debug tylko (`task run`), nigdy w tym, co idzie do AMO: karta debug rozszerzenia łączy, przez natywną wiadomość Firefox, z hostem na maszynie (`task debug:install`), do którego dociera serwer MCP agenta (`.mcp.json`). Jego narzędzia konfigurują stronę, znajdują to, co znajduje selektor, spróbuj wybrać na czytniku bez zatrzymywania ich, narysować znaki na tym, co agent uważa, że należy przeczytać, i niech użytkownik wskazuje na elementy i oznaczyć je. Biorą selektory, nigdy nie kodują (zasada 5). To, co czytają, idzie do agenta, a karta Debug mówi tak przed połączeniem. WebMCP, którego Firefox nie ma, to PP3.
+- **Próbki.** `resources/samples/.map.json` jest Sett 's do napisania; brama jest `sample` narzędzie zapisuje stronę tylko wtedy, gdy jej adres znajduje się na tej mapie, skrypty zostały pominięte i adresy e-mail zamaskowane, aby być przejrzane przed commit.
+
+### Q15 (wydanie # 129, słowo w słowo)
+
+> I think option `a` is here required.
+>
+> self-hosted solutions can have every kind of url pattern so very selective declaration can only be a collar for us here. wide openness is required for proper work at that stage of development. reviewers at Mozilla that can approve it stays silent for many hours now so when they notice our existence and only once they provide an opinion on something for the first time will their voice begin to carry any weight for us. If we receive feedback indicating that they do not consent to allowing access beyond a limited list of AI-chat providers, then we will reconsider that very `Q`.
+>
+> add that to predicted scenario where we in order to solve that situation it is reconsidered to discuss again about that answer here.
+>
+> right now this extension need to be able access us tools to recognize web ui dom elements, define proper selectors, handle new changes of known pages and analize new websites - here i think that we can use webmcp and classic mcp for debug purposes and sandboxing. 
+>
+> make yourself comfortable suite to look at items with me in dev's debug mode.
+>
+> I need to has easy way to point you what we want reach and you to be able show me what you was thinking should be grabbed - results of diffrences between your assumptions and my corrections can also be a lesson for you.
+
+**Decyzja:** a). Czytnik samohostowanej webapp to domyślny plik; użytkownik wpisuje swój adres w zakładce Czytniki; `https://*/*` i `http://*/*` są opcjonalnymi uprawnieniami hosta, a tylko ten wpisany jest wymagany. Ląduje z pierwszym takim czytelnikiem (Open WebUI, z próbki). Przewidywany (VISION, * Przewidywane scenariusze *): jeżeli recenzenci AMO odmawiają dostępu poza listą dostawców czatu AI, Q15 zostaje ponownie otwarty. Build debug deklaruje dwa już, aby brama spojrzeć na każdą stronę, na którą pozwala użytkownik. Ustaw korekty tego, co oznaczono, są przechowywane jako typy; to, czego się od nich nauczyliśmy, idzie do `docs/.agents/`.
+
+### Zapytanie: przekazany kontener medialny (INQUIRIES, słowo w słowo)
+
+> ### delegated mediacontainer where images are
+>
+> logo for icon and other images including more massive files will be thrown there and loaded to be prepared for each release's graphics.
+>
+> also that stuff can be added in `manifest.json` of page and into documentation we produce to throw onto readthedocs.
+
+**Decyzja:** indeks Sett napisany, `resources/media/.index.json`, jest przechowywany (usunięty przecinek, więc się przenika). Wklejanie plików do wydania - ikona do rozmiarów manifestu, plakat i baner do strony oraz strony Read the Docs - jest TODO fazy 6, gdzie ikony i lista sklepu są; pobiera się tylko w czasie budowy, nigdy z rozszerzenia.

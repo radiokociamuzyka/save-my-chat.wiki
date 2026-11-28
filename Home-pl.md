@@ -26,12 +26,13 @@ Dla deweloperów i współtwórców: jak idzie praca (devlog), co się stało (c
 ## Almanaki
 
 - [Almanac ai mode swapped pair](Almanac-ai-mode-swapped-pairs-pl)
+- [Almanac commit with a path](Almanac-commit-with-a-path-pl)
 - [Almanac copilot reader blind](Almanac-copilot-reader-blind-pl)
 - [Almanac dependabot branch drift](Almanac-dependabot-branch-drift-pl)
 - [Almanac feed edition odmówiono](Almanac-feed-edit-refused-pl)
 - [Almanac feed zbyt szybko](Almanac-feed-too-quickly-pl)
 - [Almanac gecko id format](Almanac-gecko-id-format-pl)
-- [Almanac zignorował stronę dir](Almanac-ignored-site-dir-pl)
+- [Almanac ignorował stronę dir](Almanac-ignored-site-dir-pl)
 - [Almanac licences met](Almanac-licenses-met-pl)
 - [Almanac linter userscripts register](Almanac-linter-userscripts-register-pl)
 - [Almanac stracił komunikaty użytkownika](Almanac-lost-user-messages-pl)
