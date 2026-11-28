@@ -36,3 +36,4 @@ solved gets its case here, so the next one is recognised faster.
 - [npx-orphan-watch](Almanac-npx-orphan-watch): a Vite watcher outlived `task run` and locked the next one
 - [verify-beside-task-run](Almanac-verify-beside-task-run): the checks could not build while `task run` was running
 - [folder-add-swept-owners-file](Almanac-folder-add-swept-owners-file): a folder added to a commit swept the owner's new file into it
+- [amo-throttled](Almanac-amo-throttled): AMO throttled an upload, and the site, wiki and feed were skipped

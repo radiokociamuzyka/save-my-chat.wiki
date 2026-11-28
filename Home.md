@@ -18,6 +18,7 @@ For developers and contributors: how the work goes (the devlog), what happened (
 - [Changelog phase 3](Changelog-phase-3)
 - [Changelog phase 4](Changelog-phase-4)
 - [Changelog phase 5](Changelog-phase-5)
+- [Changelog phase 6](Changelog-phase-6)
 - [Changelog phase 7](Changelog-phase-7)
 
 ## Almanac
@@ -27,6 +28,7 @@ For developers and contributors: how the work goes (the devlog), what happened (
 ## Almanac cases
 
 - [Almanac ai mode swapped pairs](Almanac-ai-mode-swapped-pairs)
+- [Almanac amo throttled](Almanac-amo-throttled)
 - [Almanac commit with a path](Almanac-commit-with-a-path)
 - [Almanac copilot reader blind](Almanac-copilot-reader-blind)
 - [Almanac dependabot branch drift](Almanac-dependabot-branch-drift)

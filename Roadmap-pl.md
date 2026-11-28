@@ -6,7 +6,7 @@
 
 # ROADMAP
 
-Wersje następują po fazach: `0.<phase>.<step>` do pierwszego wydania dla wszystkich, czyli `1.0.0`. Umieszczone na AMO od v0.4.6; każde wydanie jest tam wysyłane przez `release.yml` (Sett, 2026-11-27). Pomysł każdej fazy znajduje się w [VISION.md](Vision-pl); pozycje w [TODO.md](TODO-pl).
+Wersje następują po fazach: `0.<phase>.<step>` aż do pierwszego wydania na liście dla wszystkich, czyli `1.0.0`. Umieszczony na AMO od v0.4.6; każde wydanie jest tam wysyłane przez `release.yml` (Sett, 2026-11-27). Pomysł każdej fazy jest w [VISION.md](Vision-pl); pozycje w [TODO.md](TODO-pl).
 
 | Milestone | Fazy | Wersja |
 | --- | --- | --- |
@@ -23,4 +23,4 @@ Wersje następują po fazach: `0.<phase>.<step>` do pierwszego wydania dla wszys
 
 Wymienione na addons.mozilla.org wcześniej niż planowano: Sett przesłany v0.4.6 na 2026-11-27, do przeglądu (https://addons.mozilla.org/firefox/addon/save-my-chat/). Wersje przed 1.0.0 są przesyłane ręcznie przez Sett, każdy z archiwum źródłowego (krok budowy Q12); 1.0.0 pozostaje wersją przeznaczoną dla każdego.
 
-Fases 7-9 hold what phase 5 left undone and what the first live look through the debug gate found (Sett, 2026-11-28). Czy faza 6, zwolnienie dla każdego, przychodzi przed lub po nich było Q16: po nich, 1.0.0 kiedy fazy 7-9 są wykonane (Sett, 2026-11-28).
+Fazy 7-9 trzymać to, co faza 5 opuścił i co pierwszy wygląd na żywo przez bramkę debug znaleziono (Sett, 2026-11-28). Niezależnie od tego, czy faza 6, zwolnienie dla każdego, przychodzi przed lub po nich było Q16: po nich, 1.0.0 kiedy fazy 7-9 są wykonane (Sett, 2026-11-28).
