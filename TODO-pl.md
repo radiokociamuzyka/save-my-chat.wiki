@@ -101,24 +101,50 @@ Każdy element jest jednym commit na `dev/<name>` (`dev/Cleo`, lub `dev/Sarverot
 - [x] Licencje spotkały się w fazie 4 (LGPL- 3.0 w MPL- 2.0) przypadku almanac: co każdy pyta, jak rozszerzenie spełnia go
 - [x] Biblioteka zapakowana w jeden `.zip`: każdy czat jako Markdown i JSON, w folderach pobierania (kopia zapasowa)
 - [x] Rozmowy na liście webapp znalezione na jej stronie: linki pasujące do adresów czatu w `chats.yaml`, lub własne czytelniki `list()`
-- [x] Gromadzenie ich po kolei do biblioteki, po kliknięciu przez użytkownika: każdy otwarty w karcie tła, czytaj, zamknięty; postęp, przystanek, a następnie zip
+- [x] Gromadzenie ich po kolei do biblioteki, po kliknięciu przez użytkownika: każdy otwarty w taśmie tła, odczyt, zamknięty; postęp, przystanek, a następnie zip
 - [x] Opcjonalne czytniki: czytnik przesłany ze swoimi gospodarzami opcjonalne pozwolenie, przyznane z zakładki Czytniki (`status: optional`)
 - [x] Readers of ChatGPT, Claude and Gemini, fakultatywny, z ich znanej struktury strony (niezweryfikowane); Claude revided to Sett 's rows (RR7)
-- [ ] Czytnik dla siebie `planned` czat `resources/data/chats.yaml` (PP2): Microsoft Copilot, Perplexity, Mistral Le Chat, DeepSeek, Przytulanie Czat, ze struktury ich stron (RR7)
-- [x] Listy i rozmowy załadowane w całości zanim zostaną przeczytane: przewinięte do ich końca, załadować i czekać, aż nie nadejdzie więcej (RR7)
+- [x] Listy i rozmowy załadowane w całości, zanim zostaną przeczytane: przewinięte do końca, załadowane i czekać, aż nie nadejdzie więcej (RR7)
 - [x] Gromadzenie się w oknie własnym, gdzie wyświetlany jest czat (RR7)
-- [ ] Czytelnicy stron internetowych projektów Setta: Google AI Studio, Grok (grok.com, x.com), NotebookLM i Open WebUI oraz przestrzeń Gradio po Q15
-- [ ] Każdy wzorzec sprawdzał na żywo webapp, `verified: true`
 - [x] Lista ChatGPT załadowana w całości: krok do tyłu przed każdym przewijaniem do jego końca, trzy ciche rundy, każdy czat widziałem przechowywane (RR8)
 - [x] ChatGPT odczytuje wiersze transkrypcji, wiersze Claude 'a `human` / `assistant` (RR8)
 - [x] Brama debugowania, tylko w budce debugowania: karta debugowania, native messaging do hosta, serwer MCP dla agenta; zarys, zapytanie, próba, znaki, użytkownik wskazujący (RR8, Q15)
-- [ ] Self-host czytniki webapps na adres typy użytkowników, `https://*/*` i `http://*/*` opcjonalne (Q15 a), z pierwszym z nich, Otwórz WebUI
-- [ ] Próbki stron każdej webapp z akcji publicznych Listy Sett w `resources/samples/.map.json`, zapisane przez bramkę `sample`; testy odczytywania ich jako oprawy
-- [ ] WebMCP: narzędzia bramy oferowane agentowi w przeglądarce, kiedy Firefox ma `navigator.modelContext` (PP3, zatwierdzony)
 - [x] `task run` on a snap 's Firefox: a profile headed in `dist/firefox-profile/`; Vite i web-ext zatrzymane jako grupy (RR9)
+- [x] Live webapps spojrzał przez bramę, notatki w notatkach (`docs/devlog/scrapnote-*.md`); co zostało z fazy 5 przeniósł się do fazy 7-9 (Sett, 2026-11-28: "metoda małych kroków")
 
 ## Faza 6: zwolnienie
 
 - [ ] Ikony, lista sklepów, oświadczenie o prywatności
 - [ ] Kontener multimedialny (Sett 's inquirection, `resources/media/.index.json`): jego pliki pobrane w czasie budowy dla każdego wydania, ikona do rozmiarów manifestu, plakat i baner do strony oraz strony Read the Docs
 - [x] Identyfikator rozliczany na dobre i pierwsze podpisanie (`AMO_JWT_*` tajemnice, Sett), wymienione na AMO
+
+## Faza 7: czytelniki na stronach na żywo
+
+Małe kroki, każdy wypróbowany przez bramkę debugowania zanim zostanie zaznaczony (Sett, 2026-11-28). Uwagi: `docs/devlog/scrapnote-*.md` z 2026-11-28.
+
+- [ ] ChatGPT czytane przez `[data-chatgpt-search-unit-key$=":user"]` / `":assistant"`, jego ukryte `h4[data-conversation-role]` pominął (znaki dopasowane przez Sett)
+- [ ] Lista załadowana z zakładką z przodu: zakładka popup i okno Gromadzenia (ChatGPT: 31 ukryte, 47 pokazane)
+- [ ] Adresy Claude 'a bez ich zapytania (`?artifact=`), tytuły bez "Zawiera artefakt"
+- [ ] Brama ponownie łączy się sama po przedłużeniu, gdy została podłączona (w wersji każdego commit przeładowuje go pod `task run`, zamykając port)
+- [ ] Narzędzie `scroll` do bramy: pole do góry lub dołu, jego pozycja przed i po, aby obejrzeć obciążenie webapp
+- [ ] Długie rozmowy zebrane podczas przewijania: każda kolej trzymana za klucz, przewijana do pola, po przerwie, nie może iść dalej w przeszłość (wirtualizowane: ChatGPT, DeepSeek)
+- [ ] Ten sam koniec dla list: pole nie może zejść dalej po przerwie
+- [ ] Historia AI Mode: przyciski nitek (`data-thread-id`) wykonały adresy (`mtid`), pominięto kotwicę in-page; następnie jego notebooki
+- [ ] Czytnik DeepSeek: `.ds-message`, `.ds-collapsible-text` / `.ds-assistant-message-main-content`; jego kontrola Cloudflare spotkała się podczas gromadzenia
+- [ ] Grok na grok.com i x.com, z czatu otwarty w każdym
+- [ ] Próbki stron każdej webapp z akcji publicznych Listy Sett w `resources/samples/.map.json`, zapisane przez bramkę `sample`; testy odczytywania ich jako oprawy
+- [ ] Wzory każdego czytelnika sprawdzone na live webapp, `verified: true` w `chats.yaml`
+
+## Faza 8: artefakty, gdzie się urodziły
+
+- [ ] Jakie są artefakty każdej webapki i gdzie mieszkają na jej stronie: obrazy i pliki ChatGPT, artefakty Claude 'a, biblioteka Groka (uwagi: scrapnote artefaktów)
+- [ ] Załączniki ujednoliconego formatu: obrazek nadaje nazwy swoim plikom, `save-my-chat/1` (stup wersji `format.md`)
+- [ ] Artefakty zapisane obok ich czatu i połączone w Markdown, gdzie się urodziły; w zip, widz i odkrywca
+- [ ] Pobieranie pliku, którego strona nie posiada jest już żądaniem sieciowym: `Q<n>` dla Sett przed jego wybudowaniem (reguła 4)
+
+## Faza 9: więcej webapp
+
+- [ ] Czytnik dla siebie `planned` czat `resources/data/chats.yaml` (PP2): Microsoft Copilot, Perplexity, Mistral Le Chat, HuggingChat, Google AI Studio, NotebookLM, Google Colab 's Helper
+- [ ] Self-host czytniki webapps na adres typy użytkowników, `https://*/*` i `http://*/*` opcjonalne (Q15 a), z pierwszym z nich, Open WebUI; przestrzeń Gradio
+- [ ] WebMCP: narzędzia bramy oferowane agentowi w przeglądarce, kiedy Firefox ma `navigator.modelContext` (PP3, zatwierdzony)
+

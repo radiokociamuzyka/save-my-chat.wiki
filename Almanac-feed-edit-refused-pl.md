@@ -13,11 +13,11 @@
 
 Drugi bieg stworzył nowe notatki, a następnie próbował zaktualizować notatkę "Faza 2 rozpoczął", którego ciało trzymało liczenie zaznaczonych kroków i tak zmienił się z każdym wydaniu. GitHub odpowiedział `Resource not accessible by integration` na znak przepływu pracy, a bieg zatrzymał się tam, z notatki wydania i dwie sprawy almanac jeszcze przyjść.
 
-Wróciła po v0.3.18, w Q & A: przypadek `linter-userscripts-register` dostał linię w swoim rozwiązaniu, a edycja komentarza odpowiedzi została odrzucona w ten sam sposób. Pierwsze rozwiązanie utrzymywało edycję dla Pomysły i Q & A; żadna edycja przez token workflow nigdy nie przeszła.
+Wrócił po v0.3.18, w Q & A: przypadek `linter-userscripts-register` dostał linię w swoim rozwiązaniu, a edycja jego komentarza odpowiedzi została odrzucona w ten sam sposób. Pierwsze rozwiązanie utrzymywało edycję dla Pomysły i Q & A; żadna edycja przez token workflow nigdy nie przeszła.
 
 ## Roztwór
 
-Nic nie jest edytowane. Notatka w ogłoszeniach jest wiadomością o chwili, napisaną raz, z niczym, co zmienia się w czasie. Dyskusja, która następuje po źródle (Pomysły, Q & A), którego źródło zmienione dostaje jeden komentarz mówiący to, co mówi teraz; zmienione rozwiązanie jest nowym komentarzem odpowiedzi, oznaczone jako odpowiedź, stare lewo. Każdy znajduje się ponownie w tekście, więc jest napisany raz. Odmowa jednego stanowiska jest zgłaszana na końcu zamiast wstrzymania biegu.
+Nic nie jest edytowane. Notatka w ogłoszeniach jest wiadomością o chwili, napisaną raz, z niczym, co zmienia się w czasie. Dyskusja, która następuje po źródle (Pomysły, Q & A), którego źródło zmienione otrzymuje jeden komentarz mówiący to, co mówi teraz; zmienione rozwiązanie jest nowym komentarzem odpowiedzi, oznaczone jako odpowiedź, stare lewo. Każdy znajduje się ponownie w tekście, więc jest napisany raz. Odmowa jednego stanowiska jest zgłaszana na końcu zamiast wstrzymania biegu.
 
 ## Rozpoznaj to jeszcze raz
 

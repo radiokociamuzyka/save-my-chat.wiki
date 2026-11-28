@@ -13,3 +13,4 @@ The tests in a real Firefox (Selenium, Q14) and of the public site
 - [vite-glob-before-imports](Almanac-vite-glob-before-imports): an eager glob's imports go to the top of its module: give it a module of its own
 - [snap-private-tmp-run](Almanac-snap-private-tmp-run): `task run` on a snap's Firefox: a profile in the project, not in `/tmp`; a lesson checked against every way Firefox is started
 - [npx-orphan-watch](Almanac-npx-orphan-watch): killing `npx` left Vite's watcher and its lock: tools started as node in a group of their own, stopped by the group
+- [verify-beside-task-run](Almanac-verify-beside-task-run): the checks build into `dist/verify/` with a Vite cache of their own, so they run while `task run` watches

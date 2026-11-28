@@ -34,3 +34,4 @@ solved gets its case here, so the next one is recognised faster.
 - [commit-with-a-path](Almanac-commit-with-a-path): a path given to git commit took only that path, the staged readers left out
 - [snap-private-tmp-run](Almanac-snap-private-tmp-run): `task run`'s profile did not exist for a snap's Firefox
 - [npx-orphan-watch](Almanac-npx-orphan-watch): a Vite watcher outlived `task run` and locked the next one
+- [verify-beside-task-run](Almanac-verify-beside-task-run): the checks could not build while `task run` was running

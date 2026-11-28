@@ -40,6 +40,7 @@ For developers and contributors: how the work goes (the devlog), what happened (
 - [Almanac shims with eval](Almanac-shims-with-eval)
 - [Almanac snap private tmp run](Almanac-snap-private-tmp-run)
 - [Almanac turndown fences and pipes](Almanac-turndown-fences-and-pipes)
+- [Almanac verify beside task run](Almanac-verify-beside-task-run)
 - [Almanac version hook merges](Almanac-version-hook-merges)
 - [Almanac vite glob before imports](Almanac-vite-glob-before-imports)
 - [Almanac webdriver moz extension](Almanac-webdriver-moz-extension)

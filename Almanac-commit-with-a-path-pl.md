@@ -11,9 +11,9 @@
 
 ## Co się stało
 
-Pliki czytelników zostały ustawione z `git add`, a polecenie commit zakończyło się z `-- src/core/kit.js`, miało na celu dodanie zestawu do tego, co zostało ustawione. `git commit -- <paths>` robi coś innego: zobowiązuje **tylko** te ścieżki (`--only` jest jego domyślny), jak są w drzewie pracy, i pozostawia wszystko wystawione. Commit 3b4d6cf wyszedł trzymając zestaw sam pod wiadomością opisującą czytelników.
+Pliki czytelników zostały ustawione z `git add`, a polecenie commit zakończyło się z `-- src/core/kit.js`, miało na celu dodanie zestawu do tego, co zostało ustawione. `git commit -- <paths>` robi coś innego: zobowiązuje **tylko** te ścieżki (`--only` jest jego domyślny), ponieważ są w drzewie roboczym, i pozostawia wszystko wystawione. Commit 3b4d6cf wyszedł trzymając zestaw sam pod wiadomością opisującą czytelników.
 
-Na `dev/*` commit nigdy nie jest zmieniany: każda zmiana ponownie uderza w wersję (Q7). Tak więc commit zostaje, a dwa commits podążają za nim: pliki czytelników z ich testami, pod wiadomością, że brakuje im połowy 3b4d6cf, a następnie zebrania, których wiadomość mówi, że zestaw jest załadowany i czekać mieszka w 3b4d6cf.
+Na `dev/*` commit nigdy nie jest zmieniany: każda zmiana ponownie uderza w wersję (Q7). Tak więc commit zostaje, a dwa commits podążają za nim: pliki czytelników z ich testami, pod wiadomością, że brakuje im połowy 3b4d6cf; potem zbieranie, którego wiadomość mówi o ładowności zestawu i czekaniu mieszka w 3b4d6cf.
 
 ## Co robić
 
