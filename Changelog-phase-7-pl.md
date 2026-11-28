@@ -1,6 +1,6 @@
 [Angielski](Changelog-phase-7) · **Polski**
 
-*Przetłumaczone maszyną ze strony angielskiej, która jest tą, której można ufać. Wygenerowane z [docs/changelog/phase-7.md](https://github.com/radiokociamuzyka/save-my-chat/blob/master/docs/changelog/phase-7.md); edytuj źródło, nie tę stronę.*
+*Przetłumaczone przez maszynę ze strony angielskiej, która jest tym, któremu można zaufać. Wygenerowane z [docs/changelog/phase-7.md](https://github.com/radiokociamuzyka/save-my-chat/blob/master/docs/changelog/phase-7.md); edytuj źródło, nie tę stronę.*
 
 ---
 
@@ -8,7 +8,7 @@
 
 Tylko dodatki. Słowa właściciela są trzymane w tajemnicy.
 
-Faza 6, uwolnienie dla wszystkich (1.0.0), czeka na fazy 7-9 (Q16).
+Faza 6, zwolnienie dla wszystkich (1.0.0), czeka na fazę 7-9 (Q16).
 
 ## 2026-11-28, Q16 odpowiedział (wydanie # 147, słowo w słowo)
 
@@ -16,21 +16,31 @@ Faza 6, uwolnienie dla wszystkich (1.0.0), czeka na fazy 7-9 (Q16).
 >
 > as i understand you here `v1.0.0` will be after we will solve all that we have left in all our active phases of to be done, right? if yes than i understand it correctly
 
-A w czacie: "Q16 odpowiedział, zadanie ponownie uruchomione, kontynuować"
+A na czacie: "Q16 odpowiedział, zadanie ponownie uruchomione, kontynuować"
 
-**Decyzja:** a), a odczyt Setta jest poprawny: 1.0.0 przychodzi, gdy to, co zostało w fazach 7, 8 i 9 jest zrobione; faza 6 jest ostatnim. Tymczasem wersje następują po fazie pracy, 0.7.x teraz. Faza 7 otwiera się, mały krok na raz, każdy próbował przez bramkę debugowania, zanim zostanie zaznaczony.
+**Decyzja:** a), a odczyt Setta jest prawidłowy: 1.0.0 przychodzi, gdy to, co zostało w fazach 7, 8 i 9 jest zrobione; faza 6 jest ostatnim. Tymczasem wersje następują po fazie pracy, 0.7.x teraz. Faza 7 otwiera się, mały krok na raz, każdy próbowany przez bramkę debug zanim zostanie zaznaczony.
 
 ## 2026-11-28, brama podłączona ponownie (czat, słowo w słowo)
 
 > it awaits there to be connected with no errors (at least not visible ones) so i connect it for you. go ahead buddy, if you need anything from me Cleo then ask upfront. if no then don't hold your horses and begin the act
 
-I uwaga Setta o tej samej godzinie (`docs/devlog/scrapnote-1795841207909.md`): bardzo długi czat nigdy nie jest w całości, a wiadomość jest znana po jej ID.
+I notatka Setta o tej samej godzinie (`docs/devlog/scrapnote-1795841207909.md`): bardzo długi czat nigdy nie jest w całości, a wiadomość jest znana przez jej id.
 
 **Decyzja:** pierwsze kroki fazy 7, każdy wypróbowany przez bramę:
 
 - brama łączy się ponownie sama po przedłużeniu reloads (Sett 's Connect został wykonany przed przeładowaniem, który przyniósł go, więc nie było widoczne na początku);
-- ChatGPT odczytywane za pomocą kluczy jednostkowych, ukryte nagłówki pominięte: cztery z czterech, na żywo;
+- ChatGPT odczytywane za pomocą kluczy jednostkowych, ukryte nagłówki pominięte: cztery na cztery, na żywo;
 - lista załadowana z zakładką z przodu: świeża karta ChatGPT na liście tła 21, z przodu 47 w jednym uruchomieniu. Pierwsza próba powiedziała inaczej, a zmiana została wycofana, a następnie przywrócona: ta próba przebiegła zanim przeładowanie `task run` przyniosło zmianę;
 - brama jest `scroll` i `progress`; `read` z `whole`;
 - Lista Claude 'a bez `?artifact=` i "Zawiera artefakt";
-- długi czat odczytywany w całości, podczas gdy przewija się w przeszłość, przez Sett 's check na górze, wiadomości znane przez ids strony (Sett' s scrapnote); sześć prób na długim czacie ChatGPT ukształtował go, ostatnie czytanie 500 wiadomości w 17 minut i nadal idzie. Widząc taką rozmowę do końca, szybciej, jest kolejnym krokiem.
+- długi czat odczytywany w całości, podczas gdy przewija się w przeszłość, przez Sett 's check na górze, wiadomości znanych przez ids strony (Sett' s scrapnote); sześć prób na długi czat ChatGPT ukształtował go, ostatnie czytanie 500 wiadomości w 17 minut i nadal idzie. Widząc taką rozmowę do końca, szybciej, jest kolejnym krokiem.
+
+## 2026-11-28, reszta czatów (czat, słowo w słowo)
+
+> first keep rest of chats handled properly. now history of AI mode, handling deepseek and grok in both variants (x.com and grok.com)
+
+**Decyzja:** szybkość długiego czatu czeka; inne webapps najpierw, każdy próbował przez bramę:
+
+- **Historia trybu AI**: 215 wątki wymienione z przycisków jego wirtualnego panelu historii; wątek otwarty przez przycisk po zebraniu, zapisany pod adresem listy. Po drodze, adres odgadnięty z tytułu wątku rozpoczął nowe wyszukiwanie na koncie Setta, raz; żaden adres nie jest odgadnięty na takiej stronie od.
+- **Listy** przejść w dół jeden ekran na raz od ich góry, każdy czat oglądany przechowywane (wirtualna lista pokazuje 10 z 215), kończąc przez czek Sett; ChatGPT 47 i Claude 's 12 nadal na liście.
+- **DeepSeek**, **Grok Przewodniczący** (grok.com) oraz **Grok na X**: opcjonalne czytelniki, każda lista ze strony, która łączy czaty (pasek strony DeepSeek, `/history`, `/i/grok/history`), długie czaty odczytywane w całości za pomocą kluczy (komunikaty 26 i 20, w których czytane są wiadomości 5 i 7).

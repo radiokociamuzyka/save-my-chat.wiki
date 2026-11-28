@@ -1,12 +1,12 @@
 [Angielski](Almanac-npx-orphan-watch) · **Polski**
 
-*Przetłumaczone maszyną ze strony angielskiej, która jest tą, której można ufać. Wygenerowane z [docs/almanac/cataclistics/npx-orphan-watch.md](https://github.com/radiokociamuzyka/save-my-chat/blob/master/docs/almanac/cataclistics/npx-orphan-watch.md); edytuj źródło, nie tę stronę.*
+*Przetłumaczone przez maszynę ze strony angielskiej, która jest tym, któremu można zaufać. Wygenerowane z [docs/almanac/cataclistics/npx-orphan-watch.md](https://github.com/radiokociamuzyka/save-my-chat/blob/master/docs/almanac/cataclistics/npx-orphan-watch.md); edytuj źródło, nie tę stronę.*
 
 ---
 
-# Witalny obserwator przeżył zadanie i zamknął następną
+# Vite obserwator przeżył zadanie uruchomić i zablokował następny
 
-- **Poznany:** 2026-11-28, faza 5, RR9.
+- **Poznałem:** 2026-11-28, faza 5, RR9.
 - **Temat:** [badanie](Almanac-topic-testing-pl)
 
 ## Co się stało
@@ -15,6 +15,6 @@ Po nieudanym `task run`, następny zatrzymał się przy swojej pierwszej budowie
 
 ## Co robić
 
-- Zamek miał rację i pozostał: dwóch obserwatorów buduje się na sobie. Zbłąkany obserwator został zatrzymany.
-- Narzędzie do długotrwałego działania jest uruchamiane jako `node <its bin>` w własnej grupie procesów (`detached: true`) i zatrzymywane przez jej grupę (`process.kill(-pid)`), więc cokolwiek się zaczęło, idzie z nim.
+- Zamek miał rację, i pozostaje: dwóch obserwatorów budował nad sobą. Zbłąkany obserwator został zatrzymany.
+- Długoterminowe narzędzie jest uruchamiane jako `node <its bin>` w własnej grupie procesowej (`detached: true`) i zatrzymywane przez jej grupę (`process.kill(-pid)`), więc cokolwiek się zaczęło, idzie z nim.
 - Jedno dziecko kończy, Ctrl + C lub zawieszenie zatrzymuje je wszystkie.

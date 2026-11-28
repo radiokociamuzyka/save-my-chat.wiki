@@ -24,14 +24,14 @@ To, czego się nauczyliśmy, jak w BOS i P _ JOL _ ROLL. Problem, który spotka�
 - [ai-mode-swapped-pair](Almanac-ai-mode-swapped-pairs-pl): Tryb AI uratował każde pytanie po swojej odpowiedzi, 1, 0, 3, 2, 5, 4
 - [pasza - zbyt - szybko](Almanac-feed-too-quickly-pl): pierwszy ciąg paszy odmówił przez GitHub, "złożone zbyt szybko"
 - [feed-edit-odmówiono](Almanac-feed-edit-refused-pl): token workflow 's odmówił edycji notatki, a bieg zatrzymany
-- [linter-userscript-register](Almanac-linter-userscripts-register-pl): Linter AMO 's calls userScripts.register usunięty w MV3
+- [linter-userscripts-register](Almanac-linter-userscripts-register-pl): Linter AMO wywołuje userScripts.register usunięty w MV3
 - [webdriver-moz-extension](Almanac-webdriver-moz-extension-pl): WebDriver nie może otworzyć własnych stron rozszerzenia
-- [vite-glob-before-import](Almanac-vite-glob-before-imports-pl): import glob prowadzony przed przywozem napisanym powyżej
-- [ignorowane-site-dir](Almanac-ignored-site-dir-pl): folder strony publicznej został zignorowany jako wyjście MkDocs
-- ](Almanac-shims-with-eval-pl): napisy24 - nowy wymiar napisów:
+- [vite-glob-before-import](Almanac-vite-glob-before-imports-pl): import globa przebiega przed przywozem opisanym powyżej
+- [ignorowane -site-dir](Almanac-ignored-site-dir-pl): folder strony publicznej został zignorowany jako wyjście MkDocs
+- [shims-with-eval](Almanac-shims-with-eval-pl): a dependency's shims brought eval into the build
 - [licencje - spełnione](Almanac-licenses-met-pl): spełnione dwie licencje, LGPL- 3.0 wewnątrz rozszerzenia MPL- 2.0
 - [commit-with-a- path](Almanac-commit-with-a-path-pl): a path git commit took only that path, the facted readers left out
-- [snap-private-tmp-run](Almanac-snap-private-tmp-run-pl): `task run`'s profile did not exist for a snap's Firefox
+- [profil snap-private-tmp-run](Almanac-snap-private-tmp-run-pl): `task run` nie istniał dla Firefox snap
 - [npx-orphan-watch](Almanac-npx-orphan-watch-pl): a Vite watcher outlived `task run` and locked the next one
 - [verify-beside-task-run](Almanac-verify-beside-task-run-pl): czeki nie mogły zostać zbudowane podczas uruchamiania `task run`
 - [folder-add-swept-owners-file](Almanac-folder-add-swept-owners-file-pl): folder dodany do commit zamiótł do niego nowy plik właściciela

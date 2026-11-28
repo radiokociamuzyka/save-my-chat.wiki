@@ -62,12 +62,12 @@ Każdy element jest jednym commit na `dev/<name>` (`dev/Cleo`, lub `dev/Sarverot
 - [x] Zarząd projektu dla devlog (projekt organizacyjny # 1, prywatny dopóki Sett go nie otworzy)
 - [x] Ogłoszenia (dyskusja # 17): krótkie notatki z linkami - Changelog posty, propozycje z ich problemem i dyskusja o ich własnych, zmiany faz i koncepcji, wydania wprowadzone, inne wiadomości
 - [x] Przypadki Almanac jako dyskusje Q & A, ich rozwiązanie odpowiedź
-- [x] Wiki (`save-my-chat.wiki.git`) dla deweloperów i współtwórców: almanac i devlog wygenerowane do niego, angielski i polski, przetłumaczone przez LibreTranslate lub Argos (`task wiki`, `wiki.yml` po każdym wydaniu)
+- [x] Wiki (`save-my-chat.wiki.git`) dla deweloperów i współpracowników: almanac i devlog wygenerowane do niego, angielski i polski, przetłumaczone przez LibreTranslate lub Argos (`task wiki`, `wiki.yml` po każdym wydaniu)
 - [x] Wiki opublikowane przez `wiki.yml`
 - [x] Przeczytaj dokumenty: dokumentacja projektu, bez tego, co posiada wiki - instrukcja i przewodniki (`mkdocs.yml`, `.readthedocs.yaml`, `task docs`)
 - [x] Widziana dokumentacja zbudowana na Read the Docs
 - [x] Statyczna strona projektu w gałęzi `github-pages` (`resources/pages/`, `task pages`, `pages.yml` po każdym wydaniu)
-- [x] Strona obsługiwana przez strony GitHub (Strony ustawione do wdrożenia gałęzi `github-pages`: ustawienie repozytorium, Sett)
+- [x] Strona obsługiwana przez strony GitHub (Strony ustawione do wdrożenia gałęzi `github-pages`: ustawienia repozytorium, Sett)
 - [x] Workflow `devlog.yml`: devlog synchronizowany przy każdym pchnięciu do `development`
 - [x] Przepływy pracy: wydanie (`release.yml`) i sprawdzenie każdego wniosku o wciągnięcie do `master`
 - [x] Kontrole wymagane przed połączeniem się z `master` (ochrona gałęzi, ustawienie repozytorium: RR1)
@@ -90,8 +90,8 @@ Każdy element jest jednym commit na `dev/<name>` (`dev/Cleo`, lub `dev/Sarverot
 - [x] Każda wersja przekazana na wymieniony kanał AMO przez `release.yml` (`amo.sh`), ze swoim źródłem i uwagami, tajemnice środowiska `releasing`
 - [x] Komponenty Vue, Style Bulma dla opcji i popup
 - [x] Widz zapisanych rozmów (Markdown i JSON jednolitego formatu)
-- [x] Testy jazdy rozszerzenia w prawdziwym Firefox: Selenium z Geckodriver, tymczasowe add-on, jego strony pod adresem `moz-extension://` (Q14)
-- [x] Publiczna strona na stronie `github-pages` zbudowana przez Astro: strona projektu, popup i opcje wyświetlane z Firefox API zaciśnięte, Widz zapisanych czatów nie potrzebuje rozszerzenia; Playwright testuje go (Q13)
+- [x] Testy jazdy rozszerzenia w prawdziwym Firefox: Selen z Geckodriver, tymczasowe add-on, jego strony pod adresem `moz-extension://` (Q14)
+- [x] Publiczna strona na stronie `github-pages` zbudowana przez Astro: strona projektu, popup i opcje pokazane z APIs Firefox 'a zaciśnięty, widz zapisanych czatów nie potrzebuje rozszerzenia; Playwright testuje go (Q13)
 - [x] Biblioteka (PP1): indeks zapisanych czatów w `storage.local`, wyszukiwanie, ponowny eksport, czat, który wzrósł, ponieważ został zapisany
 - [x] Odkrywca przechowywanych plików na ZenFS (IndexedDB) z izomorfic-git, obie zależności zebrane przez `task build` (Q8)
 - [x] Przycisk "gist": zapisany czat jako tajny gist poprzez Octokit, token użytkownika, `api.github.com` opcjonalny, zadeklarowany w `data_collection_permissions.optional` (Q9)
@@ -101,15 +101,15 @@ Każdy element jest jednym commit na `dev/<name>` (`dev/Cleo`, lub `dev/Sarverot
 - [x] Licencje spotkały się w fazie 4 (LGPL- 3.0 w MPL- 2.0) przypadku almanac: co każdy pyta, jak rozszerzenie spełnia go
 - [x] Biblioteka zapakowana w jeden `.zip`: każdy czat jako Markdown i JSON, w folderach pobierania (kopia zapasowa)
 - [x] Rozmowy na liście webapp znalezione na jej stronie: linki pasujące do adresów czatu w `chats.yaml`, lub własne czytelniki `list()`
-- [x] Gromadzenie ich po kolei do biblioteki, po kliknięciu przez użytkownika: każdy otwarty w taśmie tła, odczyt, zamknięty; postęp, przystanek, a następnie zip
-- [x] Opcjonalne czytniki: czytnik przesłany ze swoimi gospodarzami opcjonalne pozwolenie, przyznane z zakładki Czytniki (`status: optional`)
-- [x] Readers of ChatGPT, Claude and Gemini, fakultatywny, z ich znanej struktury strony (niezweryfikowane); Claude revided to Sett 's rows (RR7)
-- [x] Listy i rozmowy załadowane w całości, zanim zostaną przeczytane: przewinięte do końca, załadowane i czekać, aż nie nadejdzie więcej (RR7)
+- [x] Gromadzenie ich jeden po drugim do biblioteki, po kliknięciu przez użytkownika: każdy otwarty w karcie tła, czytaj, zamknięty; postęp, przystanek, a następnie zip
+- [x] Opcjonalne czytniki: czytnik wysłany ze swoimi gospodarzami opcjonalne pozwolenie, przyznane z zakładki Czytniki (`status: optional`)
+- [x] Czytelnicy ChatGPT, Claude i Gemini, nieobowiązkowo, ze swojej znanej struktury strony (niezweryfikowanej); Claude uzupełnił wiersze Setta (RR7)
+- [x] Listy i czaty załadowane w całości, zanim zostaną przeczytane: przewijane do ich końca, ładować i czekać, aż nie nadejdzie więcej (RR7)
 - [x] Gromadzenie się w oknie własnym, gdzie wyświetlany jest czat (RR7)
 - [x] Lista ChatGPT załadowana w całości: krok do tyłu przed każdym przewijaniem do jego końca, trzy ciche rundy, każdy czat widziałem przechowywane (RR8)
 - [x] ChatGPT odczytuje wiersze transkrypcji, wiersze Claude 'a `human` / `assistant` (RR8)
-- [x] Brama debugowania, tylko w budce debugowania: karta debugowania, native messaging do hosta, serwer MCP dla agenta; zarys, zapytanie, próba, znaki, użytkownik wskazujący (RR8, Q15)
-- [x] `task run` on a snap 's Firefox: a profile headed in `dist/firefox-profile/`; Vite i web-ext zatrzymane jako grupy (RR9)
+- [x] Brama debugowania, tylko w budce debugowania: zakładka Debug, native messaging do hosta, serwer MCP dla agenta; zarys, zapytanie, próba, znaki, użytkownik wskazujący (RR8, Q15)
+- [x] `task run` on a snap 's Firefox: a profile kept in `dist/firefox-profile/`; Vite i web-ext zatrzymane jako grupy (RR9)
 - [x] Live webapps spojrzał przez bramę, notatki w notatkach (`docs/devlog/scrapnote-*.md`); co zostało z fazy 5 przeniósł się do fazy 7-9 (Sett, 2026-11-28: "metoda małych kroków")
 
 ## Faza 6: zwolnienie
@@ -122,30 +122,33 @@ Każdy element jest jednym commit na `dev/<name>` (`dev/Cleo`, lub `dev/Sarverot
 
 Małe kroki, każdy wypróbowany przez bramkę debugowania zanim zostanie zaznaczony (Sett, 2026-11-28). Uwagi: `docs/devlog/scrapnote-*.md` z 2026-11-28.
 
-- [x] ChatGPT czytane przez `[data-chatgpt-search-unit-key$=":user"]` / `":assistant"`, jego ukryte `h4[data-conversation-role]` pominął (znaki dopasowane przez Sett)
+- [x] ChatGPT czytany przez `[data-chatgpt-search-unit-key$=":user"]` / `":assistant"`, jego ukryte `h4[data-conversation-role]` pominął (znaki dopasowane przez Sett)
 - [x] Lista załadowana z zakładką z przodu (ChatGPT, świeże karty: 21 w tle, 47 w jednym biegu z przodu; oglądane z narzędziem `scroll`)
-- [x] Adresy Claude 'a bez ich zapytania (`?artifact=`), tytuły bez "Zawiera artefakt"
-- [x] Brama ponownie łączy się sama po przedłużeniu, gdy została podłączona (w wersji każdego commit przeładowuje go pod `task run`, zamykając port)
-- [x] Narzędzie `scroll` do bramy: pole do góry lub dołu, jego pozycja przed i po, aby obejrzeć obciążenie webapp
-- [x] Długie czaty zebrane podczas przewijania: każda kolej zachowana przez klucz, przewijana aż do pola, po przerwie, nie może iść dalej w przeszłość (wirtualizowane: ChatGPT, DeepSeek); na żywo: czat ChatGPT, wiadomości 500 w 17 min i nadal będzie
-- [ ] Cały długi czat czytany do końca na żywo i szybciej: 500 wiadomości wziął 17 min, ChatGPT własne tempo ładowania; zbieranie oczekujących (strona wydarzenia utrzymywane przy życiu w międzyczasie?) sprawdzone
-- [ ] Ten sam koniec dla list: pole nie może zejść dalej po przerwie
-- [ ] Historia AI Mode: przyciski nitek (`data-thread-id`) wykonały adresy (`mtid`), pominięto kotwicę in-page; następnie jego notebooki
-- [ ] Czytnik DeepSeek: `.ds-message`, `.ds-collapsible-text` / `.ds-assistant-message-main-content`; jego kontrola Cloudflare spotkała się podczas gromadzenia
-- [ ] Grok na grok.com i x.com, z czatu otwarty w każdym
+- [x] Lista adresów Claude 'a bez ich zapytania (`?artifact=`), tytuły bez "Zawiera artefakt"
+- [x] Brama ponownie łączy się sama po przedłużeniu ładowania, gdy był podłączony (każdy boom wersji commit ponownie ładuje go pod `task run`, zamykając port)
+- [x] Narzędzie `scroll` do bramy: pole do góry lub dołu, jego pozycja przed i po, aby oglądać obciążenie webapp
+- [x] Długie czaty zbierane podczas przewijania: każda kolej zachowana przez klucz, przewijana do pola, po przerwie, nie może iść dalej w przeszłość (wirtualizowane: ChatGPT, DeepSeek); na żywo: czat ChatGPT, wiadomości 500 w 17 min i nadal będzie
+- [ ] Cały długi czat czytany do końca na żywo, i szybciej: 500 wiadomości wziął 17 min, ChatGPT własne tempo ładowania; zbieranie czeka (strona wydarzenia utrzymywane przy życiu w międzyczasie?) sprawdzone
+- [ ] Ten sam koniec dla list: pole nie może iść dalej w dół po przerwie
+- [x] Historia AI Mode: jego wątki wymienione z ich przycisków (`data-thread-id`, wirtualna lista: 215 z 215), każda otwarta kliknięciem po zebraniu i zapisaniu pod adresem listy (`smc-thread`); adres nie może otworzyć wątku (`mtid` nie jest identyfikatorem wątku)
+- [ ] Notebooki w trybie AI (`button[data-journey-id]`, 12)
+- [x] Czytnik DeepSeek, opcjonalny: `.ds-message` with or without `.ds-markdown`, keyed by its virtual list; live: 12 chats listed, a 26-message chat read whole (5 at once)
+- [ ] DeepSeek 's Cloudflare Check spotkał się podczas zbierania; DeepThink rozumowanie odpowiedzi
+- [x] Grok na grok.com, opcjonalnie: jego identyfikatory testowe, pozycje 'Ty' / 'Grok' pozostawione, wyreżyserowane przez `response-<uuid>`; lista z `/history` (czaty w pasku bocznym są przyciskami); na żywo: 5 czaty, czat wiadomości 20 -przeczytaj w całości
+- [x] Grok na x.com, opcjonalnie: zakręty X (`data-turn-id`), część użytkownika i kwantyfikowalna odpowiedź (ids grok.com); lista z `/i/grok/history`; na żywo: 5 czaty, te same wiadomości 20 jak na grok.com
 - [ ] Próbki stron każdej webapp z akcji publicznych Listy Sett w `resources/samples/.map.json`, zapisane przez bramkę `sample`; testy odczytywania ich jako oprawy
 - [ ] Wzory każdego czytelnika sprawdzone na live webapp, `verified: true` w `chats.yaml`
 
 ## Faza 8: artefakty, gdzie się urodziły
 
 - [ ] Jakie są artefakty każdej webapki i gdzie mieszkają na jej stronie: obrazy i pliki ChatGPT, artefakty Claude 'a, biblioteka Groka (uwagi: scrapnote artefaktów)
-- [ ] Załączniki ujednoliconego formatu: obrazek nadaje nazwy swoim plikom, `save-my-chat/1` (stup wersji `format.md`)
-- [ ] Artefakty zapisane obok ich czatu i połączone w Markdown, gdzie się urodziły; w zip, widz i odkrywca
+- [ ] Załączniki ujednoliconego formatu: obrazek nadaje nazwy swoim plikom, `save-my-chat/1` (wersja stump of `format.md`)
+- [ ] Artefakty zapisane obok ich czatu i połączone w Markdown gdzie się urodziły; w zip, widz i odkrywca
 - [ ] Pobieranie pliku, którego strona nie posiada jest już żądaniem sieciowym: `Q<n>` dla Sett przed jego wybudowaniem (reguła 4)
 
 ## Faza 9: więcej webapp
 
-- [ ] Czytnik dla siebie `planned` czat `resources/data/chats.yaml` (PP2): Microsoft Copilot, Perplexity, Mistral Le Chat, HuggingChat, Google AI Studio, NotebookLM, Google Colab 's Helper
+- [ ] Czytnik dla siebie `planned` czat `resources/data/chats.yaml` (PP2): Microsoft Copilot, Perplexity, Mistral Le Chat, HuggingChat, Google AI Studio, NotebookLM, pomocnik Google Colab
 - [ ] Self-host czytniki webapps na adres typy użytkowników, `https://*/*` i `http://*/*` opcjonalne (Q15 a), z pierwszym z nich, Open WebUI; przestrzeń Gradio
 - [ ] WebMCP: narzędzia bramy oferowane agentowi w przeglądarce, kiedy Firefox ma `navigator.modelContext` (PP3, zatwierdzony)
 

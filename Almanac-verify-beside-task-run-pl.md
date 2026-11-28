@@ -1,17 +1,17 @@
 [Angielski](Almanac-verify-beside-task-run) · **Polski**
 
-*Przetłumaczone maszyną ze strony angielskiej, która jest tą, której można ufać. Wygenerowane z [docs/almanac/cataclistics/verify-beside-task-run.md](https://github.com/radiokociamuzyka/save-my-chat/blob/master/docs/almanac/cataclistics/verify-beside-task-run.md); edytuj źródło, nie tę stronę.*
+*Przetłumaczone przez maszynę ze strony angielskiej, która jest tym, któremu można zaufać. Wygenerowane z [docs/almanac/cataclistics/verify-beside-task-run.md](https://github.com/radiokociamuzyka/save-my-chat/blob/master/docs/almanac/cataclistics/verify-beside-task-run.md); edytuj źródło, nie tę stronę.*
 
 ---
 
-# Czeki nie mogły powstać podczas wykonywania zadań
+# Czeki nie mogły zostać zbudowane podczas wykonywania zadań
 
-- **Poznany:** 2026-11-28, faza 5, pchanie, podczas gdy Sett 's `task run` utrzymywał otwartą bramę debugowania.
+- **Poznałem:** 2026-11-28, faza 5, pchanie, podczas gdy Sett 's `task run` utrzymywał otwartą bramę debugowania.
 - **Temat:** [badanie](Almanac-topic-testing-pl)
 
 ## Co się stało
 
-Hak przedpush działa `npm run verify`, którego `lint:ext` wbudowało rozszerzenie w `dist/extension/` i go podłączyło. Sett 's `task run` oglądał ten sam projekt: Vite odmówił drugiej budowy, "Found another Vite build process for this project", i pchnięcie zatrzymało. Gdyby został przepuszczony przez (`--bypass-lock`), budowa wydania byłaby nadpisana przez debug budowy Firefox był uruchomiony, i wziął bramę w dół.
+Hak przedpchający uruchamia się `npm run verify`, którego `lint:ext` wbudowało rozszerzenie w `dist/extension/` i podłączyło. Sett 's `task run` oglądał ten sam projekt: Vite odmówił drugiej budowy, "Found another Vite build process for this project" i pchnięcie zatrzymało. Gdyby został przepuszczony przez (`--bypass-lock`), budowa wydania zastąpiłaby debug budowy Firefox był uruchomiony, i wziął bramę w dół.
 
 ## Co robić
 
