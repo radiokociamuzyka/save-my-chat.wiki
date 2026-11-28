@@ -31,3 +31,5 @@ To, czego się nauczyliśmy, jak w BOS i P _ JOL _ ROLL. Problem, który spotka�
 - ](Almanac-shims-with-eval-pl): napisy24 - nowy wymiar napisów:
 - [licencje - spełnione](Almanac-licenses-met-pl): spełnione dwie licencje, LGPL- 3.0 wewnątrz rozszerzenia MPL- 2.0
 - [commit-with-a- path](Almanac-commit-with-a-path-pl): a path git commit took only that path, the facted readers left out
+- [snap-private-tmp-run](Almanac-snap-private-tmp-run-pl): `task run`'s profile did not exist for a snap's Firefox
+- [npx-orphan-watch](Almanac-npx-orphan-watch-pl): a Vite watcher outlived `task run` and locked the next one

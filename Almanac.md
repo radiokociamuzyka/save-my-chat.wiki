@@ -32,3 +32,5 @@ solved gets its case here, so the next one is recognised faster.
 - [shims-with-eval](Almanac-shims-with-eval): a dependency's shims brought eval into the build
 - [licenses-met](Almanac-licenses-met): two licenses met, LGPL-3.0 inside the MPL-2.0 extension
 - [commit-with-a-path](Almanac-commit-with-a-path): a path given to git commit took only that path, the staged readers left out
+- [snap-private-tmp-run](Almanac-snap-private-tmp-run): `task run`'s profile did not exist for a snap's Firefox
+- [npx-orphan-watch](Almanac-npx-orphan-watch): a Vite watcher outlived `task run` and locked the next one

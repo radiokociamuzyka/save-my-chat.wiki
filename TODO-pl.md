@@ -114,7 +114,8 @@ Każdy element jest jednym commit na `dev/<name>` (`dev/Cleo`, lub `dev/Sarverot
 - [x] Brama debugowania, tylko w budce debugowania: karta debugowania, native messaging do hosta, serwer MCP dla agenta; zarys, zapytanie, próba, znaki, użytkownik wskazujący (RR8, Q15)
 - [ ] Self-host czytniki webapps na adres typy użytkowników, `https://*/*` i `http://*/*` opcjonalne (Q15 a), z pierwszym z nich, Otwórz WebUI
 - [ ] Próbki stron każdej webapp z akcji publicznych Listy Sett w `resources/samples/.map.json`, zapisane przez bramkę `sample`; testy odczytywania ich jako oprawy
-- [ ] WebMCP: narzędzia bramy oferowane agentowi w przeglądarce, gdy Firefox ma `navigator.modelContext` (PP3)
+- [ ] WebMCP: narzędzia bramy oferowane agentowi w przeglądarce, kiedy Firefox ma `navigator.modelContext` (PP3, zatwierdzony)
+- [x] `task run` on a snap 's Firefox: a profile headed in `dist/firefox-profile/`; Vite i web-ext zatrzymane jako grupy (RR9)
 
 ## Faza 6: zwolnienie
 

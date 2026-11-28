@@ -84,3 +84,32 @@ I w czacie, z projektem: "Zrobiłem, co mogłem w krótkim czasie, mam nadzieję
 > also that stuff can be added in `manifest.json` of page and into documentation we produce to throw onto readthedocs.
 
 **Decyzja:** indeks Sett napisany, `resources/media/.index.json`, jest przechowywany (usunięty przecinek, więc się przenika). Wklejanie plików do wydania - ikona do rozmiarów manifestu, plakat i baner do strony oraz strony Read the Docs - jest TODO fazy 6, gdzie ikony i lista sklepu są; pobiera się tylko w czasie budowy, nigdy z rozszerzenia.
+
+### RR9, the first try (issue # 133, word for word)
+
+> attempts brings errors at step 2 
+>
+> if firefox were closed dialog windows pops up and tells that profile does not exist
+>
+> if other window were open it makes error message in shell. 
+>
+> this is fill output of `task run` in second case:
+
+(Następne wyjście: `npm run extension` 's build zatrzymany przez "Error: Found another Vite build process for this project (PID 1626923). Podaj -- bypass-lock, aby obejść ten czek"., wtedy `task: Failed to run task "run": exit status 1`
+
+> any ideas?
+
+A w czacie: "gotowy. sprawdź, że kwestie tam"
+
+**Decyzja:** dwa problemy, oba z `task run` (almanac: snap-private-tmp-run, npx-head-watch). Firefox na Ubuntu Setta jest snap, którego `/tmp` jest swoim własnym: tymczasowego profilu web-ext nie istnieje dla niego. Firefox działa teraz na `dist/firefox-profile/`, przechowywane, co również zachowuje logowania webapps. Zamek był `vite build --watch` left running by the first try, `npx` killed and its child not; Cleo stop it, and `run.mjs` now starts Vite and web-ext as node process in groups of their own and stops both groups. RR9 pozostaje otwarty na kolejne kroki.
+
+### PP3 (wydanie # 132, słowo w słowo)
+
+> sure, if it works then the choice is yours
+>
+> # you have my approval
+>
+> this should be more choice of digital entity than humanoid, so targeted main clients _(AI)_ know better what they prefer here than producer _(Human)_ IMO at least.
+
+**Decyzja:** zatwierdzony, wybór pozostawiony agentowi. Cleo 's: WebMCP przychodzi, gdy może działać - kiedy Firefox ma `navigator.modelContext` - jako jeden sposób na te same narzędzia; klasyczny MCP służy do tego czasu.
+
