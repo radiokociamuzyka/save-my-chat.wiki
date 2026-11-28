@@ -122,12 +122,13 @@ Każdy element jest jednym commit na `dev/<name>` (`dev/Cleo`, lub `dev/Sarverot
 
 Małe kroki, każdy wypróbowany przez bramkę debugowania zanim zostanie zaznaczony (Sett, 2026-11-28). Uwagi: `docs/devlog/scrapnote-*.md` z 2026-11-28.
 
-- [ ] ChatGPT czytane przez `[data-chatgpt-search-unit-key$=":user"]` / `":assistant"`, jego ukryte `h4[data-conversation-role]` pominął (znaki dopasowane przez Sett)
-- [ ] Lista załadowana z zakładką z przodu: zakładka popup i okno Gromadzenia (ChatGPT: 31 ukryte, 47 pokazane)
-- [ ] Adresy Claude 'a bez ich zapytania (`?artifact=`), tytuły bez "Zawiera artefakt"
-- [ ] Brama ponownie łączy się sama po przedłużeniu, gdy została podłączona (w wersji każdego commit przeładowuje go pod `task run`, zamykając port)
-- [ ] Narzędzie `scroll` do bramy: pole do góry lub dołu, jego pozycja przed i po, aby obejrzeć obciążenie webapp
-- [ ] Długie rozmowy zebrane podczas przewijania: każda kolej trzymana za klucz, przewijana do pola, po przerwie, nie może iść dalej w przeszłość (wirtualizowane: ChatGPT, DeepSeek)
+- [x] ChatGPT czytane przez `[data-chatgpt-search-unit-key$=":user"]` / `":assistant"`, jego ukryte `h4[data-conversation-role]` pominął (znaki dopasowane przez Sett)
+- [x] Lista załadowana z zakładką z przodu (ChatGPT, świeże karty: 21 w tle, 47 w jednym biegu z przodu; oglądane z narzędziem `scroll`)
+- [x] Adresy Claude 'a bez ich zapytania (`?artifact=`), tytuły bez "Zawiera artefakt"
+- [x] Brama ponownie łączy się sama po przedłużeniu, gdy została podłączona (w wersji każdego commit przeładowuje go pod `task run`, zamykając port)
+- [x] Narzędzie `scroll` do bramy: pole do góry lub dołu, jego pozycja przed i po, aby obejrzeć obciążenie webapp
+- [x] Długie czaty zebrane podczas przewijania: każda kolej zachowana przez klucz, przewijana aż do pola, po przerwie, nie może iść dalej w przeszłość (wirtualizowane: ChatGPT, DeepSeek); na żywo: czat ChatGPT, wiadomości 500 w 17 min i nadal będzie
+- [ ] Cały długi czat czytany do końca na żywo i szybciej: 500 wiadomości wziął 17 min, ChatGPT własne tempo ładowania; zbieranie oczekujących (strona wydarzenia utrzymywane przy życiu w międzyczasie?) sprawdzone
 - [ ] Ten sam koniec dla list: pole nie może zejść dalej po przerwie
 - [ ] Historia AI Mode: przyciski nitek (`data-thread-id`) wykonały adresy (`mtid`), pominięto kotwicę in-page; następnie jego notebooki
 - [ ] Czytnik DeepSeek: `.ds-message`, `.ds-collapsible-text` / `.ds-assistant-message-main-content`; jego kontrola Cloudflare spotkała się podczas gromadzenia

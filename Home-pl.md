@@ -18,6 +18,7 @@ Dla deweloperów i współtwórców: jak idzie praca (devlog), co się stało (c
 - [Faza Changelog 3](Changelog-phase-3-pl)
 - [Faza Changelog 4](Changelog-phase-4-pl)
 - [Faza Changelog 5](Changelog-phase-5-pl)
+- [Faza Changelog 7](Changelog-phase-7-pl)
 
 ## Almanac
 
@@ -31,6 +32,7 @@ Dla deweloperów i współtwórców: jak idzie praca (devlog), co się stało (c
 - [Almanac dependabot branch drift](Almanac-dependabot-branch-drift-pl)
 - [Almanac feed edition odmówiono](Almanac-feed-edit-refused-pl)
 - [Almanac feed zbyt szybko](Almanac-feed-too-quickly-pl)
+- [Katalog Almanac dodaj plik właścicieli wyszukanych](Almanac-folder-add-swept-owners-file-pl)
 - [Almanac gecko id format](Almanac-gecko-id-format-pl)
 - [Almanac zignorował stronę dir](Almanac-ignored-site-dir-pl)
 - [Almanac licences met](Almanac-licenses-met-pl)

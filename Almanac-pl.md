@@ -34,3 +34,4 @@ To, czego się nauczyliśmy, jak w BOS i P _ JOL _ ROLL. Problem, który spotka�
 - [snap-private-tmp-run](Almanac-snap-private-tmp-run-pl): `task run`'s profile did not exist for a snap's Firefox
 - [npx-orphan-watch](Almanac-npx-orphan-watch-pl): a Vite watcher outlived `task run` and locked the next one
 - [verify-beside-task-run](Almanac-verify-beside-task-run-pl): czeki nie mogły zostać zbudowane podczas uruchamiania `task run`
+- [folder-add-swept-owners-file](Almanac-folder-add-swept-owners-file-pl): folder dodany do commit zamiótł do niego nowy plik właściciela

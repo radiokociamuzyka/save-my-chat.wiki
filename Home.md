@@ -18,6 +18,7 @@ For developers and contributors: how the work goes (the devlog), what happened (
 - [Changelog phase 3](Changelog-phase-3)
 - [Changelog phase 4](Changelog-phase-4)
 - [Changelog phase 5](Changelog-phase-5)
+- [Changelog phase 7](Changelog-phase-7)
 
 ## Almanac
 
@@ -31,6 +32,7 @@ For developers and contributors: how the work goes (the devlog), what happened (
 - [Almanac dependabot branch drift](Almanac-dependabot-branch-drift)
 - [Almanac feed edit refused](Almanac-feed-edit-refused)
 - [Almanac feed too quickly](Almanac-feed-too-quickly)
+- [Almanac folder add swept owners file](Almanac-folder-add-swept-owners-file)
 - [Almanac gecko id format](Almanac-gecko-id-format)
 - [Almanac ignored site dir](Almanac-ignored-site-dir)
 - [Almanac licenses met](Almanac-licenses-met)
