@@ -101,10 +101,10 @@ Każdy element jest jednym commit na `dev/<name>` (`dev/Cleo`, lub `dev/Sarverot
 - [x] Licencje spotkały się w fazie 4 (LGPL- 3.0 w MPL- 2.0) przypadku almanac: co każdy pyta, jak rozszerzenie spełnia go
 - [x] Biblioteka zapakowana w jeden `.zip`: każdy czat jako Markdown i JSON, w folderach pobierania (kopia zapasowa)
 - [x] Rozmowy na liście webapp znalezione na jej stronie: linki pasujące do adresów czatu w `chats.yaml`, lub własne czytelniki `list()`
-- [x] Gromadzenie ich po kolei do biblioteki, po kliknięciu przez użytkownika: każdy otwarty w karcie tła, czytaj, zamknięty; postęp, przystanek, a następnie zip
+- [x] Gromadzenie ich po kolei do biblioteki, po kliknięciu przez użytkownika: każdy otwarty w taśmie tła, odczyt, zamknięty; postęp, przystanek, a następnie zip
 - [x] Opcjonalne czytniki: czytnik przesłany ze swoimi gospodarzami opcjonalne pozwolenie, przyznane z zakładki Czytniki (`status: optional`)
 - [x] Readers of ChatGPT, Claude and Gemini, fakultatywny, z ich znanej struktury strony (niezweryfikowane); Claude revided to Sett 's rows (RR7)
-- [x] Listy i rozmowy załadowane w całości zanim zostaną przeczytane: przewinięte do ich końca, załadować i czekać, aż nie nadejdzie więcej (RR7)
+- [x] Listy i rozmowy załadowane w całości, zanim zostaną przeczytane: przewinięte do końca, załadowane i czekać, aż nie nadejdzie więcej (RR7)
 - [x] Gromadzenie się w oknie własnym, gdzie wyświetlany jest czat (RR7)
 - [x] Lista ChatGPT załadowana w całości: krok do tyłu przed każdym przewijaniem do jego końca, trzy ciche rundy, każdy czat widziałem przechowywane (RR8)
 - [x] ChatGPT odczytuje wiersze transkrypcji, wiersze Claude 'a `human` / `assistant` (RR8)
@@ -132,14 +132,16 @@ Małe kroki, każdy wypróbowany przez bramkę debugowania zanim zostanie zaznac
 - [x] Narzędzie `scroll` do bramy: pole do góry lub dołu, jego pozycja przed i po, aby obejrzeć obciążenie webapp
 - [x] Długie czaty zebrane podczas przewijania: każda kolej zachowana przez klucz, przewijana aż do pola, po przerwie, nie może iść dalej w przeszłość (wirtualizowane: ChatGPT, DeepSeek); na żywo: czat ChatGPT, wiadomości 500 w 17 min i nadal będzie
 - [x] Cały długi czat czytany do końca na żywo: ChatGPT, 736 wiadomości w 17 min ze świeżej karty, ten sam dwa razy; oczarowany idami wiadomości (jego klucze jednostkowe renumer), krok od końca i oddanie z powrotem widok ChatGPT ciągnie tam (almanac: chatgpt-fallback-keys)
+- [x] Wiadomość bez tekstu zachowana jako puste miejsce, gdzie pytanie następuje po pytaniu (`turns[].blank`: co strona trzymała), więc zapis pokazuje lukę (Sett, 2026-11-29); dwa miejsca długiego czatu ChatGPT patrzyły na żywo: 347-348 ChatGPT własne (brak elementu odpowiedzi), 496-497 luka odczytu, gdzie ChatGPT nie może narysować tego, co następuje (widok z bramą `scroll` `hold`)
+- [ ] Rozciągnięcie długiego czatu ChatGPT nie może rysować (skacze do końca): powiedział w save jako szczelina, gdzie leży, i przeczytać inny sposób, jeśli istnieje jeden, który trzyma wszystko na maszynie
 - [ ] Długi czat zebrany (w oknie własnym, 17 min): strona wydarzenia utrzymywana przy życiu w międzyczasie? dwa pytania pod rząd i jedno ostrzeżenie luki na czacie ChatGPT spojrzał
 - [x] Ten sam koniec dla list: pole nie może zejść dalej po przerwie; na żywo: ChatGPT 's 47 w 11 s, trzy kolejne zwoje na dole z 4 s waitings brought no (AI Mode 215 of 215 before)
 - [x] Historia AI Mode: jego wątki wymienione z ich przycisków (`data-thread-id`, wirtualna lista: 215 z 215), każdy otwarty kliknięciem po zebraniu i zapisaniu pod adresem listy (`smc-thread`); adres nie może otworzyć wątku (`mtid` nie jest identyfikatorem wątku)
-- [x] Notebooki AI Mode oglądały na żywo (`button[data-journey-id]`, 12, każdy otwarty przez przycisk, jego adres następnie `ajid=<id>`): nazwa, instrukcje, źródła (pliki, strony, skopiowany tekst) i wątki; Ustawienia 12 nie trzymać wątku, więc nie ma jeszcze czatu do przeczytania: ich źródła przechodzą do fazy 8
+- [x] Notebooki AI Mode przeglądały na żywo (`button[data-journey-id]`, 12, każdy otwarty przez swój przycisk, jego adres następnie `ajid=<id>`): nazwę, instrukcje, źródła (pliki, strony, skopiowany tekst) i wątki; Ustawienia 12 nie trzymać wątku, więc nie ma jeszcze czatu do przeczytania: ich źródła przechodzą do fazy 8
 - [x] Brama jest `close`: zakładki, które otworzył po sesji, nigdy użytkownika (Sett, 2026-11-28)
 - [x] Czytnik DeepSeek, opcjonalny: `.ds-message` with or without `.ds-markdown`, keyed by its virtual list; live: 12 chats listed, a 26-message chat read whole (5 at once)
-- [ ] DeepSeek 's Cloudflare Check spotkała się podczas zbierania; DeepThink' s answer
-- [x] Grok na grok.com, opcjonalnie: jego identyfikatory testowe, pozycje 'Ty' / 'Grok' pominięte, wyreżyserowane przez `response-<uuid>`; lista z `/history` (czaty boczne są przyciskami); na żywo: 5 czaty, czat komunikacyjny 20 -przeczytaj w całości
+- [ ] DeepSeek 's Cloudflare Check spotkał się podczas zbierania; DeepThink rozumowanie odpowiedzi
+- [x] Grok na grok.com, opcjonalnie: jego identyfikatory testowe, pozycje 'Ty' / 'Grok' pozostawione, wyreżyserowane przez `response-<uuid>`; lista z `/history` (czaty boczne są przyciskami); na żywo: 5 czaty, czat komunikacyjny 20 -przeczytaj w całości
 - [x] Grok na x.com, opcjonalnie: X 's turns (`data-turn-id`), część użytkownika i kwantyfikowalna odpowiedź (grok.com' s ids); lista z `/i/grok/history`; na żywo: 5 chats, te same wiadomości 20 jak na grok.com
 - [ ] Próbki stron każdej webapp z akcji publicznych Listy Sett w `resources/samples/.map.json`, zapisane przez bramkę `sample`; testy odczytywania ich jako oprawy
 - [x] Wzory każdego czytelnika sprawdzone na live webapp, `verified: true` w `chats.yaml`: AI Mode, GitHub Copilot, ChatGPT, Claude, Gemini (jego lista i tytuł stały), DeepSeek, AI Studio, Grok, Grok na X, NotebookLM

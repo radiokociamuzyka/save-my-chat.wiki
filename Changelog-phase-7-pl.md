@@ -18,7 +18,7 @@ Faza 6, uwolnienie dla wszystkich (1.0.0), czeka na fazy 7-9 (Q16).
 
 A w czacie: "Q16 odpowiedział, zadanie ponownie uruchomione, kontynuować"
 
-**Decyzja:** a), a odczyt Setta jest poprawny: 1.0.0 przychodzi, gdy to, co zostało w fazach 7, 8 i 9 jest zrobione; faza 6 jest ostatnim. Tymczasem wersje następują po fazie pracy, 0.7.x teraz. Faza 7 otwiera się, mały krok na raz, każdy próbowany przez bramkę debug przed jest zaznaczony.
+**Decyzja:** a), a odczyt Setta jest poprawny: 1.0.0 przychodzi, gdy to, co zostało w fazach 7, 8 i 9 jest zrobione; faza 6 jest ostatnim. Tymczasem wersje następują po fazie pracy, 0.7.x teraz. Faza 7 otwiera się, mały krok na raz, każdy próbował przez bramkę debugowania, zanim zostanie zaznaczony.
 
 ## 2026-11-28, brama podłączona ponownie (czat, słowo w słowo)
 
@@ -66,7 +66,7 @@ Sett 's order (word for word in `phase-6.md`): "after finish that phase continue
 
 - **Microsoft Copilot**, teraz w `copilot.com` (`copilot.microsoft.com` zadeklarowane zbyt): jego pytania i odpowiedzi id test, ekran czytelnik "Powiedział:" / "Copilot powiedział:" pominięto.
 - **Mistral Le Chat**: by authority role and message id, chats and "Vibe Work" (`/work/`); a code block 's language header leadout (18 messages read).
-- **Perplexity**: jego rozmowy są teraz sesjami (`/session/<id>`); pytanie jest bańką i końcowym tekstem odpowiedzi, pozostałe kroki. Jego długie wątki nie są jeszcze w całości odczytywane: wypełnia starsze bloki tylko na prawdziwym zwoju (things-to-check).
+- **Perplexity**: jego rozmowy są sesjami (`/session/<id>`); pytanie jest bańką i ostatecznym tekstem odpowiedzi, kroki pozostawione. Jego długie wątki nie są jeszcze w całości odczytywane: wypełnia starsze bloki tylko na prawdziwym przewijaniu (things-to-check).
 - **Przytulanie Rozmowa**: według rodzaju wiadomości i roli, brak panelu narzędzi odpowiedzi.
 - Oświadczenie o ochronie prywatności, instrukcja obsługi i lista sklepów, które wymieniają je wszystkie; streszczenie AMO zmieniło się wraz z nim (Sett 's to copy in).
 - Przestrzeń Gradio, Sett na razie musi odejść, czeka z Q15 a.
@@ -77,3 +77,18 @@ Sett 's order (word for word in `phase-6.md`): "after finish that phase continue
 > so then you can continue without me. I'm today at job on remote job for old colaborator at his company. I took care so we can still talk by window in my pocket to your relm here as tunelling like casual ssh thingy. if anything you need there just ask, but from now you will keep on your side PR merges for new versions today and after every session of using browser try to keep the tabs reducing. anything else as usual but with limited interventions from me - Cleo, i trust that your hands are good hands... regardless the lack of physical hands at all... you know what i mean xd. goodluck and have a fun. please proceede now. thank you in advance
 
 **Decyzja:** na dziś (2026-11-28) Cleo łączy żądania ciągnięcia `development` → `master` sam po przejściu kontroli, każde połączenie wydania; po każdej sesji w przeglądarce zakładki zostały zamknięte. Wszystko inne, jak wcześniej, Sett zapytał tylko w razie potrzeby.
+
+
+## 2026-11-29, ślepaki przechowywane w oszczędzaniu (czat, słowo w słowo)
+
+Sett poprosił Cleo o wgląd w ślepaki spotykane w czatach wielu usług; Cleo znalazł oszczędności pomijając każdą wiadomość bez tekstu, i zaproponował zachować je, i spojrzeć na dwa miejsca na długim czacie ChatGPT.
+
+> Start from settling, then quick read of page. I'm still at work, so I can't look there on my own
+
+**Decyzja:** wiadomość bez tekstu, która stoi tam, gdzie pytanie następuje po pytaniu (lub odpowiedź na pytanie) jest zachowana jako puste (`turns[].blank`: co strona tam trzymała), pokazana w przeglądarce i zapisana w Markdown; liczba ich się liczy. Potem dwa miejsce długi czat patrzę na żywo, ich struktura tylko.
+
+## 2026-11-29, połączenia przekazane ponownie (czat, słowo w słowo)
+
+> Sure Cleo, we remain in yesterday's mood of your autonomy. I'm just returning from work and after spend in freezing weather above half of a day on totally new profession like electricain on building sight I'm tired in bus, but later on I can check all things you made and  close workshop for resting until probably afternoon or even tomorrow. Do as many you can and after that merge PR on your own. Thank you very much
+
+**Decyzja:** jak na 2026-11-28, Cleo idzie dalej z TODO i łączy żądanie ciągnięcia `development` → `master` sam po przejściu kontroli, połączenie wydania; zakładki otworzył po każdej sesji w przeglądarce.

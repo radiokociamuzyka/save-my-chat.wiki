@@ -18,6 +18,6 @@ Keyed słusznie, drugi błąd pokazał: ChatGPT ciągnie widok z powrotem do ko�
 ## Co robić
 
 - Kluczem jest wiadomość, a nie jej miejsce: najpierw ChatGPT 's `data-chatgpt-search-message-ids`; klucz jednostkowy rozpoczynający `fallback-` nigdy nie jest (tekst jest wtedy zwrotem).
-- `readWhole` kroczy w górę od najdalej osiągniętego punktu, mierzonego od końca (starsze wiadomości ładujące się nad wierzchołkiem przesuwają górę, a nie koniec), nigdy nie mijając wierzchołka. Widok wycofany jest raz. Spotkanie z oknem nic nie przechowywane jest czytane ponownie po dłuższej przerwie, bez poruszania się: cofnięcie odczytu było zbyt powolne i skończyło się na 224 z 734.
+- `readWhole` kroczy w górę od najdalej osiągniętego punktu, mierzonego od końca (starsze wiadomości ładujące się nad wierzchołkiem przesuwają górę, a nie koniec), nigdy nie mijając wierzchołka. Widok wycofany raz. Spotkanie z oknem nic nie przechowywane jest czytane ponownie po dłuższej przerwie, bez poruszania się: cofnięcie odczytu było zbyt powolne i skończyło się na 224 z 734.
 - Pokazane: 734 wiadomości w 17 minutach, to samo dwa razy; świeża karta może zakończyć się od razu z 10 załadowanym (ChatGPT nie dał nic starszego na górze), drugi odczyt następnie czyta wszystko.
 - Test ze sztucznymi stronami powinien również zmienić numerację swoich kluczy, jak to robi strona: test ze stabilnymi klawiszami nie złapałby go.
